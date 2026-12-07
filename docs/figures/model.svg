@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>What the engine models: one Blackhole chip and a Galaxy of 32 chips</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="560" rx="14" fill="#f7f8fa" stroke="#c9ced6"/>
+
+  <!-- Tensix core -->
+  <text x="24" y="34" font-size="16" font-weight="bold" fill="#1f2937">One Tensix core (about 120 per chip)</text>
+  <rect x="20" y="46" width="330" height="330" rx="10" fill="#ffffff" stroke="#9aa5b5"/>
+  <g fill="#e8f0fe" stroke="#5b7fc7">
+    <rect x="36" y="62" width="58" height="46" rx="6"/>
+    <rect x="100" y="62" width="58" height="46" rx="6"/>
+    <rect x="164" y="62" width="58" height="46" rx="6"/>
+    <rect x="228" y="62" width="58" height="46" rx="6"/>
+    <rect x="292" y="62" width="50" height="46" rx="6"/>
+  </g>
+  <g fill="#1f2937" font-size="11" text-anchor="middle">
+    <text x="65" y="82">BRISC</text><text x="65" y="98">RV32</text>
+    <text x="129" y="82">NCRISC</text><text x="129" y="98">RV32</text>
+    <text x="193" y="82">TRISC0</text><text x="193" y="98">unpack</text>
+    <text x="257" y="82">TRISC1</text><text x="257" y="98">math</text>
+    <text x="317" y="82">TRISC2</text><text x="317" y="98">pack</text>
+  </g>
+  <text x="36" y="126" font-size="11" fill="#374151">real firmware and kernels, each core on its own clock</text>
+  <rect x="164" y="136" width="178" height="96" rx="8" fill="#fdf2e3" stroke="#c98a2e"/>
+  <text x="253" y="156" text-anchor="middle" font-weight="bold" fill="#1f2937">Tensix engine</text>
+  <text x="253" y="174" text-anchor="middle" font-size="11" fill="#374151">unpacker, FPU, SFPU, packer</text>
+  <text x="253" y="190" text-anchor="middle" font-size="11" fill="#374151">instruction stream, MOPs,</text>
+  <text x="253" y="206" text-anchor="middle" font-size="11" fill="#374151">semaphores: busy time per unit</text>
+  <text x="253" y="222" text-anchor="middle" font-size="11" fill="#374151">(no tile values computed)</text>
+  <line x1="257" y1="108" x2="257" y2="135" stroke="#555" marker-end="url(#arr)"/>
+  <rect x="36" y="136" width="118" height="96" rx="8" fill="#eef7ee" stroke="#4d9a57"/>
+  <text x="95" y="160" text-anchor="middle" font-weight="bold" fill="#1f2937">L1 (1.5 MB)</text>
+  <text x="95" y="178" text-anchor="middle" font-size="11" fill="#374151">circular buffers,</text>
+  <text x="95" y="194" text-anchor="middle" font-size="11" fill="#374151">mailboxes, runtime</text>
+  <text x="95" y="210" text-anchor="middle" font-size="11" fill="#374151">args, kernel config</text>
+  <rect x="36" y="246" width="306" height="54" rx="8" fill="#f3e8fd" stroke="#8a5cc7"/>
+  <text x="189" y="268" text-anchor="middle" font-weight="bold" fill="#1f2937">NIU: NoC 0 and NoC 1</text>
+  <text x="189" y="286" text-anchor="middle" font-size="11" fill="#374151">reads, writes, multicasts, atomics</text>
+  <text x="36" y="324" font-size="11" fill="#374151">Waiting is free: a core that polls unchanged memory is parked</text>
+  <text x="36" y="340" font-size="11" fill="#374151">until a location it reads is written. Shared state changes</text>
+  <text x="36" y="356" font-size="11" fill="#374151">in time order across all cores (conservative event engine).</text>
+
+  <!-- chip -->
+  <text x="374" y="34" font-size="16" font-weight="bold" fill="#1f2937">One Blackhole chip</text>
+  <rect x="370" y="46" width="300" height="330" rx="10" fill="#ffffff" stroke="#9aa5b5"/>
+  <g fill="#e8f0fe" stroke="#5b7fc7">
+    <rect x="386" y="104" width="22" height="16"/><rect x="412" y="104" width="22" height="16"/><rect x="438" y="104" width="22" height="16"/><rect x="464" y="104" width="22" height="16"/><rect x="490" y="104" width="22" height="16"/><rect x="516" y="104" width="22" height="16"/>
+    <rect x="386" y="124" width="22" height="16"/><rect x="412" y="124" width="22" height="16"/><rect x="438" y="124" width="22" height="16"/><rect x="464" y="124" width="22" height="16"/><rect x="490" y="124" width="22" height="16"/><rect x="516" y="124" width="22" height="16"/>
+    <rect x="386" y="144" width="22" height="16"/><rect x="412" y="144" width="22" height="16"/><rect x="438" y="144" width="22" height="16"/><rect x="464" y="144" width="22" height="16"/><rect x="490" y="144" width="22" height="16"/><rect x="516" y="144" width="22" height="16"/>
+    <rect x="386" y="164" width="22" height="16"/><rect x="412" y="164" width="22" height="16"/><rect x="438" y="164" width="22" height="16"/><rect x="464" y="164" width="22" height="16"/><rect x="490" y="164" width="22" height="16"/><rect x="516" y="164" width="22" height="16"/>
+  </g>
+  <text x="462" y="96" text-anchor="middle" font-size="11" fill="#374151">Tensix grid (harvesting from the capture)</text>
+  <g fill="#eef7ee" stroke="#4d9a57">
+    <rect x="556" y="104" width="98" height="20" rx="4"/><rect x="556" y="128" width="98" height="20" rx="4"/><rect x="556" y="152" width="98" height="20" rx="4"/>
+  </g>
+  <g font-size="11" fill="#1f2937" text-anchor="middle">
+    <text x="605" y="118">DRAM channel</text><text x="605" y="142">DRAM channel</text><text x="605" y="166">... + DRISC</text>
+  </g>
+  <rect x="386" y="196" width="268" height="44" rx="6" fill="#f3e8fd" stroke="#8a5cc7"/>
+  <text x="520" y="214" text-anchor="middle" font-weight="bold" fill="#1f2937">NoC 0 / NoC 1 (2D torus)</text>
+  <text x="520" y="230" text-anchor="middle" font-size="11" fill="#374151">NIU and DRAM servers, flit-level routers</text>
+  <rect x="386" y="252" width="128" height="58" rx="6" fill="#fdecec" stroke="#c75b5b"/>
+  <text x="450" y="272" text-anchor="middle" font-weight="bold" fill="#1f2937">Dispatcher</text>
+  <text x="450" y="288" text-anchor="middle" font-size="11" fill="#374151">launch order, go signal,</text>
+  <text x="450" y="302" text-anchor="middle" font-size="11" fill="#374151">kernel config ring</text>
+  <rect x="526" y="252" width="128" height="58" rx="6" fill="#fff7d6" stroke="#b39424"/>
+  <text x="590" y="272" text-anchor="middle" font-weight="bold" fill="#1f2937">Ethernet cores</text>
+  <text x="590" y="288" text-anchor="middle" font-size="11" fill="#374151">ERISC firmware and</text>
+  <text x="590" y="302" text-anchor="middle" font-size="11" fill="#374151">fabric routers (EDM)</text>
+  <text x="386" y="334" font-size="11" fill="#374151">The host's setup (routing tables, router launch) is</text>
+  <text x="386" y="350" font-size="11" fill="#374151">replayed from the capture's host log; programs come</text>
+  <text x="386" y="366" font-size="11" fill="#374151">from the program dump, in the captured enqueue order.</text>
+
+  <!-- galaxy -->
+  <text x="694" y="34" font-size="16" font-weight="bold" fill="#1f2937">A Galaxy: 32 chips, 8 x 4 torus</text>
+  <rect x="690" y="46" width="290" height="330" rx="10" fill="#ffffff" stroke="#9aa5b5"/>
+  <g stroke="#b39424" stroke-width="2">
+    <line x1="720" y1="80" x2="950" y2="80"/><line x1="720" y1="114" x2="950" y2="114"/><line x1="720" y1="148" x2="950" y2="148"/><line x1="720" y1="182" x2="950" y2="182"/>
+    <line x1="720" y1="216" x2="950" y2="216"/><line x1="720" y1="250" x2="950" y2="250"/><line x1="720" y1="284" x2="950" y2="284"/><line x1="720" y1="318" x2="950" y2="318"/>
+    <line x1="745" y1="68" x2="745" y2="330"/><line x1="805" y1="68" x2="805" y2="330"/><line x1="865" y1="68" x2="865" y2="330"/><line x1="925" y1="68" x2="925" y2="330"/>
+  </g>
+  <g fill="#dbe7ff" stroke="#5b7fc7">
+    <rect x="733" y="72" width="24" height="16" rx="3"/><rect x="793" y="72" width="24" height="16" rx="3"/><rect x="853" y="72" width="24" height="16" rx="3"/><rect x="913" y="72" width="24" height="16" rx="3"/>
+    <rect x="733" y="106" width="24" height="16" rx="3"/><rect x="793" y="106" width="24" height="16" rx="3"/><rect x="853" y="106" width="24" height="16" rx="3"/><rect x="913" y="106" width="24" height="16" rx="3"/>
+    <rect x="733" y="140" width="24" height="16" rx="3"/><rect x="793" y="140" width="24" height="16" rx="3"/><rect x="853" y="140" width="24" height="16" rx="3"/><rect x="913" y="140" width="24" height="16" rx="3"/>
+    <rect x="733" y="174" width="24" height="16" rx="3"/><rect x="793" y="174" width="24" height="16" rx="3"/><rect x="853" y="174" width="24" height="16" rx="3"/><rect x="913" y="174" width="24" height="16" rx="3"/>
+    <rect x="733" y="208" width="24" height="16" rx="3"/><rect x="793" y="208" width="24" height="16" rx="3"/><rect x="853" y="208" width="24" height="16" rx="3"/><rect x="913" y="208" width="24" height="16" rx="3"/>
+    <rect x="733" y="242" width="24" height="16" rx="3"/><rect x="793" y="242" width="24" height="16" rx="3"/><rect x="853" y="242" width="24" height="16" rx="3"/><rect x="913" y="242" width="24" height="16" rx="3"/>
+    <rect x="733" y="276" width="24" height="16" rx="3"/><rect x="793" y="276" width="24" height="16" rx="3"/><rect x="853" y="276" width="24" height="16" rx="3"/><rect x="913" y="276" width="24" height="16" rx="3"/>
+    <rect x="733" y="310" width="24" height="16" rx="3"/><rect x="793" y="310" width="24" height="16" rx="3"/><rect x="853" y="310" width="24" height="16" rx="3"/><rect x="913" y="310" width="24" height="16" rx="3"/>
+  </g>
+  <text x="835" y="352" text-anchor="middle" font-size="11" fill="#374151">each chip its own engine; Ethernet links (wrap-around)</text>
+  <text x="835" y="368" text-anchor="middle" font-size="11" fill="#374151">join them; the links come from the capture's system.json</text>
+
+  <!-- system timing -->
+  <rect x="20" y="394" width="960" height="146" rx="10" fill="#ffffff" stroke="#9aa5b5"/>
+  <text x="36" y="418" font-size="15" font-weight="bold" fill="#1f2937">How the chips run together</text>
+  <text x="36" y="442" fill="#374151">A message sent over an Ethernet link lands no sooner than the link's latency, so each chip can run ahead on its own until the</text>
+  <text x="36" y="460" fill="#374151">earliest time a message from a neighbour could reach it (its horizon). Chips run on threads by colours (no two linked chips at once);</text>
+  <text x="36" y="478" fill="#374151">messages are handed over in (landing time, sender, order), so every simulated timing is the same whatever the threads or how runs are cut.</text>
+  <text x="36" y="502" fill="#374151">Timing parameters (about 190: RISC-V pipeline and caches, Tensix unit costs, NoC and DRAM rates and queues, dispatcher costs,</text>
+  <text x="36" y="520" fill="#374151">Ethernet latency) are data: engine/data/bh/timing.json, fitted to device microbenchmarks.</text>
+</svg>
