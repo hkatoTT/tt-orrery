@@ -1,0 +1,226 @@
+{
+  "_comment": "Blackhole as orrery sees it. Layout facts follow ttsim (src/config.h, src/sim.h, src/tile.cpp: tile_to_coord, coord_to_tile, base_tile_init); timing facts are orrery's own and are calibrated against device zones.",
+  "name": "bh",
+  "grid": {
+    "x": 17,
+    "y": 12
+  },
+  "tensix_columns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "tensix_rows": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "tensix_harvesting_order": [
+    1,
+    16,
+    2,
+    15,
+    3,
+    14,
+    4,
+    13,
+    5,
+    12,
+    6,
+    11,
+    7,
+    10
+  ],
+  "gddr_rows": [
+    0,
+    1,
+    11,
+    2,
+    10,
+    3,
+    9,
+    4,
+    8,
+    5,
+    7,
+    6
+  ],
+  "_dram_channel_bytes": "a DRAM channel's bytes as its NoC endpoints answer them: GDDR6 4 GiB a channel (Blackhole: 32 GB over 8 channels); a 32-bit offset past what was written reads zeros (the device reads what the memory holds, it does not stop). dram_bank_bytes: what the runtime allocates in (tt-metal's soc descriptor dram_bank_size 4,278,190,080 = 0xFF000000, the top 16 MiB not given out); an access past it is counted as a diagnostic (a kernel reading where nothing was allocated, e.g. through a garbage page id)",
+  "dram_channel_bytes": 4294967296,
+  "dram_bank_bytes": 4278190080,
+  "_noc_mc_dram_read_jam_readers": "a Tensix NoC multicast being sent while at least this many Tensix cores have DRAM reads on their way on the same NoC: on Blackhole such ops jammed every few thousand steps (long traced stresses of a GLM-5.3-Flash decode step: the MoE experts op's 128 KB h multicast on NoC 1 while the gate | up cores read W1 on NoC 1 too, and decode_matmul's x multicast on NoC 1 while its cores read their weights on NoC 1, dozens of readers each; the multicasts on one NoC and the reads on the other never hung). Captured decode steps that never hung hold such overlaps with at most 11 readers (ttnn's 2D multicast matmul, the drafter's fc_ksplit), hence the bound: a heuristic between the two, not a measured edge. Only the diagnostic Chip::note_diag 7 reads it (Sim::diag_mcdr_*), nothing in the timing",
+  "noc_mc_dram_read_jam_readers": 16,
+  "_l1_read_only_end": "the end of a Tensix core's L1 region the firmware keeps (mailboxes, firmware, NoC / fabric counters, routing tables: tt-metal's MEM_MAP_READ_ONLY_END, Blackhole dev_mem_map.h, 37,632 in the tt-metal version the captures come from). tt-metal's watcher stops a non-dispatch kernel's NoC read landing in its own L1 below it, and a NoC write (or multicast) into a Tensix core's L1 below it (sanitize.h debug_valid_worker_addr: DebugSanitizeNocAddrMailbox, 'Local L1 overwrites mailboxes'; seen when a KDA decode_prepare reader read 32 bytes into L1 0). Only the diagnostic Chip::note_diag 10 reads it, nothing in the timing",
+  "l1_read_only_end": 37632,
+  "dram_columns": [
+    0,
+    9
+  ],
+  "dram_channel_rows": [
+    [
+      0,
+      1,
+      11
+    ],
+    [
+      2,
+      3,
+      10
+    ],
+    [
+      4,
+      8,
+      9
+    ],
+    [
+      5,
+      6,
+      7
+    ]
+  ],
+  "eth_row": 1,
+  "eth_live_mask": 4095,
+  "pcie": [
+    2,
+    0
+  ],
+  "arc": [
+    8,
+    0
+  ],
+  "nontensix_col_mask": 769,
+  "nontensix_row_mask": 3,
+  "l1_bytes": 1572864,
+  "harts": [
+    {
+      "name": "brisc",
+      "local_mem": 8192,
+      "reset_pc": 0,
+      "soft_reset_bit": 2048
+    },
+    {
+      "name": "trisc0",
+      "local_mem": 4096,
+      "reset_pc": 24576,
+      "soft_reset_bit": 4096
+    },
+    {
+      "name": "trisc1",
+      "local_mem": 4096,
+      "reset_pc": 40960,
+      "soft_reset_bit": 8192
+    },
+    {
+      "name": "trisc2",
+      "local_mem": 4096,
+      "reset_pc": 57344,
+      "soft_reset_bit": 16384
+    },
+    {
+      "name": "ncrisc",
+      "local_mem": 8192,
+      "reset_pc": 73728,
+      "soft_reset_bit": 262144
+    }
+  ],
+  "noc": {
+    "count": 2,
+    "cmd_bufs": 4,
+    "cmd_buf_stride": 2048,
+    "max_packet": 16384,
+    "transaction_ids": 16,
+    "overlay_streams": 64
+  },
+  "_harvest": "the harvested Tensix columns are per chip; they come with the run (the bundle soc descriptor), not from here",
+  "virtual": {
+    "_comment": "translated (virtual) NoC coordinates the boot firmware sets up (ttsim base_tile_init): DRAM at x 17 and 18 and y 12.. in gddr_rows order, PCIe at (19, 24), live Ethernet at x 20.. on y 25",
+    "dram_x": [
+      17,
+      18
+    ],
+    "dram_y0": 12,
+    "pcie": [
+      19,
+      24
+    ],
+    "eth_x0": 20,
+    "eth_y": 25,
+    "eth_xlate_row_mask": 3
+  },
+  "cfg0_reset": 131072,
+  "_cfg0_reset": "CSR 0x7C0 (chicken bits) at power-on: StMergeTimer=16 (ttsim riscv_impl.h rv32_init)",
+  "firmware_l1_banks": 120,
+  "_firmware_l1_banks": "the L1 banks the firmware's bank tables hold (BANK_TO_NOC_SCRATCH: DRAM NoC 0 / 1 coordinates, these L1 banks', then the offsets): BH's NUM_L1_BANKS",
+  "eth": {
+    "_comment": "Ethernet tiles (row eth_row): channel c is at physical x channels_x[c] (tt-metal soc descriptor blackhole_140_arch.yaml 'eth', the channel order); translated x virtual.eth_x0 + c. Each tile has two RISC-V cores (ERISC0 in hart slot 0, ERISC1 in slot 4: dataflow_cmd_bufs.h gives them BRISC's and NCRISC's command buffers), their reset bits in RISCV_DEBUG_REGS_SOFT_RESET_0 and their reset PCs in the registers at reset_pc_reg (dev_mem_map.h AERISC_RESET_PC / SUBORDINATE_AERISC_RESET_PC), the L1, and transmit queues at txq_base + q * txq_stride (tt_eth_ss_regs.h)",
+    "channels_x": [
+      1,
+      16,
+      2,
+      15,
+      3,
+      14,
+      4,
+      13,
+      5,
+      12,
+      6,
+      11,
+      7,
+      10
+    ],
+    "l1_bytes": 524288,
+    "harts": [
+      {
+        "name": "erisc0",
+        "slot": 0,
+        "local_mem": 8192,
+        "soft_reset_bit": 2048,
+        "reset_pc_reg": 4289806336
+      },
+      {
+        "name": "erisc1",
+        "slot": 4,
+        "local_mem": 8192,
+        "soft_reset_bit": 262144,
+        "reset_pc_reg": 4289806344
+      }
+    ],
+    "txq_base": 4290314240,
+    "txq_stride": 4096,
+    "txqs": 3,
+    "fw_mailbox": 256,
+    "_fw_mailbox": "the active Ethernet firmware's mailboxes (dev_mem_map.h MEM_AERISC_MAILBOX_BASE): its first 8 bytes are ncrisc_halt (resume_addr, stack_save), which the host zeroes before the firmware's launch (ERISC1 resets ERISC0 once stack_save is set); a capture's image is read after the launch, so the boot zeroes them again",
+    "fw_lmem_save": 262144,
+    "_fw_lmem_save": "where the active Ethernet firmware saves ERISC0's local memory before ERISC1 resets it (active_erisc.cc MEM_ERISC_L1_TEMP_STORAGE, 8 KB): a capture's image holds the device's copy, with the base firmware's own local data and the stack frame that enter_reset saved (ra, s0-s11, gp at sp + 52; sp in ncrisc_halt.stack_save): the boot starts ERISC0 with that local memory, gp, and the stack pointer the base firmware had given it"
+  },
+  "dram_risc": {
+    "_comment": "The RISC-V core of a DRAM tile (DRISC; one at each DRAM NoC endpoint, tiles made only when a run asks for them: orrery_add_dram_risc). tt-metal dev_mem_map.h (DRAM (DRISC) memory map): 128 KB of L1 at private 0x0, at NoC address l1_noc_offset + a (0x2000000000; an untagged NoC access lands there too when that NIU is in stream mode: NIU_CFG_0 bit niu_axi_bit clear, experimental/drisc_mode.h); local memory 8 KB at 0xFFB00000 (MEM_DRISC_LOCAL_SIZE); the GDDR DMA engine's registers (internal/tt-1xx/blackhole/gddr_dma_regs.h): stream s at dma_stream_base + s * dma_stream_stride, the control block at dma_ctrl_base",
+    "l1_bytes": 131072,
+    "local_mem": 8192,
+    "l1_noc_offset_hi": 32,
+    "niu_axi_bit": 15,
+    "dma_stream_base": 4227858432,
+    "dma_stream_stride": 256,
+    "dma_streams": 2,
+    "dma_ctrl_base": 4227862528
+  }
+}

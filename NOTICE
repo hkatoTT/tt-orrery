@@ -1,0 +1,36 @@
+tt-orrery: a timing-only simulator of Tenstorrent Blackhole chips and meshes
+
+Parts of this repository are ported from, or derived from, other Apache License 2.0 projects
+(http://www.apache.org/licenses/LICENSE-2.0).
+
+ttsim (https://github.com/tenstorrent/ttsim), Copyright 2025-2026 Tenstorrent USA, Inc.
+The ttsim revision used is f51463760337b493c1083a54500f36beb472cd0d.
+  engine/data/bh/tensix_isa.json, engine/data/bh/tile_regs.json, engine/data/bh/tensix_regs.json
+      copied unchanged from ttsim's data/bh/.
+  engine/src/rv32.cpp, engine/src/rv32.h
+      the RV32 instruction semantics (base ISA, M, Zba/Zbb, the Blackhole pack/brev8 subset,
+      Zaamo, the F subset, CSR CFG0, fences, the TTI rotation) follow ttsim's src/riscv_impl.h,
+      src/riscv_float.h and sfpu_mad() in src/tensix.cpp.
+  engine/src/chip.cpp, engine/src/chip.h
+      the tile MMIO semantics (debug registers, soft reset and reset PCs, NoC command buffers and
+      counters, coordinate translation, overlay stream registers, Tensix MOP config, GPRs, PC
+      buffer, mailboxes) follow ttsim's src/tile.cpp.
+  engine/gen/gen_tables.py
+      reads the JSON in the same layout as ttsim's src/tensix_gen_decode.py and src/tile_gen_regs.py.
+  engine/oracle/ttsim_oracle.cpp
+      links unmodified ttsim objects as a reference (built only on request, from a ttsim source tree).
+Each ported file names its ttsim source in its header. The timing model, the event scheduling,
+the wait detection, the NoC / DRAM / Ethernet flow models, the dispatcher model and the capture
+loaders are not from ttsim.
+
+TT-Metalium (https://github.com/tenstorrent/tt-metal), Copyright Tenstorrent Inc.
+  orrery/dispatch_ring.py
+      a port of tt-metal's trace allocator for the dispatcher's kernel config ring
+      (SimpleTraceAllocator, allocate_trace_programs_on_subdevice, RegionAllocator).
+  orrery/bundle.py, orrery/launch.py, orrery/capture.py
+      mirror the layouts of tt-metal's host-device structures (e.g. kernel_config_msg_t in
+      tt_metal/hw/inc/hostdev/dev_msgs.h) and its firmware's boot sequence.
+  capture/tt-metal/program-dump.patch
+      a patch to tt-metal (new files and small hooks) that writes what the host sends to the cores.
+  calib/device/files/
+      microbenchmark tests and kernels written against tt-metal's APIs.

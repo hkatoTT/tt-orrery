@@ -1,0 +1,17208 @@
+_ZN6orrery10DecodeMemo4pageEj
+# Func Hash:
+45786573116504
+# Num Counters:
+3
+# Counter Values:
+40102607
+2036
+4169728
+
+_ZN6orrery10DecodeMemoC2Ej
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+103
+
+_ZN6orrery10div_cyclesEPKjjjj
+# Func Hash:
+1566443337797156765
+# Num Counters:
+13
+# Counter Values:
+12035539
+9216
+12026323
+12026323
+12026323
+0
+0
+0
+0
+0
+0
+0
+10857271
+
+_ZN6orrery11TensixFront10drop_aheadEjm
+# Func Hash:
+2204302094715907631
+# Num Counters:
+10
+# Counter Values:
+532718382
+31715280
+31715280
+31715280
+140971663
+140971663
+714627196
+714627196
+714627196
+621550017
+
+_ZN6orrery11TensixFront10mop_ingestEjj
+# Func Hash:
+10172102728181358476
+# Num Counters:
+21
+# Counter Values:
+38396644
+10756864
+0
+0
+0
+0
+0
+0
+27639780
+27639780
+0
+0
+0
+0
+27639780
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery11TensixFront13frontend_fillEj
+# Func Hash:
+4984528966544895093
+# Num Counters:
+14
+# Counter Values:
+246492646
+555675852
+103830540
+115486720
+116313612
+115486720
+19292160
+103830540
+66154508
+103780967
+66154508
+245438080
+244803876
+206407232
+
+_ZN6orrery11TensixFront13frontend_stepEj
+# Func Hash:
+184200239353799825
+# Num Counters:
+7
+# Counter Values:
+246492646
+38396644
+39451210
+38396644
+46104804
+47159370
+46104804
+
+_ZN6orrery11TensixFront14buffered_afterERKSt6vectorISt4pairIjbESaIS3_EEmj
+# Func Hash:
+702470235224
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery11TensixFront15replay_expanderEjj
+# Func Hash:
+3927465085757821983
+# Num Counters:
+23
+# Counter Values:
+413395676
+40632512
+0
+0
+11534336
+105777920
+0
+0
+0
+0
+103003648
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2774272
+
+_ZN6orrery11TensixFront3popEjm
+# Func Hash:
+8505521376511695295
+# Num Counters:
+9
+# Counter Values:
+953899084
+0
+0
+497178272
+0
+210036403
+497178272
+210036403
+694587952
+
+_ZN6orrery11TensixFront4pushEjjb
+# Func Hash:
+5331185020713870943
+# Num Counters:
+11
+# Counter Values:
+245438080
+48879076
+207041436
+196559004
+80712
+245357368
+38396644
+52992
+0
+0
+206907732
+
+_ZN6orrery11TensixFront8mop_nextEjPj
+# Func Hash:
+16779219701514145866
+# Num Counters:
+5
+# Counter Values:
+244803876
+213192228
+401713792
+71084688
+206407232
+
+_ZN6orrery11TensixFront9push_fifoEjj
+# Func Hash:
+15926011374712465171
+# Num Counters:
+7
+# Counter Values:
+278519580
+1224904
+102682972
+274182084
+102682972
+0
+0
+
+_ZN6orrery11dedup_freshERKSt6vectorIPNS_9SparseMemESaIS2_EE
+# Func Hash:
+8411814986130960554
+# Num Counters:
+27
+# Counter Values:
+120
+2
+2087510
+2087510
+2
+2087510
+0
+308834
+2077807
+1778676
+919456
+859220
+3935
+859220
+855285
+170678
+684607
+6592
+678015
+571638
+2177
+26
+569253
+2177
+569253
+52103
+2
+
+_ZN6orrery11dedup_pagesERKSt6vectorIPNS_9SparseMemESaIS2_EE
+# Func Hash:
+10917792678580820424
+# Num Counters:
+16
+# Counter Values:
+8
+41472
+0
+25344
+1095768
+1121104
+1095768
+9
+979597
+837731
+141866
+116162
+9
+16437
+116162
+116162
+
+_ZN6orrery11rv32_disasmB5cxx11Ejj
+# Func Hash:
+12211639676362519250
+# Num Counters:
+16
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery13HostBlobIndex5buildERKSt6vectorIhSaIhEEm
+# Func Hash:
+4928686410157633244
+# Num Counters:
+10
+# Counter Values:
+3840
+1481824
+1481824
+2262528
+665056
+665056
+0
+0
+19200
+1578272
+
+_ZN6orrery13rv32_run_stepERNS_4HartEjPKjPmS4_S4_PjS5_
+# Func Hash:
+14684093330437611513
+# Num Counters:
+8
+# Counter Values:
+952948026
+470892606
+374400964
+374400964
+96491642
+0
+0
+482055420
+
+_ZN6orrery14host_image_addEPKhj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+284
+
+_ZN6orrery14rv32_pipe_doneERNS_4HartEm
+# Func Hash:
+9038389123692432064
+# Num Counters:
+9
+# Counter Values:
+359403186
+39943628
+0
+0
+0
+0
+27844139
+331559047
+319459558
+
+_ZN6orrery14tt_field_indexEPKNS_8TtOpInfoEPKc
+# Func Hash:
+1245362583049304
+# Num Counters:
+3
+# Counter Values:
+5203
+14707
+5203
+
+_ZN6orrery15host_image_sizeEj
+# Func Hash:
+890207591797848
+# Num Counters:
+5
+# Counter Values:
+665056
+0
+0
+665056
+665056
+
+_ZN6orrery16host_blob_filterERKSt6vectorIhSaIhEERKNS_13HostBlobIndexES4_b
+# Func Hash:
+18210769751306305750
+# Num Counters:
+12
+# Counter Values:
+41259
+0
+0
+6058206
+194432
+1920
+927168
+732032
+927168
+0
+0
+0
+
+_ZN6orrery16host_blob_filterERKSt6vectorIhSaIhEES4_b
+# Func Hash:
+12718295204386437767
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery17chip_spec_defaultEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+91
+
+_ZN6orrery17host_images_clearEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery18rv32_pipe_done_anyERNS_4HartEm
+# Func Hash:
+1802781933809259660
+# Num Counters:
+14
+# Counter Values:
+816369380
+816369380
+221904116
+0
+490864868
+63656768
+27844139
+12099489
+776425752
+112774432
+112774432
+112774432
+416987017
+112774432
+
+_ZN6orrery20host_blob_filter_oneERKSt6vectorIhSaIhEERKNS_13HostBlobIndexEj
+# Func Hash:
+6207366689230618987
+# Num Counters:
+9
+# Counter Values:
+102080
+0
+0
+1333312
+749792
+1333312
+0
+0
+0
+
+_ZN6orrery3Bus6loadedERNS_4HartE
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Bus9code_pageERNS_4HartEjPPNS_9ReadTrackE
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3BusD2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+15862
+
+_ZN6orrery3Sim10advance_toEm
+# Func Hash:
+2737297
+# Num Counters:
+2
+# Counter Values:
+2270240
+3453
+
+_ZN6orrery3Sim10block_noteERNS0_6ThreadEjRKNS0_5TtDecE
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+92056864
+
+_ZN6orrery3Sim10dest_afterERNS_4TileERNS0_7TtStateEjRKNS0_5TtDecEm
+# Func Hash:
+8399421487059119091
+# Num Counters:
+8
+# Counter Values:
+309081318
+165141940
+7159744
+87403568
+32308418
+30048706
+10787728
+0
+
+_ZN6orrery3Sim10dest_batchERNS_4TileERNS0_7TtStateEjjmPmS5_S5_S5_S5_
+# Func Hash:
+916517508317922539
+# Num Counters:
+29
+# Counter Values:
+9579520
+9365772
+9579520
+9365772
+213748
+213748
+213748
+213748
+3419968
+213748
+213748
+213748
+213748
+4432
+1068740
+1068740
+1068740
+1068740
+27359744
+3419968
+1709984
+213748
+213748
+213748
+213748
+213748
+3419968
+213748
+0
+
+_ZN6orrery3Sim10dest_blockERNS_4TileERNS0_7TtStateEjRKNS0_5TtDecE
+# Func Hash:
+44977439212632
+# Num Counters:
+4
+# Counter Values:
+465187522
+444984907
+444984907
+444984907
+
+_ZN6orrery3Sim10dram_serveEjmjjbbm
+# Func Hash:
+7242794656365842224
+# Num Counters:
+96
+# Counter Values:
+14756372
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3570316
+0
+0
+0
+0
+3570316
+3570316
+3570316
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim10drisc_dropEm
+# Func Hash:
+2745489
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim10drisc_pushEjRKNS_8DriscRecE
+# Func Hash:
+16740173115375993140
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim10eth_injectEjRKNS0_6EthMsgEj
+# Func Hash:
+2259827604256012815
+# Num Counters:
+11
+# Counter Values:
+163968
+0
+0
+163968
+163968
+0
+0
+0
+0
+163968
+163968
+
+_ZN6orrery3Sim10held_readyEjjj
+# Func Hash:
+15074655496509326718
+# Num Counters:
+21
+# Counter Values:
+145804580
+0
+0
+533476
+5990806
+5629471
+0
+139280298
+139280298
+139280298
+6024
+136870848
+106609371
+233698
+140535340
+57777773
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim10host_applyEj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+81441
+0
+
+_ZN6orrery3Sim10l1_writtenEjjj
+# Func Hash:
+8632191232033288688
+# Num Counters:
+39
+# Counter Values:
+751135318
+22324532
+751001966
+22324532
+45962292
+0
+0
+1249852
+0
+744712691
+602050
+4379986
+602050
+600762
+594312
+602050
+594312
+565181299
+89788
+162199855
+162199855
+162199855
+163366741
+162199855
+3526669
+747608649
+403340314
+346032929
+344268335
+229071807
+217015856
+202097050
+671521394
+24052360
+281405508
+24052360
+23900174
+4787434
+96102309
+
+_ZN6orrery3Sim10l1net_landEjm
+# Func Hash:
+4721738286220980675
+# Num Counters:
+8
+# Counter Values:
+7430140
+0
+0
+7430140
+7430140
+14860280
+7430140
+0
+
+_ZN6orrery3Sim10l1net_pushEjj
+# Func Hash:
+5103799023564084509
+# Num Counters:
+20
+# Counter Values:
+13640092
+13640092
+13640092
+76
+0
+0
+0
+38
+38
+15504
+15504
+31008
+1368
+456
+152
+7430140
+13640092
+7430140
+5364122
+25295
+
+_ZN6orrery3Sim10l1net_tickILb0EEEvj
+# Func Hash:
+3023359250377444172
+# Num Counters:
+84
+# Counter Values:
+86243897
+86243897
+86243897
+0
+86243897
+86243897
+86243897
+0
+40705951
+40705951
+40705951
+76
+86243897
+76
+2929266636
+3015100020
+2929266636
+147450426
+2929266636
+147450426
+2302425370
+3358839872
+74431212
+1129309704
+3847214159
+1129309704
+1010858990
+562036611
+243198786
+13708578
+7454069
+13708578
+7454069
+7454069
+7454069
+7454069
+13708578
+7454069
+7454069
+1527993
+83508339
+13640092
+240565968
+13640092
+4243472
+4372832
+4243472
+13640092
+4372832
+13640092
+7458480
+1837120
+7430140
+1837120
+13640092
+7430140
+4372832
+55829972
+0
+3518588744
+0
+3227565261
+3518588744
+3227565261
+76
+15714897
+2610894849
+2307789492
+976619168
+81893084
+282982052
+81893084
+976619168
+282982052
+25295
+6301
+2008034
+6301
+17344
+34688
+17344
+6105
+6301
+6105
+
+_ZN6orrery3Sim10l1net_tickILb1EEEvj
+# Func Hash:
+11649478656517984062
+# Num Counters:
+87
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim10mmio_wtestERKNS0_10MmioLoadedEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+345102159
+
+_ZN6orrery3Sim10mvmul_doneERNS0_7TtStateEjm
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+19159040
+19159040
+
+_ZN6orrery3Sim10mvmul_scanERKNS_4RingIjEEj
+# Func Hash:
+5897839469825209582
+# Num Counters:
+4
+# Counter Values:
+19159040
+0
+146103244
+19159040
+
+_ZN6orrery3Sim10new_effectEv
+# Func Hash:
+11402525584674305452
+# Num Counters:
+4
+# Counter Values:
+385619037
+385057441
+0
+0
+
+_ZN6orrery3Sim10next_eventEv
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+8363118
+8363118
+
+_ZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnE
+# Func Hash:
+4451539296248033401
+# Num Counters:
+293
+# Counter Values:
+23642042
+0
+0
+23642042
+23642042
+23642042
+23642042
+8432929
+52679
+0
+8485608
+0
+0
+0
+3570316
+0
+0
+0
+0
+0
+3570316
+0
+4310883
+6700450
+3570316
+1785158
+4777813
+2389567
+137479
+68747
+4242136
+8485608
+4242136
+8485608
+8485608
+4243472
+4243472
+38
+46999
+1785158
+0
+0
+0
+3475170
+0
+0
+0
+0
+0
+1785158
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1785158
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1785158
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1785158
+0
+1785158
+0
+2456978
+0
+0
+0
+0
+0
+766966
+3475170
+3475170
+0
+3475170
+0
+0
+31720
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+31720
+22996
+22976
+23764
+22996
+3584
+3584
+15508
+3584
+15860
+15508
+3584
+27432
+704
+3584
+27432
+704
+0
+3584
+27432
+704
+15860
+121504
+1730284
+1386464
+1397952
+1397952
+1397952
+11488
+11488
+0
+31720
+243008
+3460568
+664664
+2795904
+2795904
+0
+0
+22976
+22976
+22976
+0
+0
+0
+0
+2772928
+2772928
+31720
+31720
+31720
+14865546
+0
+0
+1666
+5592190
+1666
+5593020
+5592190
+5593020
+5593020
+7431932
+5593020
+7433598
+7431932
+1666
+0
+0
+0
+0
+0
+0
+11186056
+11186056
+11186056
+0
+0
+0
+7431932
+14862214
+14863880
+14862214
+0
+11186056
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1837120
+1837120
+1837120
+7431932
+1837120
+11186056
+11186056
+11186056
+11186056
+11186056
+152
+10923153
+5593020
+11186056
+793144
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1840704
+0
+0
+1840704
+1840704
+0
+0
+0
+1840704
+0
+0
+0
+0
+259168
+129360
+129584
+129360
+0
+0
+0
+129808
+0
+0
+129808
+23640376
+3475170
+16757514
+18292782
+16757514
+13302120
+13282344
+13023176
+14817612
+13023176
+0
+0
+0
+0
+0
+1666
+0
+23474166
+23640376
+23474166
+23642042
+23640376
+23642042
+0
+0
+0
+
+_ZN6orrery3Sim10order_pushERNS_4HartEjjb
+# Func Hash:
+16644176433204809789
+# Num Counters:
+14
+# Counter Values:
+289782397
+144068
+0
+0
+80712
+0
+288083536
+289638329
+288083536
+289638329
+289638329
+228265804
+246511183
+228265804
+
+_ZN6orrery3Sim10pack_carryERNS0_7TtStateEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim10pack_modelERNS_4TileERNS0_7TtStateEjmRj
+# Func Hash:
+11178443864
+# Num Counters:
+2
+# Counter Values:
+3365348
+3365348
+
+_ZN6orrery3Sim10park_freshEj
+# Func Hash:
+17684432882715227995
+# Num Counters:
+8
+# Counter Values:
+29538756
+32259030
+9920156
+151492
+64612070
+1760651
+32094266
+1760651
+
+_ZN6orrery3Sim10req_inj_inEjjRNS0_7NocPortEj
+# Func Hash:
+45992945247377
+# Num Counters:
+3
+# Counter Values:
+5594686
+38
+120829
+
+_ZN6orrery3Sim10rfifo_noteEjj
+# Func Hash:
+859
+# Num Counters:
+2
+# Counter Values:
+85474013
+85465517
+
+_ZN6orrery3Sim10run_threadEjj
+# Func Hash:
+9321572134293551542
+# Num Counters:
+84
+# Counter Values:
+386655565
+386655565
+386655565
+386655565
+386655565
+386655565
+386655565
+1444268123
+192751986
+1251516137
+230344826
+0
+185805894
+0
+146062817
+1227739606
+556822903
+990435901
+556822903
+266373332
+1251516137
+266373332
+266346636
+5293096
+108201083
+227836457
+19159040
+19159040
+19159040
+23463152
+19159040
+23463152
+23463152
+23463152
+23463152
+24197601
+24197601
+24197601
+24197601
+24197601
+24197601
+24197601
+24197601
+734449
+19159040
+0
+19159040
+19159040
+19159040
+0
+0
+0
+0
+16786909
+0
+9579520
+428736
+16786909
+428736
+0
+10679582
+92056864
+9094064
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+521090
+140702032
+903369712
+0
+0
+0
+0
+4571235
+
+_ZN6orrery3Sim10tcfg_fieldERNS_4TileERNS0_7TtStateEjPKNS_8CfgFieldE
+# Func Hash:
+3507038
+# Num Counters:
+3
+# Counter Values:
+171747816
+123348484
+0
+
+_ZN6orrery3Sim10tcfg_fieldERNS_4TileERNS0_7TtStateEjPKc
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim10tt_decodedEj
+# Func Hash:
+702752064600
+# Num Counters:
+4
+# Counter Values:
+1305465477
+1304393246
+1304393246
+1304393246
+
+_ZN6orrery3Sim10tt_executeERNS_4TileERNS0_7TtStateEjjRKNS0_5TtDecEmPm
+# Func Hash:
+7409110611025685774
+# Num Counters:
+138
+# Counter Values:
+1004520640
+0
+0
+0
+0
+0
+368355896
+0
+67520984
+0
+0
+67520984
+67520984
+0
+0
+0
+0
+0
+1792
+149632
+1792
+0
+105472
+0
+540153536
+81783275
+9094064
+60297135
+0
+0
+5846530
+0
+60297135
+51630831
+5846530
+253760
+0
+0
+5188320
+0
+0
+17261792
+0
+0
+531171
+0
+0
+531171
+531171
+0
+0
+95395
+435776
+0
+0
+435776
+435776
+75069318
+0
+0
+30305670
+44763648
+270336
+44493312
+44493312
+37479936
+3365348
+3365348
+3176932
+2543488
+0
+0
+2543488
+249472
+2294016
+5038561
+9553424
+0
+8299648
+0
+0
+64616836
+3579095
+11380736
+421888
+1054720
+516096
+0
+0
+516096
+516096
+1032192
+516096
+516096
+516096
+0
+1032192
+516096
+516096
+0
+30022404
+0
+30022404
+19212032
+83574532
+0
+0
+10608160
+6527264
+8745984
+6896384
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+24352012
+0
+0
+7787464
+19292160
+0
+0
+0
+19292160
+5411712
+0
+0
+5411712
+5411712
+0
+0
+452433804
+
+_ZN6orrery3Sim10wtok_emptyEj
+# Func Hash:
+702668178520
+# Num Counters:
+4
+# Counter Values:
+15510131
+0
+0
+0
+
+_ZN6orrery3Sim10wtok_issueEjjjjjRKNS_6NocTxnEmj
+# Func Hash:
+2484537232184687381
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim11add_go_wordEj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+5128
+76
+
+_ZN6orrery3Sim11free_effectEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+385619037
+
+_ZN6orrery3Sim11hart_creditERNS0_8HartInfoENS_3ClsEm
+# Func Hash:
+9520446102429583799
+# Num Counters:
+14
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim11hart_loadedERNS_4HartE
+# Func Hash:
+12919793659912227126
+# Num Counters:
+6
+# Counter Values:
+467731837
+467731837
+221904116
+186273705
+0
+324585
+
+_ZN6orrery3Sim11l1net_issueEjjjRKNS_6NocTxnEm
+# Func Hash:
+187542823421731985
+# Num Counters:
+5
+# Counter Values:
+1837120
+1811711
+1837120
+1837120
+1837120
+
+_ZN6orrery3Sim11l1net_wheadEjm
+# Func Hash:
+6027602222834382038
+# Num Counters:
+9
+# Counter Values:
+4243472
+0
+0
+0
+0
+0
+4243472
+4243472
+4243472
+
+_ZN6orrery3Sim11l1net_wlandEjm
+# Func Hash:
+17030845482660520218
+# Num Counters:
+39
+# Counter Values:
+4372832
+129360
+0
+0
+0
+129360
+129360
+2458314
+0
+69311
+1785158
+1785158
+1785158
+1715847
+1715847
+21819
+1715847
+1715847
+1715847
+1715847
+1715847
+1694028
+1694028
+10878
+21819
+10941
+0
+0
+0
+0
+0
+3475170
+0
+3475170
+0
+0
+0
+6950340
+3475170
+
+_ZN6orrery3Sim11l1net_wsentEjm
+# Func Hash:
+1233869268257101274
+# Num Counters:
+18
+# Counter Values:
+4372832
+0
+4243472
+4243472
+4243472
+8486944
+768302
+4243472
+0
+0
+0
+0
+0
+4372832
+4372832
+4372832
+4372832
+1760
+
+_ZN6orrery3Sim11mmio_loadedEjj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+245827721
+
+_ZN6orrery3Sim11mvmul_clearEj
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim11mvmul_scan8EPKjjjjjj
+# Func Hash:
+7688070114692302553
+# Num Counters:
+5
+# Counter Values:
+19159040
+155415460
+148637488
+16888208
+0
+
+_ZN6orrery3Sim11niu_releaseEjjjm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim11noc_log_addERKNS_4TileERKNS_6NocTxnEm
+# Func Hash:
+9554264684714430512
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim11req_inj_outEjj
+# Func Hash:
+16917257054911085179
+# Num Counters:
+7
+# Counter Values:
+5594686
+0
+5594686
+5594686
+120145
+120829
+120145
+
+_ZN6orrery3Sim11req_l1_landEj
+# Func Hash:
+188950541902656657
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim11route_linksEjjjmjb
+# Func Hash:
+17156357214518451648
+# Num Counters:
+25
+# Counter Values:
+11675876
+0
+0
+0
+0
+0
+0
+0
+7433740
+0
+0
+11675876
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim11sem_changedEjm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+22703872
+
+_ZN6orrery3Sim11src_wake_okEjjRKNS0_6ThreadE
+# Func Hash:
+12612782170238025881
+# Num Counters:
+26
+# Counter Values:
+32822090
+32777994
+22708706
+286080
+3438344
+3833856
+0
+1260672
+0
+0
+676896
+573440
+0
+0
+44096
+0
+0
+22994786
+0
+22994786
+22994786
+22708706
+14423906
+6634734
+13597026
+6634734
+
+_ZN6orrery3Sim11tile_changeEjm
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim11turn_globalEbm
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+783069493
+23945270
+
+_ZN6orrery3Sim11wq_completeEjRKNS0_9HeldWriteE
+# Func Hash:
+8660098734245080719
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim12apply_effectEj
+# Func Hash:
+12384759226894115955
+# Num Counters:
+86
+# Counter Values:
+385619037
+200753247
+26381584
+26381584
+8432929
+2772928
+11195037
+8093700
+10820
+7627925
+0
+83189
+83701
+83189
+11195037
+83701
+37120
+8082880
+11195037
+8082880
+3112157
+7616
+7616
+7616
+52679
+26311
+26311
+26311
+14863880
+14810120
+53760
+53760
+259168
+39808
+40256
+39808
+259168
+259168
+66468120
+66468120
+9723268
+14863880
+14863880
+24587148
+259168
+259168
+0
+6982060
+1535268
+24587148
+8517328
+33104476
+80064000
+0
+0
+40290048
+1760
+1666
+1666
+27837783
+0
+0
+4363617
+305403
+184456413
+86243897
+0
+2213098
+13319036
+0
+0
+0
+0
+0
+0
+163968
+163968
+0
+0
+0
+0
+0
+0
+0
+0
+81441
+
+_ZN6orrery3Sim12dest_am_sameERNS_4TileERNS0_7TtStateEjRKNS0_8DestPlanE
+# Func Hash:
+1610884703300761555
+# Num Counters:
+12
+# Counter Values:
+9365772
+46828860
+46828860
+0
+46828860
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim12dest_wait_ofERNS_4TileERNS0_7TtStateEjRKNS0_5TtDecEj
+# Func Hash:
+702752064600
+# Num Counters:
+4
+# Counter Values:
+1004520640
+321248144
+534019338
+321248144
+
+_ZN6orrery3Sim12diag_mcdr_mcERKNS_4TileEjmm
+# Func Hash:
+11115306933369727317
+# Num Counters:
+9
+# Counter Values:
+31720
+0
+10580
+0
+0
+0
+0
+31438
+0
+
+_ZN6orrery3Sim12eth_txq_busyEjj
+# Func Hash:
+1563
+# Num Counters:
+1
+# Counter Values:
+330982
+
+_ZN6orrery3Sim12host_writtenEjjj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+123360
+
+_ZN6orrery3Sim12ic_fill_gateEPvjm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim12in_resp_doneERNS0_7NocPortEm
+# Func Hash:
+13
+# Num Counters:
+2
+# Counter Values:
+7433740
+0
+
+_ZN6orrery3Sim12l1net_wissueEjjjRKNS_6NocTxnEmjjjbbj
+# Func Hash:
+17005486660377795780
+# Num Counters:
+15
+# Counter Values:
+4372832
+4363616
+129360
+2587674
+2587674
+2587674
+2587674
+2587674
+4372832
+38
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim12land_dram_rdERKNS0_5L1PktEm
+# Func Hash:
+2916436305847706575
+# Num Counters:
+8
+# Counter Values:
+7430140
+5593020
+7430140
+5593020
+0
+0
+0
+0
+
+_ZN6orrery3Sim12link_flit_atEmRmmm
+# Func Hash:
+2895582301070424
+# Num Counters:
+3
+# Counter Values:
+135133788
+0
+18192
+
+_ZN6orrery3Sim12link_gap_fitEmmm
+# Func Hash:
+1239376887396979180
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim12link_head_atEmmm
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+1740714
+0
+
+_ZN6orrery3Sim12link_wbp_setEPKmijm
+# Func Hash:
+862
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim12mmio_writtenEjj
+# Func Hash:
+5674878577118599344
+# Num Counters:
+28
+# Counter Values:
+451940368
+47791616
+47791616
+47791616
+47791616
+47791616
+266450364
+47791616
+14762480
+14762480
+14762480
+202028454
+14762480
+153384
+766920
+766920
+50009977
+268668725
+50009977
+135132459
+353791207
+135132459
+15494144
+48444384
+15494144
+3425280
+32950240
+3425280
+
+_ZN6orrery3Sim12mvmul_refillERNS_11TensixFrontEjj
+# Func Hash:
+174663185
+# Num Counters:
+2
+# Counter Values:
+19159040
+18625564
+
+_ZN6orrery3Sim12niu_releasedEjjj
+# Func Hash:
+10542685902364096688
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim12recheck_heldEjj
+# Func Hash:
+19458891002961
+# Num Counters:
+3
+# Counter Values:
+145804580
+145804580
+33032262
+
+_ZN6orrery3Sim12req_endpointEj
+# Func Hash:
+840531062982386005
+# Num Counters:
+47
+# Counter Values:
+15510131
+0
+0
+9917083
+9917095
+9917083
+9917095
+0
+0
+9917083
+2132980
+9917083
+2132980
+7784115
+2191095
+0
+0
+0
+11186056
+1093400
+5593020
+1093400
+1066146
+69311
+0
+0
+0
+0
+0
+0
+0
+0
+5593020
+11186056
+5593036
+0
+11186056
+11186056
+11186056
+5593020
+5589402
+4499620
+0
+0
+0
+0
+2515686
+
+_ZN6orrery3Sim12req_l1_issueERNS_4TileERNS0_7NocPortEjjjRKNS_6NocTxnEjm
+# Func Hash:
+3365082908170438204
+# Num Counters:
+9
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim12req_net_initEj
+# Func Hash:
+1215364731024054566
+# Num Counters:
+8
+# Counter Values:
+152
+0
+0
+0
+76
+76
+31008
+62016
+
+_ZN6orrery3Sim12tile_enqueueEj
+# Func Hash:
+720789115743
+# Num Counters:
+3
+# Counter Values:
+183597814
+5535185
+19038613
+
+_ZN6orrery3Sim12tt_table_newEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+4
+
+_ZN6orrery3Sim12tt_table_useEPv
+# Func Hash:
+13
+# Num Counters:
+2
+# Counter Values:
+302736
+151368
+
+_ZN6orrery3Sim12wake_stalledEjm
+# Func Hash:
+11045769553
+# Num Counters:
+3
+# Counter Values:
+3425280
+2162944
+1263872
+
+_ZN6orrery3Sim12wake_threadsEjm
+# Func Hash:
+2695989184630255678
+# Num Counters:
+4
+# Counter Values:
+119213888
+357641664
+265584800
+92056864
+
+_ZN6orrery3Sim12wtok_releaseERKNS0_4WTokE
+# Func Hash:
+17764570423874290810
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim13chan_stats_onEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim13dest_plan_runERNS_4TileERNS0_7TtStateEjjmjPmS5_S5_S5_S5_
+# Func Hash:
+12219364524277087354
+# Num Counters:
+25
+# Counter Values:
+9579520
+213748
+9365772
+9365772
+9365772
+9365772
+9575088
+9365772
+9575088
+9575088
+0
+10404914
+0
+0
+0
+74926176
+74926176
+74926176
+0
+74773072
+0
+149852352
+9365772
+9365772
+9365772
+
+_ZN6orrery3Sim13diag_cb_writeEjjj
+# Func Hash:
+11763022162551004775
+# Num Counters:
+13
+# Counter Values:
+162199855
+36178327
+153469781
+126021528
+1091639672
+126021528
+1091639672
+126021528
+965618144
+0
+0
+0
+0
+
+_ZN6orrery3Sim13l1net_svc_gapERNS0_5L1NetEjmj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim13l1net_tick_xbEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim13link_book_endEmmm
+# Func Hash:
+719713510545
+# Num Counters:
+3
+# Counter Values:
+1740714
+0
+0
+
+_ZN6orrery3Sim13link_gap_bookEmmm
+# Func Hash:
+14728829341491950299
+# Num Counters:
+14
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim13link_wbp_tailEPKmijm
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+186944
+0
+
+_ZN6orrery3Sim13loop_load_offERNS0_8HartInfoEj
+# Func Hash:
+74257243
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery3Sim13mvmul_refill_ERNS_11TensixFrontEjj
+# Func Hash:
+694118405377583497
+# Num Counters:
+14
+# Counter Values:
+533476
+0
+0
+0
+0
+0
+0
+0
+533476
+0
+0
+533476
+533476
+533476
+
+_ZN6orrery3Sim13noc_read_copyERNS_4TileEjmmj
+# Func Hash:
+2696401
+# Num Counters:
+2
+# Counter Values:
+14810120
+13366170
+
+_ZN6orrery3Sim13psem_own_add_Ejj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+345392
+345392
+
+_ZN6orrery3Sim13read_responseEjjRKNS_6NocTxnEjmm
+# Func Hash:
+10222861573475834825
+# Num Counters:
+18
+# Counter Values:
+5593036
+5593036
+5593036
+0
+0
+0
+0
+0
+0
+0
+5593036
+0
+5593036
+5593036
+0
+0
+11186072
+5593036
+
+_ZN6orrery3Sim13strict_as_dmaENS0_6Effect4KindE
+# Func Hash:
+99167
+# Num Counters:
+2
+# Counter Values:
+138690074
+745
+
+_ZN6orrery3Sim13tensix_pushedEjj
+# Func Hash:
+45243473446033
+# Num Counters:
+3
+# Counter Values:
+727738296
+49538732
+20073075
+
+_ZN6orrery3Sim13tt_table_freeEPv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+4
+
+_ZN6orrery3Sim13turn_or_aheadEbm
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+1190001225
+229467685
+
+_ZN6orrery3Sim13write_sent_atERNS0_7NocPortEmmj
+# Func Hash:
+11178443864
+# Num Counters:
+2
+# Counter Values:
+4242136
+4242136
+
+_ZN6orrery3Sim14cap_release_atEjm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim14dest_wait_slowERNS_4TileERNS0_7TtStateEjRKNS0_5TtDecEj
+# Func Hash:
+724167743311612190
+# Num Counters:
+11
+# Counter Values:
+321248144
+12847479
+13042871
+12847479
+7856359
+3690855
+7856359
+7856359
+9156624
+9156624
+9156624
+
+_ZN6orrery3Sim14diag_cb_regionEj
+# Func Hash:
+8331774815314066097
+# Num Counters:
+4
+# Counter Values:
+297800
+64384
+2244904
+25344
+
+_ZN6orrery3Sim14diag_done_wordEjj
+# Func Hash:
+6464634143598862143
+# Num Counters:
+24
+# Counter Values:
+594312
+1188624
+1188624
+1188624
+1188624
+1188624
+1188624
+0
+0
+0
+0
+0
+0
+296448
+296512
+296448
+75520
+297800
+75520
+297800
+297800
+594312
+0
+0
+
+_ZN6orrery3Sim14diag_mcdr_initEv
+# Func Hash:
+2696284
+# Num Counters:
+2
+# Counter Values:
+88
+0
+
+_ZN6orrery3Sim14diag_mcdr_readERKNS_4TileEjmm
+# Func Hash:
+14276963081667978847
+# Num Counters:
+13
+# Counter Values:
+11186056
+0
+0
+0
+0
+0
+11155144
+30912
+30912
+0
+0
+0
+0
+
+_ZN6orrery3Sim14diag_mcdr_respEjjm
+# Func Hash:
+18227250155360148497
+# Num Counters:
+8
+# Counter Values:
+11186056
+0
+0
+11186056
+0
+0
+11186056
+0
+
+_ZN6orrery3Sim14diag_psem_doneEj
+# Func Hash:
+12697555476657820217
+# Num Counters:
+23
+# Counter Values:
+75520
+87296
+74752
+87296
+74752
+0
+0
+0
+0
+0
+10240
+0
+0
+0
+0
+8192
+0
+8192
+8192
+0
+0
+0
+0
+
+_ZN6orrery3Sim14diag_psem_fallEjRNS0_8PsemWordE
+# Func Hash:
+3813350900063954893
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim14dram_frac_busyEjmjjj
+# Func Hash:
+718639781656
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery3Sim14drisc_dma_noteEjhmmj
+# Func Hash:
+703745041937
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZN6orrery3Sim14link_run_note_Emmm
+# Func Hash:
+2737297
+# Num Counters:
+2
+# Counter Values:
+18192
+18130
+
+_ZN6orrery3Sim14resp_hold_chanEjmm
+# Func Hash:
+171558033
+# Num Counters:
+4
+# Counter Values:
+5593036
+0
+0
+0
+
+_ZN6orrery3Sim14route_links_psEjjjmjb
+# Func Hash:
+11696278443058885568
+# Num Counters:
+29
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim14tile_batch_offEv
+# Func Hash:
+12045979847556908659
+# Num Counters:
+15
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim14tt_decode_slotERNS0_5TtDecEj
+# Func Hash:
+16661072777547475973
+# Num Counters:
+47
+# Counter Values:
+1072231
+0
+1072231
+1072231
+1072231
+50
+18
+0
+77
+0
+0
+445
+76
+28
+14
+3
+2202
+68
+40
+44
+3
+208868
+504
+50
+73934
+35
+0
+785803
+1072231
+50
+18
+0
+77
+0
+0
+6881
+28116
+12
+1660
+3384
+340
+141461
+292
+34
+445
+58325
+831136
+
+_ZN6orrery3Sim14wake_word_noteEj
+# Func Hash:
+4998267793393023275
+# Num Counters:
+7
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim15diag_cb_refreshEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+1288
+
+_ZN6orrery3Sim15host_blob_applyEPKhm
+# Func Hash:
+12463350421883853749
+# Num Counters:
+19
+# Counter Values:
+145259
+2963648
+0
+0
+296512
+2667136
+296512
+0
+4523008
+1330112
+0
+0
+0
+0
+38400
+0
+0
+0
+0
+
+_ZN6orrery3Sim15link_gaps_refitEPKmimPm
+# Func Hash:
+2679953
+# Num Counters:
+4
+# Counter Values:
+186944
+0
+0
+0
+
+_ZN6orrery3Sim15route_links_rawEjjjmjb
+# Func Hash:
+5764957863025537280
+# Num Counters:
+53
+# Counter Values:
+11675876
+5148090
+1792
+7433740
+1792
+3799748
+3609604
+3609604
+11675876
+190144
+0
+0
+0
+0
+0
+0
+0
+0
+190144
+380288
+189120
+189120
+190144
+867210
+867210
+867210
+873504
+873504
+873504
+3200
+1740714
+1553770
+1740714
+289381
+0
+0
+0
+0
+0
+0
+0
+0
+22971464
+10107060
+10107060
+0
+11485732
+0
+11485732
+79809969
+55323819
+0
+11485732
+
+_ZN6orrery3Sim15schedule_effectEmj
+# Func Hash:
+4918973461536595886
+# Num Counters:
+28
+# Counter Values:
+385619037
+385619037
+66468120
+80064000
+27837783
+1760
+26381584
+26381584
+8432929
+52679
+2772928
+7688220
+14863880
+13465032
+3677824
+1398848
+259168
+256
+259168
+259168
+258912
+0
+163968
+163968
+0
+0
+81441
+184456413
+
+_ZN6orrery3Sim15watch_sum_startERKNS0_8WatchSumEm
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+142171285
+23873806
+
+_ZN6orrery3Sim15write_tail_heldERNS0_7NocPortEm
+# Func Hash:
+11228775512
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim15write_tail_sentERNS0_7NocPortEmj
+# Func Hash:
+25991636767
+# Num Counters:
+6
+# Counter Values:
+4242136
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim16diag_psem_atomicEjm
+# Func Hash:
+4036860608028467054
+# Num Counters:
+12
+# Counter Values:
+259168
+448
+258720
+258720
+259168
+258720
+208160
+254688
+50560
+55296
+48256
+2304
+
+_ZN6orrery3Sim16diag_set_runningEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+1288
+
+_ZN6orrery3Sim16dram_frfcfs_pickEjm
+# Func Hash:
+3913113828375885585
+# Num Counters:
+14
+# Counter Values:
+13377151
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim16dram_server_stepEj
+# Func Hash:
+4362228455740586878
+# Num Counters:
+21
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim16dram_share_readyEjjjjmj
+# Func Hash:
+1453436550043416
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZN6orrery3Sim16link_gaps_refit_EPKmimPm
+# Func Hash:
+7735537951522707812
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim16mvmul_clear_maskEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+19159040
+
+_ZN6orrery3Sim16mvmul_front_busyERKNS_11TensixFrontEj
+# Func Hash:
+99232
+# Num Counters:
+3
+# Counter Values:
+23463152
+550702
+0
+
+_ZN6orrery3Sim17add_payload_rangeEjjj
+# Func Hash:
+175973905
+# Num Counters:
+2
+# Counter Values:
+2676312
+345392
+
+_ZN6orrery3Sim17diag_psem_pendingEPNS_4Chip9DiagFirstE
+# Func Hash:
+13683524840444173465
+# Num Counters:
+10
+# Counter Values:
+76
+11704
+2304
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim17dram_share_weightEjjjjm
+# Func Hash:
+613987091419956258
+# Num Counters:
+38
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim17watch_sum_entriesERKSt6vectorINS0_8WatchEntESaIS2_EEm
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+142171285
+23873806
+
+_ZN6orrery3Sim18add_readonly_rangeEjj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+28
+
+_ZN6orrery3Sim18tensix_thread_idleEjj
+# Func Hash:
+99229
+# Num Counters:
+3
+# Counter Values:
+1565591
+1204256
+1204256
+
+_ZN6orrery3Sim1HEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+38503328287
+
+_ZN6orrery3Sim2STEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+8182840756
+
+_ZN6orrery3Sim3runEmRKSt8functionIFbvEEm
+# Func Hash:
+4595151978035886904
+# Num Counters:
+21
+# Counter Values:
+151554
+88
+151466
+151466
+13552
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+151461
+
+_ZN6orrery3Sim4RingINS0_9L1TransitEE4growEv
+# Func Hash:
+3426001
+# Num Counters:
+3
+# Counter Values:
+747
+76
+142032
+
+_ZN6orrery3Sim4RingINS0_9L1TransitEE9pop_frontEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+2929266636
+
+_ZN6orrery3Sim4RingINS0_9L1TransitEE9push_backERKS2_
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+2929266636
+747
+
+_ZN6orrery3Sim4RingIjE4growEv
+# Func Hash:
+3426001
+# Num Counters:
+3
+# Counter Values:
+19628
+16132
+16384
+
+_ZN6orrery3Sim4RingIjE9pop_frontEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+13640092
+
+_ZN6orrery3Sim4RingIjE9push_backERKj
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+13640092
+19628
+
+_ZN6orrery3Sim4parkEjRNS_4HartE
+# Func Hash:
+2238628119544110215
+# Num Counters:
+19
+# Counter Values:
+27626613
+0
+27626613
+27626613
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+30342439
+1408155
+8356061
+23946550
+60072
+
+_ZN6orrery3Sim4pushEmjj
+# Func Hash:
+6269521280747394291
+# Num Counters:
+49
+# Counter Values:
+1412868137
+1374438187
+998928927
+742953539
+375509260
+631484648
+998249035
+998249035
+998249035
+630804756
+1385029
+997502475
+10361035
+638469
+0
+0
+0
+0
+0
+0
+0
+0
+998249035
+0
+0
+0
+0
+10109777
+0
+0
+19211286
+153757
+38390967
+4506533
+114774
+0
+0
+0
+722052
+0
+723340
+722052
+736042
+723340
+20444
+4841913
+10109777
+4841913
+4779785
+
+_ZN6orrery3Sim4wakeEjm
+# Func Hash:
+6516161936204607251
+# Num Counters:
+12
+# Counter Values:
+61877395
+0
+34296134
+0
+27581261
+0
+0
+0
+0
+0
+0
+61877395
+
+_ZN6orrery3Sim5L1Net4qpopEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+3169832604
+
+_ZN6orrery3Sim5L1Net5qfullEj
+# Func Hash:
+25
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim5L1Net5qpushEjm
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+3169832604
+0
+
+_ZN6orrery3Sim5ghostEm
+# Func Hash:
+703745304081
+# Num Counters:
+4
+# Counter Values:
+174054222
+174054222
+167336303
+0
+
+_ZN6orrery3Sim5orderERNS_4HartEjb
+# Func Hash:
+10633753864216992978
+# Num Counters:
+63
+# Counter Values:
+1522157796
+355703289
+775677448
+355703289
+11389571
+567792
+7445587
+567792
+20092746
+775109656
+756300211
+755016910
+765063283
+756300211
+0
+0
+0
+0
+47791616
+47791616
+47791616
+47791616
+47791616
+276897984
+47791616
+746480348
+276897984
+176748844
+462616723
+176748844
+698688732
+462616723
+111387443
+176748844
+111387443
+1276240067
+1277129059
+65361401
+65189140
+65361401
+65361401
+351229280
+65361401
+587301289
+351229280
+512925040
+888992
+1260770741
+512925040
+0
+0
+0
+0
+286639616
+0
+521223157
+286639616
+521223157
+521223157
+559248706
+66078132
+0
+0
+
+_ZN6orrery3Sim5run_qEmRKSt8functionIFbvEEm
+# Func Hash:
+4151423689854452565
+# Num Counters:
+35
+# Counter Values:
+93
+38429950
+38429950
+4841913
+10109777
+4841913
+4779785
+0
+0
+0
+0
+0
+0
+0
+0
+0
+38429950
+38429950
+9108887
+0
+9108887
+9108887
+19211286
+0
+10109777
+0
+0
+0
+0
+0
+650
+38173485
+650
+6
+0
+
+_ZN6orrery3Sim6Fifo328to_frontEj
+# Func Hash:
+18193
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim6Fifo329pop_frontEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+184142477
+
+_ZN6orrery3Sim6Fifo329push_backEj
+# Func Hash:
+46130315506769
+# Num Counters:
+4
+# Counter Values:
+184142477
+116214
+62496
+373392
+
+_ZN6orrery3Sim6ReqNet4markEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+512230521
+
+_ZN6orrery3Sim6ReqNet7occ_decEj
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+170743507
+131974205
+
+_ZN6orrery3Sim6ReqNet7occ_incEj
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+170743507
+131974205
+
+_ZN6orrery3Sim6eth_txERNS_4TileEjj
+# Func Hash:
+2029729977674676357
+# Num Counters:
+19
+# Counter Values:
+163968
+0
+0
+0
+39552
+0
+0
+124416
+124416
+124416
+124416
+39552
+38898
+0
+123791
+214383
+123791
+0
+0
+
+_ZN6orrery3Sim6g0_popEmmj
+# Func Hash:
+7246896451879886607
+# Num Counters:
+14
+# Counter Values:
+1739201
+1657760
+0
+0
+1657760
+1657760
+1657760
+1657760
+1657760
+1657760
+0
+0
+81441
+81441
+
+_ZN6orrery3Sim6hq_setEjm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+649702934
+
+_ZN6orrery3Sim6l1_calEmmmm
+# Func Hash:
+9808929486377757680
+# Num Counters:
+8
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim6run_tbEmRKSt8functionIFbvEEm
+# Func Hash:
+14041848024109418505
+# Num Counters:
+68
+# Counter Values:
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+151461
+0
+370435355
+370586810
+370435355
+184435938
+1677073
+184435938
+1677073
+27178222
+135334186
+2401603
+183612914
+183597814
+1373599033
+13389257
+1368063848
+1360209776
+1279114148
+173693176
+148372057
+18188130
+1130742091
+18188130
+18188130
+152020421
+1112553961
+963644213
+979075436
+963644213
+979075436
+979075436
+1112553961
+979075436
+138690074
+3110673
+631483624
+367444279
+44921773
+1179358814
+57417887
+34279362
+6
+631483618
+367444279
+0
+18188130
+151455
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim6tq_setEjjm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+405866851
+
+_ZN6orrery3Sim7EvQueue3putEjmj
+# Func Hash:
+9476199151009329080
+# Num Counters:
+8
+# Counter Values:
+404036549
+187779567
+145116136
+679967
+144436309
+202025775
+136088771
+14231207
+
+_ZN6orrery3Sim7EvQueue4initEjj
+# Func Hash:
+890207628239953
+# Num Counters:
+5
+# Counter Values:
+88
+0
+0
+88
+88
+
+_ZN6orrery3Sim7EvQueue4pushEmmj
+# Func Hash:
+16096893242536709905
+# Num Counters:
+11
+# Counter Values:
+409545784
+398568462
+404036549
+398568462
+679967
+5509235
+10485362
+408865817
+403510441
+30252981
+5129986
+
+_ZN6orrery3Sim7EvQueue5firstEv
+# Func Hash:
+13485595865561358638
+# Num Counters:
+11
+# Counter Values:
+506252598
+408452937
+506252421
+408452937
+177
+0
+99981503
+97799661
+1
+1
+97799661
+
+_ZN6orrery3Sim7EvQueue7advanceEm
+# Func Hash:
+10940939623439247836
+# Num Counters:
+6
+# Counter Values:
+97799838
+177
+5468087
+55242557
+5468087
+0
+
+_ZN6orrery3Sim7EvQueue7min_keyEPmS2_
+# Func Hash:
+16502449246422837475
+# Num Counters:
+4
+# Counter Values:
+1591438782
+102903467
+93
+157279
+
+_ZN6orrery3Sim7EvQueue8min_timeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+8363118
+
+_ZN6orrery3Sim7EvQueue8pop_nextEmPmS2_Pj
+# Func Hash:
+15988938239323963174
+# Num Counters:
+14
+# Counter Values:
+409016847
+24
+5510320
+1087
+150431
+187099090
+144435799
+115792387
+27287817
+80168211
+582
+1164
+582
+97799673
+
+_ZN6orrery3Sim7TtState7PlanBoxC2ERKS2_
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery3Sim7TtState7PlanBoxC2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+13552
+
+_ZN6orrery3Sim7TtState7PlanBoxaSERKS2_
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1848
+
+_ZN6orrery3Sim7TtStateC2Ev
+# Func Hash:
+337
+# Num Counters:
+2
+# Counter Values:
+13552
+40656
+
+_ZN6orrery3Sim7dest_amERNS_4TileERNS0_7TtStateEjj
+# Func Hash:
+10749354439342828104
+# Num Counters:
+3
+# Counter Values:
+88472308
+88472308
+88472308
+
+_ZN6orrery3Sim7diag_mcERKNS_4TileEjRKNS_6NocTxnEmm
+# Func Hash:
+1185124899011219540
+# Num Counters:
+45
+# Counter Values:
+31720
+9448
+20584
+9448
+20584
+20584
+222208
+3298600
+22272
+22272
+22272
+44544
+44544
+44544
+182148
+44544
+92548
+70276
+0
+0
+0
+0
+0
+0
+0
+11136
+11136
+44544
+11136
+1927616
+1927616
+1905344
+0
+1905344
+1905344
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim7g0_pushEmmj
+# Func Hash:
+2696401
+# Num Counters:
+2
+# Counter Values:
+1739201
+1657760
+
+_ZN6orrery3Sim7host_atEmSt6vectorIhSaIhEE
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+81441
+
+_ZN6orrery3Sim7l1_bookERNS0_7NocPortEmmjb
+# Func Hash:
+12659784427124299112
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim7note_pcEj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+631483624
+309042026
+
+_ZN6orrery3Sim7push_tbEmjj
+# Func Hash:
+11270898840268826107
+# Num Counters:
+33
+# Counter Values:
+376189152
+0
+0
+375509260
+245409
+0
+0
+10355546
+370862218
+25387273
+5028612
+0
+0
+67658056
+0
+67831632
+67658056
+70416754
+67831632
+376189152
+70416754
+670412
+191753214
+191073322
+8617267
+66154559
+57908784
+10950367
+371492
+8139609
+1677073
+184435938
+1677073
+
+_ZN6orrery3Sim7teq_popEj
+# Func Hash:
+13
+# Num Counters:
+2
+# Counter Values:
+195853107
+26906314
+
+_ZN6orrery3Sim7wake_okEjjRKNS0_6ThreadE
+# Func Hash:
+3183450398074127569
+# Num Counters:
+15
+# Counter Values:
+357641664
+188636080
+77922912
+169005584
+91082672
+169005584
+169005584
+32822090
+0
+0
+397456
+0
+58260582
+56266902
+397456
+
+_ZN6orrery3Sim7ws_wordERKNS0_5L1PktEmm
+# Func Hash:
+472458317
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery3Sim8HartInfo11edges_resetEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+64114123
+
+_ZN6orrery3Sim8cnow_setEm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+4149342282
+
+_ZN6orrery3Sim8dest_runERNS_4TileERNS0_7TtStateEjjjmPmS5_S5_S5_S5_
+# Func Hash:
+1647812137412012083
+# Num Counters:
+5
+# Counter Values:
+19159040
+9579520
+9579520
+9579520
+9579520
+
+_ZN6orrery3Sim8dma_readERNS_4TileEjmjj
+# Func Hash:
+10474489811394259405
+# Num Counters:
+23
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim8dram_calEjmmm
+# Func Hash:
+13706140919323972564
+# Num Counters:
+8
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim8in_shareERNS0_7NocPortEmmb
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+12663646
+0
+
+_ZN6orrery3Sim8mmio_bitEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+733631910
+
+_ZN6orrery3Sim8mmio_useERNS_4HartEm
+# Func Hash:
+10976097425
+# Num Counters:
+6
+# Counter Values:
+827135023
+124274791
+417511899
+124274791
+417511899
+417511899
+
+_ZN6orrery3Sim8niu_holdEjjjRKNS_6NocTxnERNS0_7NocPortEb
+# Func Hash:
+7155521549764788515
+# Num Counters:
+14
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim8pack_runERNS_4TileERNS0_7TtStateEjmmj
+# Func Hash:
+3103928647538828622
+# Num Counters:
+24
+# Counter Values:
+3365348
+0
+3365348
+3365348
+3365348
+1682674
+0
+0
+3365348
+3365348
+3365348
+3365348
+3365348
+3365348
+50529372
+50529372
+50529372
+50662492
+50529372
+0
+50529372
+0
+0
+0
+
+_ZN6orrery3Sim8pend_popEjj
+# Func Hash:
+10997540369
+# Num Counters:
+4
+# Counter Values:
+998927903
+0
+998927903
+998927903
+
+_ZN6orrery3Sim8pend_setEjjm
+# Func Hash:
+11624743345202592881
+# Num Counters:
+8
+# Counter Values:
+1055569785
+24500479
+52864150
+15269849
+192147945
+803070541
+187854105
+17013330
+
+_ZN6orrery3Sim8req_headERNS0_6ReqNetEj
+# Func Hash:
+2729105
+# Num Counters:
+2
+# Counter Values:
+308346478
+170743507
+
+_ZN6orrery3Sim8req_pushERNS0_6ReqNetEjj
+# Func Hash:
+3569721542432959954
+# Num Counters:
+5
+# Counter Values:
+170743507
+85474013
+0
+0
+137602971
+
+_ZN6orrery3Sim8req_tickEj
+# Func Hash:
+5268317145381686323
+# Num Counters:
+102
+# Counter Values:
+82680382
+82680382
+14743773
+17001012
+14743773
+38370284
+38325696
+38370364
+38370284
+38369462
+38369462
+38370364
+38369462
+38370364
+38370364
+0
+0
+0
+0
+271746436
+214696282
+153481456
+0
+0
+644088846
+422345842
+0
+221743004
+221743004
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+243728258
+0
+0
+0
+16613349
+0
+0
+8455401
+133005082
+8455401
+3884483
+124719842
+3884483
+198762846
+39205395
+21439472
+0
+0
+0
+170743507
+0
+159557451
+0
+170743507
+170743507
+0
+0
+0
+0
+0
+0
+0
+5593020
+85474013
+5593020
+0
+0
+0
+159557451
+0
+0
+4170750
+4130394
+2257239
+67143465
+
+_ZN6orrery3Sim8run_hartEj
+# Func Hash:
+316764814864653086
+# Num Counters:
+91
+# Counter Values:
+640592511
+640592511
+640592511
+46376
+0
+0
+313596639
+242786470
+313596639
+242786470
+640592511
+19421058
+17509803
+623082708
+623082708
+623082708
+623082708
+952948026
+952948026
+559248706
+34296134
+0
+34296134
+34296134
+11360086
+11360086
+11687830
+11360086
+11737229
+1625207
+32670927
+0
+32670927
+0
+361335
+1625207
+1625207
+1625207
+1625207
+1263872
+0
+33032262
+0
+0
+0
+0
+27448812
+180462676
+27448812
+138728489
+180462676
+180462676
+41734187
+138728489
+0
+359403186
+0
+329865318
+0
+0
+0
+0
+0
+0
+0
+0
+0
+276811026
+54563541
+331374567
+54563541
+0
+0
+331374567
+54563541
+0
+1325498268
+240233490
+240233490
+29538756
+79251723
+29538756
+240233490
+79251723
+32283203
+0
+19421058
+10116810
+91141077
+28028619
+0
+
+_ZN6orrery3Sim8teq_pushEjRKNS0_4TEntE
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+195853107
+
+_ZN6orrery3Sim8tti_fastERNS_4HartEjj
+# Func Hash:
+11211890575098071452
+# Num Counters:
+14
+# Counter Values:
+663592578
+58147142
+605445436
+605445436
+605445436
+605445436
+769510
+40587859
+564222765
+564088067
+81787851
+0
+465431801
+0
+
+_ZN6orrery3Sim8wq_drainEj
+# Func Hash:
+9873
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim8wtok_ackERKNS0_4WTokEm
+# Func Hash:
+1365969
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery3Sim8wtok_niuERKNS0_5L1PktEj
+# Func Hash:
+155001820662893278
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim9chan_noteEjmmmj
+# Func Hash:
+45992945235089
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery3Sim9chan_parkEjj
+# Func Hash:
+2729105
+# Num Counters:
+2
+# Counter Values:
+2191095
+2157815
+
+_ZN6orrery3Sim9chan_tickEj
+# Func Hash:
+13633692775719789556
+# Num Counters:
+22
+# Counter Values:
+2213098
+2212914
+2268197
+2212914
+0
+0
+0
+0
+0
+0
+0
+0
+21819
+10941
+21819
+10941
+55283
+55283
+55283
+0
+2157815
+0
+
+_ZN6orrery3Sim9dest_noteERNS_4TileERNS0_7TtStateEjRKNS0_5TtDecEm
+# Func Hash:
+171570321
+# Num Counters:
+4
+# Counter Values:
+903369712
+309081318
+451673176
+309081318
+
+_ZN6orrery3Sim9dma_deferEjj
+# Func Hash:
+1245362583049304
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery3Sim9dma_pieceEjb
+# Func Hash:
+11515067635439306301
+# Num Counters:
+28
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim9eth_applyEj
+# Func Hash:
+15398050907996080030
+# Num Counters:
+6
+# Counter Values:
+327936
+163968
+124416
+0
+0
+0
+
+_ZN6orrery3Sim9in_share_ERNS0_7NocPortEmmb
+# Func Hash:
+3083321977192756626
+# Num Counters:
+19
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim9l1hot_setEj
+# Func Hash:
+2934752402286161
+# Num Counters:
+3
+# Counter Values:
+13640092
+38243
+0
+
+_ZN6orrery3Sim9mmio_bumpEjjj
+# Func Hash:
+17015691794943802225
+# Num Counters:
+15
+# Counter Values:
+568606579
+345102159
+345102159
+244415795
+100686364
+88371961
+18472048
+18472048
+18472048
+139799826
+76324288
+135132459
+0
+135132459
+135132459
+
+_ZN6orrery3Sim9mmio_use_ERNS_4HartEm
+# Func Hash:
+2898137343098596440
+# Num Counters:
+6
+# Counter Values:
+124274791
+0
+64491971
+124274791
+74538521
+64491971
+
+_ZN6orrery3Sim9mmio_wbitEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+590929880
+
+_ZN6orrery3Sim9mvmul_runERNS_11TensixFront3ThrEjmmPmS4_S4_S4_S4_
+# Func Hash:
+860
+# Num Counters:
+2
+# Counter Values:
+9579520
+9579520
+
+_ZN6orrery3Sim9noc_issueERNS_4TileEjjRKNS_6NocTxnE
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+23642042
+
+_ZN6orrery3Sim9pack_headERNS0_7TtStateEjm
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+3365348
+0
+
+_ZN6orrery3Sim9pack_q100ERNS_4TileERNS0_7TtStateEj
+# Func Hash:
+856
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim9req_vheadERNS0_6ReqNetEjj
+# Func Hash:
+2696401
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery3Sim9route_ackEjjjmj
+# Func Hash:
+9480982452802669752
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3Sim9stop_hartEjj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+512
+
+_ZN6orrery3Sim9wake_hartEjjm
+# Func Hash:
+2753681
+# Num Counters:
+2
+# Counter Values:
+46376
+46376
+
+_ZN6orrery3Sim9wtok_landERKNS0_5L1PktEm
+# Func Hash:
+188950541903692888
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery3Sim9wtok_takeEj
+# Func Hash:
+12064355502506346338
+# Num Counters:
+15
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery3SimC2ERNS_4ChipERKNS_6TimingE
+# Func Hash:
+10807282239013064720
+# Num Counters:
+47
+# Counter Values:
+88
+0
+0
+0
+0
+0
+0
+0
+0
+0
+88
+0
+0
+88
+0
+24
+24
+12
+0
+0
+0
+0
+0
+0
+88
+44
+220
+220
+220
+220
+220
+44
+44
+44
+440
+264
+220
+44
+44
+0
+0
+0
+0
+0
+0
+13552
+40656
+
+_ZN6orrery3SimD2Ev
+# Func Hash:
+442668739358792558
+# Num Counters:
+7
+# Counter Values:
+88
+0
+0
+0
+0
+0
+13552
+
+_ZN6orrery4Chip10decode_cmdERNS_4TileEjj
+# Func Hash:
+14590126898276949916
+# Num Counters:
+136
+# Counter Values:
+23640376
+0
+0
+0
+0
+0
+0
+23640376
+0
+0
+31720
+0
+0
+23640376
+23640376
+23640376
+23640376
+23640376
+23640376
+31720
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+259168
+0
+0
+14863880
+0
+0
+0
+0
+31720
+0
+0
+23640376
+23640376
+23640376
+23640376
+31720
+0
+0
+0
+0
+0
+0
+31720
+0
+0
+0
+0
+0
+0
+0
+0
+31720
+0
+0
+31720
+31720
+0
+0
+0
+0
+259168
+0
+0
+0
+0
+259168
+259168
+0
+0
+259168
+259168
+259168
+259168
+52679
+0
+0
+0
+0
+52679
+52679
+8432929
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+14863880
+14863880
+0
+0
+0
+11186056
+0
+11186056
+0
+0
+0
+0
+0
+0
+0
+0
+0
+23608656
+0
+0
+0
+0
+0
+0
+0
+0
+22065556
+22105108
+22065556
+259168
+22065556
+31720
+22065556
+
+_ZN6orrery4Chip10diag_fwregERKNS_4TileERKNS_6NocTxnEjPKNS_4HartEbj
+# Func Hash:
+16408856555347392585
+# Num Counters:
+23
+# Counter Values:
+23640376
+0
+23640376
+23640376
+14863880
+0
+14863880
+14863880
+4809533
+0
+23608656
+8432929
+4777813
+8432929
+8432929
+0
+23640376
+23640376
+0
+0
+0
+0
+0
+
+_ZN6orrery4Chip13add_dram_riscEv
+# Func Hash:
+5184612609571098747
+# Num Counters:
+7
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Chip15enable_trackingEv
+# Func Hash:
+185317261480104273
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZN6orrery4Chip16note_dram_beyondEjmj
+# Func Hash:
+2943556124255377
+# Num Counters:
+3
+# Counter Values:
+14753168
+14753168
+0
+
+_ZN6orrery4Chip18rd_bytes_or_unheldEjmPvj
+# Func Hash:
+13337564520628252898
+# Num Counters:
+10
+# Counter Values:
+14810120
+0
+11132296
+3677824
+3677824
+3677824
+3677824
+3677824
+3584
+0
+
+_ZN6orrery4Chip7ck_fillEv
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+103
+421888
+
+_ZN6orrery4Chip7deliverERNS_4TileERKNS_6NocTxnE
+# Func Hash:
+2578928249971635656
+# Num Counters:
+22
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Chip7tile_atEj
+# Func Hash:
+225280859
+# Num Counters:
+3
+# Counter Values:
+65208604
+65208604
+25006932
+
+_ZN6orrery4Chip8diag_logEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery4Chip8drisc_l1EjmPm
+# Func Hash:
+16588635003879126559
+# Num Counters:
+8
+# Counter Values:
+29835396
+29835396
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Chip8eth_tileEj
+# Func Hash:
+99163
+# Num Counters:
+2
+# Counter Values:
+322176
+322176
+
+_ZN6orrery4Chip8rd_bytesEjmPvj
+# Func Hash:
+13159330389876902891
+# Num Counters:
+18
+# Counter Values:
+259168
+0
+0
+0
+0
+448
+0
+0
+0
+0
+0
+0
+0
+259168
+0
+0
+0
+0
+
+_ZN6orrery4Chip8wr_bytesEjmPKvj
+# Func Hash:
+63257828326231110
+# Num Counters:
+20
+# Counter Values:
+3424004
+0
+0
+1501064
+0
+0
+113095
+0
+0
+0
+0
+0
+0
+0
+1870261
+1870261
+0
+0
+0
+0
+
+_ZN6orrery4Chip8wr_zerosEjmj
+# Func Hash:
+16141537963779609918
+# Num Counters:
+15
+# Counter Values:
+8082880
+0
+0
+2066048
+6016832
+24832
+0
+0
+6016832
+6016832
+0
+0
+0
+0
+6016832
+
+_ZN6orrery4Chip9boot_tileERNS_4TileE
+# Func Hash:
+12380053755596885588
+# Num Counters:
+38
+# Counter Values:
+15862
+222068
+15862
+31724
+2060
+28840
+2060
+1015168
+539308
+380688
+444136
+412412
+444136
+6217904
+31724
+444136
+31724
+317240
+63448
+380688
+380688
+0
+0
+0
+0
+0
+2884
+2472
+245140
+28840
+0
+0
+79310
+0
+0
+7210
+14420
+2884
+
+_ZN6orrery4Chip9note_diagEjRKNS0_9DiagFirstE
+# Func Hash:
+715418543249
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery4ChipC2ERKNS_8ChipSpecEj
+# Func Hash:
+9717433071395704526
+# Num Counters:
+13
+# Counter Values:
+103
+0
+0
+103
+103
+1030
+14420
+1442
+103
+0
+0
+824
+15862
+
+_ZN6orrery4RingINS_7PushRunEE2ItppEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery4RingINS_7PushRunEE4backEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1736662652
+
+_ZN6orrery4RingINS_7PushRunEE4growEm
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery4RingINS_7PushRunEE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+4249348578
+
+_ZN6orrery4RingINS_7PushRunEE9pop_frontEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+1457109632
+
+_ZN6orrery4RingINS_7PushRunEE9push_backERKS1_
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+1457180937
+0
+
+_ZN6orrery4RingINS_7PushRunEEixEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1736662652
+
+_ZN6orrery4RingIjE11pop_front_nEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+19159040
+
+_ZN6orrery4RingIjE12reserve_moreEj
+# Func Hash:
+45993064408785
+# Num Counters:
+3
+# Counter Values:
+103830540
+103794487
+36053
+
+_ZN6orrery4RingIjE4growEm
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+36192
+4840791
+
+_ZN6orrery4RingIjE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1251516137
+
+_ZN6orrery4RingIjE6push_nEPKjj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+84538380
+
+_ZN6orrery4RingIjE9pop_frontEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+953899084
+
+_ZN6orrery4RingIjE9push_backERKj
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+855789452
+139
+
+_ZN6orrery4RingIjEixEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1383711013
+
+_ZN6orrery4RingImE11pop_front_nEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+31715280
+
+_ZN6orrery4RingImE12reserve_moreEj
+# Func Hash:
+45993064408785
+# Num Counters:
+3
+# Counter Values:
+19159040
+19159040
+0
+
+_ZN6orrery4RingImE2ItmmEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery4RingImE2ItpLEl
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+160563069
+
+_ZN6orrery4RingImE2ItppEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+160235371
+
+_ZN6orrery4RingImE4backEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+513965181
+
+_ZN6orrery4RingImE4growEm
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+8864
+567296
+
+_ZN6orrery4RingImE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+714627196
+
+_ZN6orrery4RingImE8push_seqEmmj
+# Func Hash:
+4752426705
+# Num Counters:
+3
+# Counter Values:
+19159040
+909703753
+293751735
+
+_ZN6orrery4RingImE9pop_frontEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+714627196
+
+_ZN6orrery4RingImE9push_backERKm
+# Func Hash:
+2749585
+# Num Counters:
+2
+# Counter Values:
+957319052
+8864
+
+_ZN6orrery4RingImEixEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+546781233
+
+_ZN6orrery4Tile10overlay_rdEj
+# Func Hash:
+7051227632233788262
+# Num Counters:
+12
+# Counter Values:
+87014854
+0
+0
+0
+1073044
+7171884
+24755455
+0
+0
+0
+54014471
+0
+
+_ZN6orrery4Tile10overlay_wrEjj
+# Func Hash:
+1031993648083507255
+# Num Counters:
+18
+# Counter Values:
+50009977
+0
+0
+50009977
+28558
+0
+0
+24344516
+25452384
+184519
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Tile11watch_remapEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+15862
+
+_ZN6orrery4Tile12mark_droppedEjj
+# Func Hash:
+11748130201708274310
+# Num Counters:
+6
+# Counter Values:
+61376
+0
+61376
+61376
+480
+14862336
+
+_ZN6orrery4Tile13clear_droppedEjj
+# Func Hash:
+16633428208884722451
+# Num Counters:
+7
+# Counter Values:
+89788
+0
+89788
+89788
+89788
+89788
+14742160
+
+_ZN6orrery4Tile13eth_mmio_rd32EjjPjPb
+# Func Hash:
+17208840630145771330
+# Num Counters:
+25
+# Counter Values:
+92266571
+184533142
+0
+330982
+1686544
+330982
+0
+0
+330982
+330982
+330982
+3264
+165491
+1741
+165491
+1523
+1355050
+91258064
+90580539
+677525
+677525
+677525
+0
+512
+512
+
+_ZN6orrery4Tile13eth_mmio_wr32EjjjPb
+# Func Hash:
+1067373880797073057
+# Num Counters:
+26
+# Counter Values:
+1972140
+3943256
+1536
+621952
+625024
+621952
+0
+0
+621952
+621952
+163968
+0
+0
+0
+0
+39552
+0
+163968
+39552
+0
+0
+5632
+1348652
+1343020
+1348652
+1348652
+
+_ZN6orrery4Tile14dram_mmio_rd32EjjPjPb
+# Func Hash:
+5140523353183288569
+# Num Counters:
+16
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Tile14dram_mmio_wr32EjjjPb
+# Func Hash:
+15964193553824604397
+# Num Counters:
+16
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Tile15copy_state_fromERKS0_
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+1848
+9240
+
+_ZN6orrery4Tile15set_core_activeEjb
+# Func Hash:
+2696401
+# Num Counters:
+2
+# Counter Values:
+82760
+46376
+
+_ZN6orrery4Tile3amoERNS_4HartEjjjPj
+# Func Hash:
+13114864757601959715
+# Num Counters:
+17
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Tile3ttiERNS_4HartEj
+# Func Hash:
+12780015624519720834
+# Num Counters:
+16
+# Counter Values:
+663592578
+0
+0
+663592578
+663592578
+0
+663592578
+0
+482300216
+81787851
+78983981
+62862200
+102308381
+62862200
+22558905
+79749476
+
+_ZN6orrery4Tile4loadERNS_4HartEjjPjPb
+# Func Hash:
+7192340393482437984
+# Num Counters:
+12
+# Counter Values:
+775677448
+775677448
+306320404
+221904116
+0
+118514
+0
+0
+0
+0
+1625207
+0
+
+_ZN6orrery4Tile5fetchERNS_4HartEj
+# Func Hash:
+56973286009541720
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZN6orrery4Tile5storeERNS_4HartEjjjPb
+# Func Hash:
+14009835658635191562
+# Num Counters:
+18
+# Counter Values:
+793453790
+793453790
+190277886
+190277886
+190277886
+190277886
+190277886
+268794334
+190277886
+144068
+190133818
+190133818
+190133818
+173944321
+158055622
+158055622
+0
+0
+
+_ZN6orrery4Tile6loadedERNS_4HartE
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+467731837
+467731837
+
+_ZN6orrery4Tile6noc_rdEjj
+# Func Hash:
+16530667373395319376
+# Num Counters:
+55
+# Counter Values:
+99480293
+32339146
+99480293
+32339146
+0
+297800
+297800
+297800
+297800
+297800
+297800
+297800
+297800
+297800
+297800
+29361146
+1396606
+29361146
+1396606
+0
+67141147
+0
+0
+0
+67141147
+0
+14483005
+46997310
+14483005
+32514305
+32514305
+32514305
+0
+20107517
+0
+0
+20107517
+0
+0
+448
+17936
+17936
+0
+0
+0
+62270
+0
+0
+1619073
+4274217
+8440877
+0
+3587178
+2123902
+0
+
+_ZN6orrery4Tile6noc_wrEjjj
+# Func Hash:
+3978361989603719599
+# Num Counters:
+51
+# Counter Values:
+135132459
+135027819
+135132459
+135027819
+0
+23939712
+689623
+15523763
+23645737
+377776
+8812685
+4750924
+0
+0
+9096328
+23939712
+611183
+0
+0
+0
+23640376
+0
+0
+23640376
+0
+0
+0
+0
+0
+0
+0
+68768
+0
+0
+68768
+68768
+1100288
+1031520
+17936
+0
+0
+0
+17936
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery4Tile8debug_rdEj
+# Func Hash:
+2294884379556954393
+# Num Counters:
+12
+# Counter Values:
+20092746
+0
+0
+0
+10046373
+8763072
+1283301
+0
+0
+0
+0
+0
+
+_ZN6orrery4Tile8debug_wrEjj
+# Func Hash:
+14096560718833255305
+# Num Counters:
+50
+# Counter Values:
+334504
+334504
+0
+0
+0
+0
+0
+0
+251744
+0
+0
+19984
+2048
+10240
+0
+0
+4096
+1024
+512
+512
+1536
+1536
+0
+0
+89680
+0
+0
+89680
+35872
+44840
+26904
+26904
+26904
+35872
+26904
+8968
+8968
+8968
+44840
+8968
+8968
+8968
+8968
+8968
+8968
+8968
+0
+0
+0
+0
+
+_ZN6orrery4Tile9code_pageERNS_4HartEjPPNS_9ReadTrackE
+# Func Hash:
+10509362120341504917
+# Num Counters:
+7
+# Counter Values:
+40102607
+0
+40102607
+40102607
+40102607
+40102607
+40102607
+
+_ZN6orrery4Tile9mmio_rd32EjjPj
+# Func Hash:
+8729937438412141960
+# Num Counters:
+77
+# Counter Values:
+247452928
+0
+0
+0
+0
+0
+0
+0
+0
+0
+92266571
+1686544
+0
+0
+55087515
+90107841
+90580027
+472186
+90107841
+35020326
+55087515
+55087515
+20092746
+245766384
+20092746
+38807958
+225673638
+38807958
+60672335
+186865680
+60672335
+87014854
+126193345
+87014854
+653664
+39178491
+653664
+0
+0
+0
+0
+0
+653664
+653664
+35521411
+38524827
+35521411
+35160076
+0
+1565591
+361335
+1565591
+5423776
+0
+28532044
+0
+0
+28532044
+28532044
+2976512
+3003416
+2976512
+0
+0
+0
+0
+0
+0
+0
+0
+1263872
+1712640
+26904
+26904
+26904
+0
+0
+
+_ZN6orrery4Tile9mmio_wr32Ejjj
+# Func Hash:
+3270699731374306216
+# Num Counters:
+113
+# Counter Values:
+466967782
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1972140
+629120
+629120
+629120
+629120
+0
+0
+221269
+1340972
+1343020
+2048
+1340972
+1119703
+221269
+221269
+8968
+466338662
+8968
+0
+0
+334504
+466329694
+334504
+72163675
+465995190
+72163675
+62968784
+393831515
+62968784
+50009977
+330862731
+50009977
+47791616
+280852754
+47791616
+0
+0
+47791616
+47791616
+3900736
+233061138
+3900736
+0
+0
+0
+0
+0
+0
+0
+3900736
+3900736
+175800626
+229160402
+175800626
+0
+0
+175800626
+175800626
+80712
+0
+0
+175719914
+0
+165403604
+175800626
+165403604
+10112022
+165688604
+22122176
+53359776
+22122176
+6628032
+20917920
+15494144
+0
+0
+15494144
+15494144
+1710336
+0
+0
+0
+0
+0
+0
+1712640
+31237600
+1712640
+0
+0
+0
+0
+1712640
+0
+29524960
+29524960
+29524960
+0
+0
+449598608
+
+_ZN6orrery4bitsILj0ELj0EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+163509384
+0
+0
+
+_ZN6orrery4bitsILj11ELj7EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+1163657400
+0
+0
+
+_ZN6orrery4bitsILj11ELj8EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+138728489
+0
+0
+
+_ZN6orrery4bitsILj12ELj10EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj13ELj10EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj13ELj4EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+105777920
+0
+0
+
+_ZN6orrery4bitsILj14ELj12EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+451802538
+0
+0
+
+_ZN6orrery4bitsILj14ELj14EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+2472
+0
+0
+
+_ZN6orrery4bitsILj15ELj0EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+38449636
+0
+0
+
+_ZN6orrery4bitsILj15ELj13EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj15ELj14EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj16ELj16EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj17ELj17EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj19ELj15EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+956790449
+0
+0
+
+_ZN6orrery4bitsILj1ELj0EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+259168
+0
+0
+
+_ZN6orrery4bitsILj1ELj1EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+152715105
+0
+0
+
+_ZN6orrery4bitsILj22ELj16EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+80906690
+0
+0
+
+_ZN6orrery4bitsILj23ELj14EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+105777920
+0
+0
+
+_ZN6orrery4bitsILj23ELj23EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+724464771
+0
+0
+
+_ZN6orrery4bitsILj24ELj20EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+928761830
+0
+0
+
+_ZN6orrery4bitsILj26ELj18EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj26ELj25EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery4bitsILj2ELj2EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj30ELj25EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+138728489
+0
+0
+
+_ZN6orrery4bitsILj30ELj27EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4bitsILj31ELj20EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+28028619
+0
+0
+
+_ZN6orrery4bitsILj31ELj25EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery4bitsILj31ELj27EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery4bitsILj31ELj31EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+162368865
+0
+0
+
+_ZN6orrery4bitsILj3ELj2EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+259168
+0
+0
+
+_ZN6orrery4bitsILj3ELj3EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+38245088
+0
+0
+
+_ZN6orrery4bitsILj4ELj4EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+38504256
+0
+0
+
+_ZN6orrery4bitsILj5ELj5EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+47280752
+0
+0
+
+_ZN6orrery4bitsILj6ELj0EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZN6orrery4bitsILj6ELj2EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+1190809492
+0
+0
+
+_ZN6orrery4bitsILj6ELj6EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+31720
+0
+0
+
+_ZN6orrery4bitsILj7ELj7EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+162368865
+0
+0
+
+_ZN6orrery4bitsILj8ELj8EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23608656
+0
+0
+
+_ZN6orrery4bitsILj9ELj9EEEjj
+# Func Hash:
+3794648
+# Num Counters:
+3
+# Counter Values:
+23640376
+0
+0
+
+_ZN6orrery4failEPKcz
+# Func Hash:
+25
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery5fieldEjjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+114530720
+
+_ZN6orrery5tt_opEh
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+41806508
+
+_ZN6orrery6System10async_loopEj
+# Func Hash:
+13406099584843874199
+# Num Counters:
+64
+# Counter Values:
+454
+191672
+227
+191124
+191124
+191124
+191376
+382498
+191376
+71553
+71553
+71553
+71778
+71553
+190944
+71778
+191443
+190944
+71553
+143106
+71553
+0
+0
+227
+191443
+321
+225
+191122
+191122
+191122
+191122
+191122
+0
+0
+71722
+0
+0
+508
+119432
+508
+477984
+477983
+119496
+158208
+0
+0
+0
+0
+119496
+119496
+158208
+0
+0
+0
+0
+0
+158208
+158208
+0
+0
+0
+259
+119171
+259
+
+_ZN6orrery6System10async_pickEmj
+# Func Hash:
+12153845318068450163
+# Num Counters:
+58
+# Counter Values:
+191122
+6115904
+119395
+3744370
+218309
+6985888
+134897
+27403964
+64957
+6115904
+120755
+5996509
+5995149
+0
+23980596
+2867149
+522000
+0
+0
+0
+0
+0
+0
+0
+0
+2402801
+1581945
+3128000
+2402801
+0
+0
+0
+0
+0
+78657
+441824
+78657
+2686399
+2686176
+66131
+238625
+66131
+1581945
+1343442
+1343320
+47749
+71500
+143126
+71500
+0
+0
+71626
+0
+0
+0
+0
+0
+119496
+
+_ZN6orrery6System10run_async_EmRKSt8functionIFbjEEb
+# Func Hash:
+13243066828111007706
+# Num Counters:
+33
+# Counter Values:
+227
+2
+2
+454
+7264
+2
+227
+0
+0
+0
+227
+227
+0
+0
+0
+227
+0
+0
+0
+227
+0
+227
+0
+0
+0
+0
+0
+0
+227
+227
+163
+0
+7264
+
+_ZN6orrery6System10run_windowEm
+# Func Hash:
+4752426705
+# Num Counters:
+3
+# Counter Values:
+996
+31872
+31872
+
+_ZN6orrery6System10take_chipsEj
+# Func Hash:
+11284702680491709181
+# Num Counters:
+6
+# Counter Values:
+1992
+3984
+31872
+31872
+0
+0
+
+_ZN6orrery6System3runEmRKSt8functionIFbvEE
+# Func Hash:
+3683208947684511611
+# Num Counters:
+9
+# Counter Values:
+132
+996
+31872
+0
+678
+0
+864
+66
+4224
+
+_ZN6orrery6System5levelEv
+# Func Hash:
+8018933976024114095
+# Num Counters:
+6
+# Counter Values:
+70918
+70918
+0
+0
+0
+0
+
+_ZN6orrery6System6workerEj
+# Func Hash:
+4405303178217294692
+# Num Counters:
+5
+# Counter Values:
+2
+1225
+2
+227
+1223
+
+_ZN6orrery6System7run_setEv
+# Func Hash:
+13670178586507334465
+# Num Counters:
+9
+# Counter Values:
+996
+0
+0
+0
+0
+1992
+514
+0
+31872
+
+_ZN6orrery6System7set_nowEm
+# Func Hash:
+1421284643247185
+# Num Counters:
+4
+# Counter Values:
+70720
+2263040
+0
+0
+
+_ZN6orrery6System8handoverEv
+# Func Hash:
+6401295861189476704
+# Num Counters:
+25
+# Counter Values:
+996
+31872
+5760
+5760
+0
+0
+0
+0
+0
+0
+5760
+5760
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+31872
+
+_ZN6orrery6System8level_toEm
+# Func Hash:
+13088177178740550417
+# Num Counters:
+7
+# Counter Values:
+2
+2
+0
+0
+0
+2
+2
+
+_ZN6orrery6System8run_chipEjmj
+# Func Hash:
+171836561
+# Num Counters:
+5
+# Counter Values:
+151368
+0
+3968
+151304
+147400
+
+_ZN6orrery6System9run_asyncEmRKSt8functionIFbjEE
+# Func Hash:
+2930346970940504
+# Num Counters:
+3
+# Counter Values:
+225
+0
+0
+
+_ZN6orrery6SystemC2ESt6vectorIPNS_3SimESaIS3_EES1_IS1_INS0_4LinkESaIS6_EESaIS8_EEmj
+# Func Hash:
+6959966738516401084
+# Num Counters:
+54
+# Counter Values:
+2
+0
+0
+0
+0
+64
+0
+0
+0
+4
+0
+0
+0
+0
+0
+0
+2
+0
+0
+0
+0
+0
+0
+64
+896
+256
+512
+256
+512
+512
+64
+64
+64
+62
+64
+64
+64
+256
+2048
+256
+64
+2048
+65536
+1984
+20400
+1984
+2
+2
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery6SystemD2Ev
+# Func Hash:
+185286008275013969
+# Num Counters:
+5
+# Counter Values:
+2
+0
+0
+2
+4
+
+_ZN6orrery6Timing6rem_ofEmmmm
+# Func Hash:
+184482471554155358
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZN6orrery6TimingC2Ev
+# Func Hash:
+5634642435452848881
+# Num Counters:
+10
+# Counter Values:
+103
+1854
+26368
+26368
+5768
+4944
+206
+0
+309
+15141
+
+_ZN6orrery7MemPage10pool_statsEPmS1_S1_
+# Func Hash:
+11040773201
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZN6orrery7MemPage12forget_freshEv
+# Func Hash:
+171517457
+# Num Counters:
+4
+# Counter Values:
+48410
+48369
+48384
+48369
+
+_ZN6orrery7MemPage4makeEPNS_9SparseMemEm
+# Func Hash:
+3128075172668337486
+# Num Counters:
+9
+# Counter Values:
+2506647
+2506647
+2506647
+0
+1334
+341504
+48
+12288
+167937
+
+_ZN6orrery7MemPage4trimEv
+# Func Hash:
+1452345863509080
+# Num Counters:
+5
+# Counter Values:
+126
+22834
+91
+22331
+91
+
+_ZN6orrery7MemPage6unmakeEPS0_
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+2506647
+167937
+
+_ZN6orrery7RvBpred4jumpEjj
+# Func Hash:
+46199222928223
+# Num Counters:
+3
+# Counter Values:
+41454185
+0
+35338349
+
+_ZN6orrery7RvBpred5extraEjbb
+# Func Hash:
+4349127317860219796
+# Num Counters:
+7
+# Counter Values:
+428701628
+428701628
+428701628
+428701628
+301789154
+27326469
+359467208
+
+_ZN6orrery7RvBpred9extra_anyEjbb
+# Func Hash:
+5229676524559810789
+# Num Counters:
+15
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery7WordMap3setEjm
+# Func Hash:
+15540539039257469066
+# Num Counters:
+5
+# Counter Values:
+164514158
+29968
+347026595
+163579490
+934668
+
+_ZN6orrery7WordMap4growEv
+# Func Hash:
+14045226065
+# Num Counters:
+4
+# Counter Values:
+29968
+18960
+704512
+352256
+
+_ZN6orrery7WordMap4hashEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+202987201
+
+_ZN6orrery8RvIcache10fetch_lineEj
+# Func Hash:
+14396594270665915286
+# Num Counters:
+16
+# Counter Values:
+410982513
+410982513
+410982513
+612152695
+329733337
+57927650
+95634381
+57927650
+23321526
+23321526
+8754249
+0
+0
+0
+0
+0
+
+_ZN6orrery8RvIcache10invalidateEv
+# Func Hash:
+45992731546833
+# Num Counters:
+3
+# Counter Values:
+766920
+766920
+98165760
+
+_ZN6orrery8RvIcache13fetch_line_atEjm
+# Func Hash:
+10976044120
+# Num Counters:
+6
+# Counter Values:
+410982513
+0
+0
+0
+81249176
+0
+
+_ZN6orrery8RvIcache13fetch_orderedEjPm
+# Func Hash:
+189231051722265688
+# Num Counters:
+5
+# Counter Values:
+2663509525
+410982513
+0
+0
+0
+
+_ZN6orrery8RvIcache4homeEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery8RvIcache6forgetEj
+# Func Hash:
+423301591929263907
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery8RvL1Port4takeEmj
+# Func Hash:
+14056423217588049542
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery8cls_nameENS_3ClsE
+# Func Hash:
+2008
+# Num Counters:
+1
+# Counter Values:
+191672
+
+_ZN6orrery8sfpu_madEjjj
+# Func Hash:
+13502445450992859770
+# Num Counters:
+44
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery9CodeShareC2Ev
+# Func Hash:
+171517969
+# Num Counters:
+4
+# Counter Values:
+103
+0
+0
+0
+
+_ZN6orrery9CodeShareD2Ev
+# Func Hash:
+337
+# Num Counters:
+2
+# Counter Values:
+103
+39084
+
+_ZN6orrery9ReadTrack10read_smallEmj
+# Func Hash:
+3461626393101618056
+# Num Counters:
+7
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery9ReadTrack4SeenC2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery9ReadTrack4hostEmj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery9ReadTrack4readEmj
+# Func Hash:
+174663185
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZN6orrery9ReadTrack5wroteEmj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery9ReadTrack9copy_fromERKS0_
+# Func Hash:
+19458655850833
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZN6orrery9SparseMem10drop_pagesEPKmj
+# Func Hash:
+19458790339665
+# Num Counters:
+3
+# Counter Values:
+234154
+465814
+449826
+
+_ZN6orrery9SparseMem10host_writeEmPKvj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+132880
+0
+
+_ZN6orrery9SparseMem10share_codeEmRNS_9CodeShareE
+# Func Hash:
+842797650278809207
+# Num Counters:
+13
+# Counter Values:
+40102607
+0
+35803615
+40102607
+4298992
+10768
+3052591
+1059768
+1059768
+1059768
+0
+39084
+147549
+
+_ZN6orrery9SparseMem10write_slowEmPKvj
+# Func Hash:
+15881713428984752222
+# Num Counters:
+21
+# Counter Values:
+88127053
+0
+0
+0
+90258906
+33895879
+27688689
+29099187
+27688689
+33895879
+29099187
+17798
+112623
+17798
+2806293
+112623
+2806293
+2806293
+0
+971709
+10438
+
+_ZN6orrery9SparseMem11write_zerosEmj
+# Func Hash:
+17783315059020155161
+# Num Counters:
+18
+# Counter Values:
+21449050
+0
+0
+0
+32243909
+2509569
+687999
+771223
+687999
+2509569
+771223
+448016
+1440901
+448016
+1440901
+1440901
+8128
+215588
+
+_ZN6orrery9SparseMem15enable_trackingEPNS_12ReadTrackCtlE
+# Func Hash:
+5109421452456074251
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZN6orrery9SparseMem4wr32Emj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+259168
+
+_ZN6orrery9SparseMem5clearEv
+# Func Hash:
+1380689
+# Num Counters:
+3
+# Counter Values:
+50354
+6388480
+78574
+
+_ZN6orrery9SparseMem5writeEmPKvj
+# Func Hash:
+12975924331618742320
+# Num Counters:
+13
+# Counter Values:
+10003003
+3670261
+3670261
+3670261
+3670261
+3670261
+3670261
+3670261
+3670261
+3670261
+3526374
+3657974
+3526374
+
+_ZN6orrery9SparseMem7page_rwEm
+# Func Hash:
+17907573751926640008
+# Num Counters:
+4
+# Counter Values:
+9000469
+1695750
+971709
+1493722
+
+_ZN6orrery9SparseMem7releaseEPNS_7MemPageE
+# Func Hash:
+171570321
+# Num Counters:
+4
+# Counter Values:
+10390711
+2506647
+4464167
+2506647
+
+_ZN6orrery9SparseMem7wr_coreEmjj
+# Func Hash:
+10425086095706259965
+# Num Counters:
+13
+# Counter Values:
+158055622
+158055622
+158055622
+158055622
+158055622
+158055622
+158055622
+158055622
+76405198
+103854331
+76405198
+70730186
+1430520
+
+_ZN6orrery9SparseMem8remappedEm
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+2858128
+2823045
+
+_ZN6orrery9SparseMem8slot_ptrEm
+# Func Hash:
+2930361922033165
+# Num Counters:
+4
+# Counter Values:
+3088596
+2886875
+2886875
+9703
+
+_ZN6orrery9SparseMem9copy_fromERKS0_
+# Func Hash:
+12281997018452512973
+# Num Counters:
+5
+# Counter Values:
+1944
+666624
+41216
+0
+0
+
+_ZN6orrery9SparseMem9drop_slotEm
+# Func Hash:
+174662865
+# Num Counters:
+2
+# Counter Values:
+6601
+6284
+
+_ZN6orrery9SparseMemC2EOS0_
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZN6orrery9SparseMemC2Em
+# Func Hash:
+2741393
+# Num Counters:
+2
+# Counter Values:
+32548
+31724
+
+_ZN6orrery9SparseMemD2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+32548
+
+_ZN6orrery9SparseMemaSEOS0_
+# Func Hash:
+176235608
+# Num Counters:
+2
+# Counter Values:
+15862
+15862
+
+_ZN6orrery9rv32_stepERNS_4HartE
+# Func Hash:
+11269399085368732947
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+0
+
+_ZN6orrery9tt_decodeEjPNS_6TtInstE
+# Func Hash:
+187543166921807386
+# Num Counters:
+3
+# Counter Values:
+40998538
+0
+114530720
+
+_ZN6orrery9tt_disasmB5cxx11ERKNS_6TtInstE
+# Func Hash:
+13338308706608919260
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZNK6orrery11TensixFront11push_startsEjRSt6vectorISt4pairIjbESaIS3_EE
+# Func Hash:
+1380689
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZNK6orrery11TensixFront12ahead_issuedEjlm
+# Func Hash:
+26029123421
+# Num Counters:
+4
+# Counter Values:
+948881237
+769168473
+531262701
+392483220
+
+_ZNK6orrery11TensixFront12thread_emptyEj
+# Func Hash:
+6350495
+# Num Counters:
+3
+# Counter Values:
+1565591
+1565591
+1204256
+
+_ZNK6orrery11TensixFront13ahead_waitingEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1646303
+
+_ZNK6orrery11TensixFront13expanding_nowEj
+# Func Hash:
+99292
+# Num Counters:
+3
+# Counter Values:
+903580397
+902430352
+902430352
+
+_ZNK6orrery11TensixFront14push_thresholdEj
+# Func Hash:
+10137717325607122604
+# Num Counters:
+13
+# Counter Values:
+775997866
+0
+117413838
+750586511
+117413838
+750588123
+750586511
+706870721
+640869710
+47688833
+316872
+56390659
+1539926
+
+_ZNK6orrery11TensixFront8ahead_leEjm
+# Func Hash:
+703775474776
+# Num Counters:
+4
+# Counter Values:
+33361583
+164245
+33197370
+33197338
+
+_ZNK6orrery11TensixFront8bufferedEj
+# Func Hash:
+12225157033232502748
+# Num Counters:
+17
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery11TensixFront8can_pushEjb
+# Func Hash:
+2060417684655256743
+# Num Counters:
+7
+# Counter Values:
+902014806
+1150045
+80712
+264060457
+0
+636406720
+154881086
+
+_ZNK6orrery11TensixFront8mop_idleEj
+# Func Hash:
+6350493
+# Num Counters:
+3
+# Counter Values:
+5423776
+5423776
+5423776
+
+_ZNK6orrery11TensixFront9expandingEj
+# Func Hash:
+1551
+# Num Counters:
+3
+# Counter Values:
+2340091745
+2296297180
+2288589020
+
+_ZNK6orrery11TensixFront9occupancyEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1646303
+
+_ZNK6orrery11TensixFront9push_addsEjjb
+# Func Hash:
+7447549464085297706
+# Num Counters:
+11
+# Counter Values:
+246511183
+40632512
+10482432
+2774272
+155845780
+195396239
+39550459
+52992
+10898398
+161522370
+31174679
+
+_ZNK6orrery3Sim10chan_statsEj
+# Func Hash:
+99163
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZNK6orrery3Sim10clone_ontoERNS_4ChipE
+# Func Hash:
+172562456
+# Num Counters:
+2
+# Counter Values:
+12
+0
+
+_ZNK6orrery3Sim10in_free_ofERKNS0_7NocPortEb
+# Func Hash:
+99150
+# Num Counters:
+4
+# Counter Values:
+7433740
+0
+0
+0
+
+_ZNK6orrery3Sim10mmio_seq4kEjj
+# Func Hash:
+11262329944
+# Num Counters:
+2
+# Counter Values:
+22338874
+6203809
+
+_ZNK6orrery3Sim10mmio_seq64Ejj
+# Func Hash:
+11262329944
+# Num Counters:
+2
+# Counter Values:
+22338874
+16135065
+
+_ZNK6orrery3Sim10rfifo_waitEjjj
+# Func Hash:
+6350555
+# Num Counters:
+3
+# Counter Values:
+124719842
+124719842
+3884483
+
+_ZNK6orrery3Sim11admitted_goEm
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+386655565
+367444279
+
+_ZNK6orrery3Sim11hart_configEjRKNS_4TileERNS0_8HartInfoE
+# Func Hash:
+4526599865889332635
+# Num Counters:
+18
+# Counter Values:
+46376
+23188
+22420
+23188
+22420
+22420
+22420
+0
+0
+0
+46376
+23188
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim11niu_ser_dstEjjm
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+2456978
+0
+
+_ZNK6orrery3Sim11tensix_viewEj
+# Func Hash:
+14353554537747692038
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim11tt_prefetchEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+1227739606
+
+_ZNK6orrery3Sim11tt_scale_ofEj
+# Func Hash:
+6790925721729250516
+# Num Counters:
+8
+# Counter Values:
+13552
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim11turn_assertEjPKc
+# Func Hash:
+185224444452082769
+# Num Counters:
+4
+# Counter Values:
+23642042
+0
+0
+0
+
+_ZNK6orrery3Sim12cmd_buf_busyEjjj
+# Func Hash:
+1564
+# Num Counters:
+1
+# Counter Values:
+29361146
+
+_ZNK6orrery3Sim12dram_row_hitEjmm
+# Func Hash:
+3205192638940992103
+# Num Counters:
+15
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim12mcdr_readersEjm
+# Func Hash:
+1245350938088536
+# Num Counters:
+5
+# Counter Values:
+62632
+9645328
+41492
+9608438
+9603836
+
+_ZNK6orrery3Sim12touches_doneEmj
+# Func Hash:
+92950200764666968
+# Num Counters:
+5
+# Counter Values:
+522283617
+514252480
+888992
+5831023
+888992
+
+_ZNK6orrery3Sim13dma_must_waitEjm
+# Func Hash:
+406700954
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZNK6orrery3Sim13effect_strictEj
+# Func Hash:
+6759932232482609434
+# Num Counters:
+20
+# Counter Values:
+138690074
+745
+133657
+32421
+129330752
+0
+4321788
+0
+45270
+4276648
+4276518
+0
+4903132
+0
+1793204
+1793204
+1793204
+4903132
+1793204
+4321788
+
+_ZNK6orrery3Sim13prefetch_nextEmj
+# Func Hash:
+15265018588908556910
+# Num Counters:
+7
+# Counter Values:
+1190001225
+58140873
+606711407
+304015457
+302695950
+302695950
+206755246
+
+_ZNK6orrery3Sim13resp_nic_fullERKNS0_5L1NetEm
+# Func Hash:
+7689304882118747323
+# Num Counters:
+4
+# Counter Values:
+9917083
+9917083
+0
+0
+
+_ZNK6orrery3Sim14agent_admittedEm
+# Func Hash:
+26008483805
+# Num Counters:
+5
+# Counter Values:
+1662895632
+841258323
+841258323
+1571530185
+841258323
+
+_ZNK6orrery3Sim14t_cur_time_ethEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+495074
+
+_ZNK6orrery3Sim15must_wait_localEmmj
+# Func Hash:
+12198797343596713352
+# Num Counters:
+18
+# Counter Values:
+1574593576
+25215123
+251328437
+1538345261
+1549378453
+1538345261
+1538345261
+240295245
+507905100
+1090655431
+507905100
+861479088
+39320343
+775420724
+24596151
+24596151
+24596151
+24596151
+
+_ZNK6orrery3Sim15read_min_cyclesEj
+# Func Hash:
+715420407309
+# Num Counters:
+3
+# Counter Values:
+11186056
+5593036
+5593020
+
+_ZNK6orrery3Sim16dram_port_cyclesEm
+# Func Hash:
+2696280
+# Num Counters:
+2
+# Counter Values:
+11186056
+5593020
+
+_ZNK6orrery3Sim16l1_nflits_coarseEjm
+# Func Hash:
+11228775512
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZNK6orrery3Sim16write_sent_earlyERKNS0_7NocPortEj
+# Func Hash:
+6350478
+# Num Counters:
+4
+# Counter Values:
+4243472
+0
+0
+0
+
+_ZNK6orrery3Sim16write_sent_earlyEj
+# Func Hash:
+406386333
+# Num Counters:
+4
+# Counter Values:
+8485608
+0
+0
+0
+
+_ZNK6orrery3Sim17net_link_held_nowEmm
+# Func Hash:
+6416283
+# Num Counters:
+1
+# Counter Values:
+2212
+
+_ZNK6orrery3Sim18must_wait_admittedEmmj
+# Func Hash:
+99226
+# Num Counters:
+3
+# Counter Values:
+1276240067
+802426023
+517115844
+
+_ZNK6orrery3Sim1HEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+12175182812
+
+_ZNK6orrery3Sim2hqEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+764440559
+
+_ZNK6orrery3Sim2tqEjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1269041932
+
+_ZNK6orrery3Sim3chqEj
+# Func Hash:
+406119323
+# Num Counters:
+6
+# Counter Values:
+12265410
+0
+12265410
+0
+12265410
+12265410
+
+_ZNK6orrery3Sim3nowEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+11280
+
+_ZNK6orrery3Sim4RingINS0_9L1TransitEE5emptyEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+3017518567
+
+_ZNK6orrery3Sim4RingINS0_9L1TransitEE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+5944366656
+
+_ZNK6orrery3Sim4RingIjE5emptyEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+1142984484
+
+_ZNK6orrery3Sim4RingIjE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+567290437
+
+_ZNK6orrery3Sim4TEntgtERKS1_
+# Func Hash:
+406193948
+# Num Counters:
+2
+# Counter Values:
+737077594
+590755148
+
+_ZNK6orrery3Sim4hopsEjjj
+# Func Hash:
+54104
+# Num Counters:
+3
+# Counter Values:
+45184224
+24063668
+24063668
+
+_ZNK6orrery3Sim5L1Net6qemptyEj
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+6837206224
+
+_ZNK6orrery3Sim5L1Net6qfrontEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+3655634924
+
+_ZNK6orrery3Sim5op_dlEjj
+# Func Hash:
+702752064600
+# Num Counters:
+4
+# Counter Values:
+903369712
+0
+0
+0
+
+_ZNK6orrery3Sim5wr_rqERKNS_6NocTxnE
+# Func Hash:
+26025502687
+# Num Counters:
+5
+# Counter Values:
+21837418
+0
+0
+0
+0
+
+_ZNK6orrery3Sim6Fifo322atEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery3Sim6Fifo324sizeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+170743507
+
+_ZNK6orrery3Sim6Fifo325emptyEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+359229317
+
+_ZNK6orrery3Sim6Fifo325frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+487389941
+
+_ZNK6orrery3Sim6g0_twoEjPjS1_
+# Func Hash:
+4109250777556851041
+# Num Counters:
+6
+# Counter Values:
+3478402
+162882
+3315520
+517824
+0
+0
+
+_ZNK6orrery3Sim6isa_dlEj
+# Func Hash:
+12929981531030270407
+# Num Counters:
+26
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim6niu_onEv
+# Func Hash:
+1568
+# Num Counters:
+1
+# Counter Values:
+29727760
+
+_ZNK6orrery3Sim6rd_capEj
+# Func Hash:
+408807535565639219
+# Num Counters:
+7
+# Counter Values:
+16779092
+0
+0
+0
+0
+10516988
+6262104
+
+_ZNK6orrery3Sim7EvQueue3FargtERKS2_
+# Func Hash:
+406193948
+# Num Counters:
+2
+# Counter Values:
+41058146
+35948115
+
+_ZNK6orrery3Sim7EvQueue5emptyEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery3Sim7EvQueue8slot_minEjPmPj
+# Func Hash:
+7456295594816038270
+# Num Counters:
+6
+# Counter Values:
+811658566
+429800726
+296216091
+85641749
+0
+0
+
+_ZNK6orrery3Sim7EvQueue9slot_busyEj
+# Func Hash:
+99291
+# Num Counters:
+3
+# Counter Values:
+909608493
+555188492
+195599157
+
+_ZNK6orrery3Sim7niu_serERKNS_4TileEj
+# Func Hash:
+3467224
+# Num Counters:
+4
+# Counter Values:
+23642042
+0
+150268
+0
+
+_ZNK6orrery3Sim7payloadEjmj
+# Func Hash:
+5651245971746192757
+# Num Counters:
+8
+# Counter Values:
+22507037
+22445661
+76608
+61376
+114624
+61376
+114624
+61376
+
+_ZNK6orrery3Sim8cnow_getEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+30565402
+
+_ZNK6orrery3Sim8g0_afterEjm
+# Func Hash:
+12799594186416272394
+# Num Counters:
+11
+# Counter Values:
+1729900009
+895153694
+1729900009
+834746315
+130105401
+20234175
+834718111
+4414296
+28204
+20084348
+731400
+
+_ZNK6orrery3Sim8mvmul_dlEj
+# Func Hash:
+6345631
+# Num Counters:
+4
+# Counter Values:
+28738560
+0
+0
+0
+
+_ZNK6orrery3Sim8pend_minEjPm
+# Func Hash:
+103086063063468066
+# Num Counters:
+9
+# Counter Values:
+4045248088
+15269325
+4029978763
+4029978763
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim8tile_minEjPmS1_Pj
+# Func Hash:
+7510819868794775045
+# Num Counters:
+6
+# Counter Values:
+2747198072
+435905794
+505117037
+435905794
+69211243
+1509268759
+
+_ZNK6orrery3Sim8trace_onEj
+# Func Hash:
+1550
+# Num Counters:
+3
+# Counter Values:
+85519437
+0
+0
+
+_ZNK6orrery3Sim9chan_freeEj
+# Func Hash:
+25991636634
+# Num Counters:
+6
+# Counter Values:
+7784115
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim9domain_ofEjj
+# Func Hash:
+2007167471288920
+# Num Counters:
+6
+# Counter Values:
+453049052
+0
+18897666
+38422572
+0
+395728814
+
+_ZNK6orrery3Sim9dram_headEmmj
+# Func Hash:
+45855625544540
+# Num Counters:
+3
+# Counter Values:
+11186056
+11186056
+0
+
+_ZNK6orrery3Sim9drisc_getEjmmPNS_8DriscRecE
+# Func Hash:
+16256457969481060321
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim9hart_infoEjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+7728
+
+_ZNK6orrery3Sim9l1_nflitsEjm
+# Func Hash:
+11211998296
+# Num Counters:
+2
+# Counter Values:
+11802972
+0
+
+_ZNK6orrery3Sim9mem_statsEPm
+# Func Hash:
+5535014511033712305
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery3Sim9must_waitEmm
+# Func Hash:
+106600488105756
+# Num Counters:
+6
+# Counter Values:
+1640671708
+49185724
+49160393
+67174538
+52995705
+17988814
+
+_ZNK6orrery3Sim9req_routeEjjiiRNS0_7ReqFlitE
+# Func Hash:
+16728428552271202234
+# Num Counters:
+27
+# Counter Values:
+170743507
+50592301
+50592301
+50592301
+250208257
+99494162
+151316179
+99494162
+0
+0
+71851429
+28427591
+77622715
+71066571
+88308106
+21871447
+60063289
+98892078
+60063289
+0
+0
+40635961
+23387759
+41413284
+36675530
+49891479
+18650005
+
+_ZNK6orrery3Sim9rfifo_fqiEj
+# Func Hash:
+225498904
+# Num Counters:
+3
+# Counter Values:
+210193855
+210193855
+210193855
+
+_ZNK6orrery3Sim9write_ansERKNS0_5L1PktE
+# Func Hash:
+406192991
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZNK6orrery4Chip10coord_kindEj
+# Func Hash:
+11623096060416184669
+# Num Counters:
+16
+# Counter Values:
+3367088
+6729868
+19328
+64388
+186084
+8616
+103
+244461
+103
+103
+6592
+103
+2954918
+3358266
+2954918
+4944
+
+_ZNK6orrery4Chip12coord_kind_qEj
+# Func Hash:
+99163
+# Num Counters:
+2
+# Counter Values:
+133992142
+133992142
+
+_ZNK6orrery4Chip12niu_far_addrEjjm
+# Func Hash:
+15598733430870849036
+# Num Counters:
+11
+# Counter Values:
+34794712
+34794712
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZNK6orrery4Chip4cnowEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+787537712
+
+_ZNK6orrery4Chip5cloneEv
+# Func Hash:
+5491894300332690207
+# Num Counters:
+8
+# Counter Values:
+12
+0
+1848
+96
+1848
+0
+96
+0
+
+_ZNK6orrery4Chip5remapERKNS_7NocRegsEjj
+# Func Hash:
+13627175118057040410
+# Num Counters:
+15
+# Counter Values:
+70935360
+0
+0
+70935360
+70935360
+70935360
+70935360
+70935360
+70935360
+70935360
+0
+0
+70935360
+70935360
+31093020
+
+_ZNK6orrery4Chip7node_idEjj
+# Func Hash:
+172562072
+# Num Counters:
+2
+# Counter Values:
+448
+0
+
+_ZNK6orrery4Chip8log_diagEjRKNS0_9DiagFirstE
+# Func Hash:
+175711761
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZNK6orrery4RingINS_7PushRunEE2ItdeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery4RingINS_7PushRunEE2ItneERKS3_
+# Func Hash:
+1568
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery4RingINS_7PushRunEE3endEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery4RingINS_7PushRunEE4backEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+750586511
+
+_ZNK6orrery4RingINS_7PushRunEE4sizeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+3632124426
+
+_ZNK6orrery4RingINS_7PushRunEE5beginEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery4RingINS_7PushRunEE5emptyEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+1836483556
+
+_ZNK6orrery4RingINS_7PushRunEE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+750586511
+
+_ZNK6orrery4RingINS_7PushRunEEixEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1526267505
+
+_ZNK6orrery4RingIjE4sizeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+3666763774
+
+_ZNK6orrery4RingIjE5emptyEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+1470332004
+
+_ZNK6orrery4RingIjE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery4RingImE2ItdeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+160563069
+
+_ZNK6orrery4RingImE2ItmiERKS2_
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+66394676
+
+_ZNK6orrery4RingImE3endEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+33197338
+
+_ZNK6orrery4RingImE4backEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+361335
+
+_ZNK6orrery4RingImE4sizeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+2206608312
+
+_ZNK6orrery4RingImE5beginEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+66394676
+
+_ZNK6orrery4RingImE5emptyEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+2222411340
+
+_ZNK6orrery4RingImE5frontEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+33197370
+
+_ZNK6orrery4RingImEixEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1002030522
+
+_ZNK6orrery4Tile10phys_coordEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+80863290
+
+_ZNK6orrery4Tile11dropped_hitEjj
+# Func Hash:
+19596096640088
+# Num Counters:
+3
+# Counter Values:
+118514
+118514
+0
+
+_ZNK6orrery6System10async_pathEv
+# Func Hash:
+106530459985566
+# Num Counters:
+9
+# Counter Values:
+452
+452
+452
+452
+452
+452
+452
+452
+452
+
+_ZNK6orrery6System4leadEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+191126
+
+_ZNK6orrery6System5clockEj
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+7328
+7200
+
+_ZNK6orrery6TtInst3getEPKc
+# Func Hash:
+6639155448549651443
+# Num Counters:
+6
+# Counter Values:
+112929826
+5189
+112924756
+112924637
+0
+0
+
+_ZNK6orrery7WordMap3getEj
+# Func Hash:
+7875554207462235311
+# Num Counters:
+5
+# Counter Values:
+44677748
+6204705
+93605560
+15981076
+22491967
+
+_ZNK6orrery7WordMap8capacityEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery8DriscLog4sizeEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZNK6orrery8RvIcache10fill_waitsEjm
+# Func Hash:
+99226
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+_ZNK6orrery8RvIcache4findEj
+# Func Hash:
+1170939606303825
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZNK6orrery8RvIcache5holdsEj
+# Func Hash:
+3868189068321860052
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+_ZNK6orrery9ReadTrack4pageEm
+# Func Hash:
+45243410748941
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZNK6orrery9SparseMem10bytes_heldEv
+# Func Hash:
+1442904
+# Num Counters:
+2
+# Counter Values:
+1848
+666624
+
+_ZNK6orrery9SparseMem11page_sharedEm
+# Func Hash:
+3774230651306912
+# Num Counters:
+6
+# Counter Values:
+36405448
+34765728
+1639720
+0
+36405448
+29870410
+
+_ZNK6orrery9SparseMem14read_or_unheldEmPvj
+# Func Hash:
+11128230212700268064
+# Num Counters:
+13
+# Counter Values:
+14810120
+0
+0
+19767284
+19846328
+19767284
+34577404
+19846328
+1443950
+13366170
+13366170
+0
+0
+
+_ZNK6orrery9SparseMem4rd32Em
+# Func Hash:
+18414551395286311576
+# Num Counters:
+4
+# Counter Values:
+70513699
+0
+0
+70489064
+
+_ZNK6orrery9SparseMem4readEmPvj
+# Func Hash:
+4255833109440892
+# Num Counters:
+7
+# Counter Values:
+3501715
+0
+0
+0
+0
+3713855
+108131
+
+_ZNK6orrery9SparseMem7is_zeroEmj
+# Func Hash:
+15859033772438202145
+# Num Counters:
+9
+# Counter Values:
+9748805
+0
+0
+0
+0
+16431493
+1665925
+2004037
+1665925
+
+_ZNK6orrery9SparseMem7page_roEm
+# Func Hash:
+45786904991245
+# Num Counters:
+4
+# Counter Values:
+494935869
+474702837
+360833099
+17993232
+
+_ZNK6orrery9SparseMem7rd_coreEmj
+# Func Hash:
+3727095866037977599
+# Num Counters:
+8
+# Counter Values:
+221904116
+0
+221904116
+221904116
+0
+12882047
+173391658
+8882240
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUljE0_clEj
+# Func Hash:
+406120219
+# Num Counters:
+4
+# Counter Values:
+3591086233
+720305638
+3591086233
+720305638
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUljE1_clEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+178275526
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUljE2_clEj
+# Func Hash:
+12012047000705010192
+# Num Counters:
+63
+# Counter Values:
+294971629
+0
+1374894
+3282540
+1374894
+20864732
+3282540
+20864732
+20864732
+0
+0
+0
+0
+0
+6047997
+0
+8773789
+6047997
+19489838
+8773789
+0
+0
+0
+0
+0
+0
+0
+6047997
+0
+6047997
+6047997
+6047997
+6047997
+8773789
+6047997
+19489838
+8773789
+6047997
+6240419
+6240419
+6240419
+6240419
+6240419
+8773789
+6240419
+19489838
+8773789
+4156603
+4228309
+4156603
+145754138
+145754138
+145754138
+274106897
+145754138
+274106897
+274106897
+291508276
+144593677
+92370277
+60475321
+67874293
+156962761
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUljE3_clEj
+# Func Hash:
+12884720571791496224
+# Num Counters:
+26
+# Counter Values:
+3667373620
+306710325
+0
+3120097327
+190830680
+574372685
+2929266647
+574372685
+2212
+11
+0
+161090518
+3169832604
+161090518
+2929266636
+2689290328
+2929266636
+2922425569
+161090518
+129242449
+13640092
+4372832
+1837120
+1837120
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUljE_clEj
+# Func Hash:
+99164
+# Num Counters:
+2
+# Counter Values:
+344975588
+0
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUljjjjRjE_clEjjjjS2_
+# Func Hash:
+16786685388251335586
+# Num Counters:
+15
+# Counter Values:
+294971629
+456333704
+182226807
+228433440
+143109674
+143109674
+131530399
+143109674
+59103878
+257318061
+178275526
+42315042
+145754138
+274106897
+145754138
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUljjjjbE_clEjjjjb
+# Func Hash:
+12853314797461885242
+# Num Counters:
+10
+# Counter Values:
+3444171634
+266089232
+0
+708844026
+0
+8249787
+2955194971
+8249787
+3178082402
+2955194971
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUlmjOT_E_clIZNS1_ILb0EEEvjEUljE2_EEDamjS3_
+# Func Hash:
+1244795647366225
+# Num Counters:
+4
+# Counter Values:
+3284408660
+6568817320
+294971629
+0
+
+_ZZN6orrery3Sim10l1net_tickILb0EEEvjENKUlmjOT_E_clIZNS1_ILb0EEEvjEUljE3_EEDamjS3_
+# Func Hash:
+1244795647366225
+# Num Counters:
+4
+# Counter Values:
+3502873847
+6378058103
+3667373620
+3169832604
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUljE0_clEj
+# Func Hash:
+406120219
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUljE1_clEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUljE2_clEj
+# Func Hash:
+12012047000705010192
+# Num Counters:
+63
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUljE3_clEj
+# Func Hash:
+7655601910629065448
+# Num Counters:
+27
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUljE_clEj
+# Func Hash:
+99164
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUljjjjRjE_clEjjjjS2_
+# Func Hash:
+16786685388251335586
+# Num Counters:
+15
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUljjjjbE_clEjjjjb
+# Func Hash:
+12853314797461885242
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUlmjOT_E_clIZNS1_ILb1EEEvjEUljE2_EEDamjS3_
+# Func Hash:
+1244795647366225
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZZN6orrery3Sim10l1net_tickILb1EEEvjENKUlmjOT_E_clIZNS1_ILb1EEEvjEUljE3_EEDamjS3_
+# Func Hash:
+1244795647366225
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+_ZZN6orrery3Sim16mvmul_clear_maskEvENKUlvE_clEv
+# Func Hash:
+904548418648
+# Num Counters:
+3
+# Counter Values:
+14
+14
+0
+
+_ZZN6orrery3Sim7EvQueue3putEjmjENKUlmRKNS1_3EntEE_clEmS4_
+# Func Hash:
+1563
+# Num Counters:
+1
+# Counter Values:
+27018843
+
+_ZZN6orrery3Sim8pend_popEjjENKUljmjmPmE_clEjmjmS1_
+# Func Hash:
+7132685
+# Num Counters:
+3
+# Counter Values:
+6992495321
+1738817167
+1738817167
+
+_ZZN6orrery4Tile11watch_remapEvENKUlPvmE_clES1_m
+# Func Hash:
+22694061745233
+# Num Counters:
+5
+# Counter Values:
+2823045
+14115225
+1485740
+12680290
+12629485
+
+_ZZNK6orrery3Sim15must_wait_localEmmjENKUlmmE_clEmm
+# Func Hash:
+26028599259
+# Num Counters:
+4
+# Counter Values:
+1090655431
+699822958
+136611310
+117072627
+
+_ZZNK6orrery3Sim8pend_minEjPmENKUljmjmS1_E_clEjmjmS1_
+# Func Hash:
+7132685
+# Num Counters:
+3
+# Counter Values:
+106885275
+36572961
+36572961
+
+capi.cpp:_ZL10level_donePN12_GLOBAL__N_16SysRunEm
+# Func Hash:
+5406422031142427980
+# Num Counters:
+6
+# Counter Values:
+2
+0
+64
+64
+64
+0
+
+capi.cpp:_ZL8run_donePN12_GLOBAL__N_13RunEmmPmPi
+# Func Hash:
+17089361946893365177
+# Num Counters:
+13
+# Counter Values:
+186
+0
+0
+1288
+1288
+12
+12
+0
+0
+0
+0
+186
+174
+
+capi.cpp:_ZL9system_toRN6orrery6SystemEm
+# Func Hash:
+11195143249
+# Num Counters:
+3
+# Counter Values:
+66
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_110set_timingERN6orrery6TimingEPKcj
+# Func Hash:
+10814589153089526637
+# Num Counters:
+289
+# Counter Values:
+10982
+191672
+608
+4028
+463372
+4028
+344584
+4028
+76
+76
+0
+76
+76
+76
+38
+0
+0
+0
+0
+76
+0
+0
+76
+76
+0
+0
+76
+76
+76
+76
+76
+0
+0
+0
+0
+0
+76
+76
+38
+0
+0
+0
+0
+0
+0
+38
+0
+38
+0
+38
+0
+0
+0
+38
+38
+38
+38
+0
+0
+0
+0
+0
+38
+0
+38
+38
+0
+0
+0
+38
+38
+0
+0
+38
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+76
+0
+0
+0
+0
+76
+76
+76
+76
+0
+76
+76
+0
+0
+0
+0
+76
+38
+38
+0
+0
+76
+76
+0
+0
+0
+76
+76
+76
+38
+76
+76
+76
+76
+76
+76
+76
+76
+38
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+38
+38
+38
+38
+38
+38
+38
+38
+38
+38
+38
+0
+0
+0
+0
+38
+38
+38
+38
+38
+0
+0
+0
+0
+0
+0
+38
+0
+0
+0
+0
+0
+0
+0
+38
+38
+0
+38
+38
+38
+0
+0
+38
+38
+0
+0
+38
+0
+0
+38
+38
+38
+38
+38
+38
+0
+38
+0
+0
+38
+38
+38
+38
+38
+38
+0
+38
+38
+38
+38
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+76
+38
+38
+0
+0
+0
+0
+0
+38
+38
+38
+0
+0
+76
+38
+76
+38
+38
+0
+0
+0
+0
+0
+0
+0
+76
+0
+0
+0
+76
+38
+38
+38
+0
+0
+0
+38
+38
+38
+38
+0
+38
+38
+38
+38
+38
+0
+0
+0
+76
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+76
+
+capi.cpp:_ZN12_GLOBAL__N_111SamplerInitC2Ev
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+14
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run10done_writeEjjm
+# Func Hash:
+9047917850956169408
+# Num Counters:
+42
+# Counter Values:
+593024
+0
+593024
+593024
+593024
+593024
+30949120
+30356096
+593024
+593024
+296512
+0
+0
+296512
+148256
+148256
+148256
+14464
+19584
+14464
+19584
+19584
+128672
+128672
+102080
+129952
+102080
+63818
+3840
+3840
+0
+0
+0
+0
+128
+128
+128
+128
+128
+64
+64
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run10kspan_coreEj
+# Func Hash:
+495111541279284765
+# Num Counters:
+31
+# Counter Values:
+296512
+1482560
+5930240
+0
+3270016
+0
+1330112
+1330112
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run10snap_indexERKNS0_6LaunchEi
+# Func Hash:
+337
+# Num Counters:
+2
+# Counter Values:
+7680
+2952192
+
+capi.cpp:_ZN12_GLOBAL__N_13Run11launch_nextEm
+# Func Hash:
+8908796035704867749
+# Num Counters:
+40
+# Counter Values:
+3904
+64
+3776
+0
+1920
+26880
+53504
+1920
+1920
+1920
+32
+0
+1760
+0
+0
+0
+0
+0
+32
+0
+128
+1888
+128
+0
+1024
+1024
+1024
+0
+0
+0
+3840
+3840
+64
+1920
+148256
+148256
+38475
+148256
+184811
+148256
+
+capi.cpp:_ZN12_GLOBAL__N_13Run11parse_snapsERNS0_6LaunchE
+# Func Hash:
+8109736037093159331
+# Num Counters:
+11
+# Counter Values:
+3840
+0
+2437664
+665056
+296512
+296512
+1734208
+296512
+1476096
+1476096
+1476096
+
+capi.cpp:_ZN12_GLOBAL__N_13Run11strip_snapsERNS0_6LaunchE
+# Func Hash:
+15530435883291436511
+# Num Counters:
+16
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run12cmp_dump_tagEl
+# Func Hash:
+1550
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run12remote_writeEjmjPKh
+# Func Hash:
+9272693179088159733
+# Num Counters:
+48
+# Counter Values:
+149308
+12
+149296
+149296
+108
+12
+0
+6144
+143152
+46083
+0
+26309
+124
+64
+60
+60
+60
+60
+60
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+225375
+225375
+225375
+122155
+0
+1664
+832
+1586560
+1586560
+11136
+8832
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run13snap_pages_ofERKSt5arrayIjLm5EEi
+# Func Hash:
+9020631613791500688
+# Num Counters:
+6
+# Counter Values:
+2952192
+3058688
+1529344
+391744
+1529344
+391744
+
+capi.cpp:_ZN12_GLOBAL__N_13Run17schedule_next_preEm
+# Func Hash:
+4323868523893650959
+# Num Counters:
+35
+# Counter Values:
+3840
+1952
+1888
+1888
+1920
+1888
+1920
+1920
+0
+0
+0
+0
+0
+0
+1024
+1888
+1024
+128
+896
+26624
+413120
+96
+96
+148000
+96
+0
+0
+96
+0
+96
+148224
+116544
+144416
+128
+640
+
+capi.cpp:_ZN12_GLOBAL__N_13Run8cmp_blobEPKhm
+# Func Hash:
+2154147188562916052
+# Num Counters:
+31
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run8cmp_markERKSt6vectorIhSaIhEE
+# Func Hash:
+171549841
+# Num Counters:
+4
+# Counter Values:
+42315
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run8kd_resetEv
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_13Run8snap_keyEjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+3337627
+
+capi.cpp:_ZN12_GLOBAL__N_13RunD2Ev
+# Func Hash:
+702533641361
+# Num Counters:
+5
+# Counter Values:
+103
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ12orrery_cloneE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+12
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ12orrery_dedupE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+6
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ12orrery_startE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+76
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ12orrery_statsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+12
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ12orrery_trackE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ14orrery_l1_readE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+8256
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ14orrery_log_nocE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ14orrery_noc_getE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ15orrery_l1_writeE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+94272
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ15orrery_set_doneE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+30
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ15orrery_wait_pcsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_clock_pcsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_count_pcsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_dram_readE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_drisc_logE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_hart_regsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_mailboxesE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_mem_pagesE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_mem_statsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_mmio_readE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_page_poolE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_pc_countsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_pc_cyclesE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_split_runE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+36
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_tile_infoE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+8704
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_trace_getE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ16orrery_tt_disasmE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_chan_statsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_done_timesE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+12
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_dram_writeE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+40
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_hart_startE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_host_patchE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_lmem_writeE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+512
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_mem_censusE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_mmio_writeE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+8704
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_page_pool3E3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_run_eventsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_set_timingE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+10982
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_soft_resetE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+1288
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_system_newE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+2
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_system_runE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_track_dumpE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ17orrery_wait_loopsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ18orrery_add_payloadE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ18orrery_dedup_freshE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+120
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ18orrery_system_profE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+4
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ18orrery_system_waitE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+66
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ18orrery_tensix_viewE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ18orrery_wait_cyclesE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ18orrery_wake_tx_getE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_add_readonlyE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+28
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_dispatch_addE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+3840
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_dispatch_preE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+1920
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_hart_set_regE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+1024
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_keep_payloadE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+167
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_mem_page_idsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_noc_countersE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_system_statsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+70794
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ19orrery_tx_cause_getE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_add_dram_riscE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_chan_stats_onE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_dispatch_doneE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+64
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_dispatch_waitE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+1024
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_drisc_log_getE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_l1_write_manyE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+186
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_read_resp_getE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_system_msglogE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ20orrery_wake_word_getE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ21orrery_dispatch_kspanE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+64
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ21orrery_system_set_nowE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+70720
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ22orrery_dispatch_kcoresE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ22orrery_dispatch_kspansE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+64
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ22orrery_drisc_log_countE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ22orrery_system_dispatchE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ23orrery_add_payload_manyE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+12
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ23orrery_dispatch_pre_rtaE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+1920
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ24orrery_dispatch_host_gapE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ24orrery_dispatch_kdetailsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ25orrery_dispatch_pre_extraE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+1280
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ26orrery_dispatch_go_offsetsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+32
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ26orrery_dispatch_kcore_rowsE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ26orrery_system_dispatch_lowE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+225
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ26orrery_virtual_to_physicalE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+14232
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ27orrery_system_drop_unlinkedE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ28orrery_dispatch_kspan_detailE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ10orrery_newE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+91
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ10orrery_runE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+186
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ11orrery_diagE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+812
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_15guardIZ11orrery_hartE3$_0EEiOT_
+# Func Hash:
+12217058385
+# Num Counters:
+3
+# Counter Values:
+7728
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_17Sampler3getEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZN12_GLOBAL__N_17Sampler5startEPKc
+# Func Hash:
+2696269
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_17Sampler6on_sigEiP9siginfo_tPv
+# Func Hash:
+1745639128925714335
+# Num Counters:
+11
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_17SamplerD2Ev
+# Func Hash:
+4966793514495768788
+# Num Counters:
+19
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_19DoneCheck9check_runEPNS_3RunE
+# Func Hash:
+8990415069862251932
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_19DoneCheckC2ERKSt6vectorIPNS_3RunESaIS3_EE
+# Func Hash:
+8086501289479663137
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN12_GLOBAL__N_19DoneCheckclEv
+# Func Hash:
+15888999491984587995
+# Num Counters:
+7
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN6orrery9SparseMem9each_slotIZZ16orrery_mem_pagesENK3$_0clEvEUlmRPNS_7MemPageEE0_EEvT_
+# Func Hash:
+9605655956852784611
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN6orrery9SparseMem9each_slotIZZ16orrery_mem_pagesENK3$_0clEvEUlmRPNS_7MemPageEE_EEvT_
+# Func Hash:
+9605655956852784611
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN6orrery9SparseMem9each_slotIZZ17orrery_mem_censusENK3$_0clEvEUlmRPNS_7MemPageEE0_EEvT_
+# Func Hash:
+9605655956852784611
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN6orrery9SparseMem9each_slotIZZ17orrery_mem_censusENK3$_0clEvEUlmRPNS_7MemPageEE_EEvT_
+# Func Hash:
+9605655956852784611
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN6orrery9SparseMem9each_slotIZZ19orrery_mem_page_idsENK3$_0clEvEUlmRPNS_7MemPageEE0_EEvT_
+# Func Hash:
+9605655956852784611
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZN6orrery9SparseMem9each_slotIZZ19orrery_mem_page_idsENK3$_0clEvEUlmRPNS_7MemPageEE_EEvT_
+# Func Hash:
+9605655956852784611
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZNK12_GLOBAL__N_13Run10pre_cyclesERKNS0_6LaunchE
+# Func Hash:
+14202012493
+# Num Counters:
+6
+# Counter Values:
+1920
+1920
+1920
+1920
+1920
+1920
+
+capi.cpp:_ZNK12_GLOBAL__N_13Run4lookEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+106112
+
+capi.cpp:_ZNK12_GLOBAL__N_13Run9tile_maskERKSt6vectorIjSaIjEE
+# Func Hash:
+21592
+# Num Counters:
+2
+# Counter Values:
+43115
+487072
+
+capi.cpp:_ZZ12orrery_cloneENK3$_0clEv
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+12
+12
+
+capi.cpp:_ZZ12orrery_dedupENK3$_0clEv
+# Func Hash:
+303957300305
+# Num Counters:
+4
+# Counter Values:
+6
+192
+29568
+1536
+
+capi.cpp:_ZZ12orrery_startENK3$_0clEv
+# Func Hash:
+217338946641
+# Num Counters:
+3
+# Counter Values:
+76
+0
+0
+
+capi.cpp:_ZZ12orrery_statsENK3$_0clEv
+# Func Hash:
+4752426705
+# Num Counters:
+3
+# Counter Values:
+12
+60
+48
+
+capi.cpp:_ZZ12orrery_trackENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ14orrery_l1_readENK3$_0clEv
+# Func Hash:
+217339208785
+# Num Counters:
+3
+# Counter Values:
+8256
+0
+0
+
+capi.cpp:_ZZ14orrery_log_nocENK3$_0clEv
+# Func Hash:
+13
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZ14orrery_noc_getENK3$_0clEv
+# Func Hash:
+863
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZ15orrery_l1_writeENK3$_0clEv
+# Func Hash:
+56974169547777169
+# Num Counters:
+4
+# Counter Values:
+94272
+0
+0
+86080
+
+capi.cpp:_ZZ15orrery_set_doneENK3$_0clEv
+# Func Hash:
+1245826434315345
+# Num Counters:
+4
+# Counter Values:
+30
+1288
+30
+1288
+
+capi.cpp:_ZZ15orrery_wait_pcsENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_clock_pcsENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_count_pcsENK3$_0clEv
+# Func Hash:
+32
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ16orrery_dram_readENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ16orrery_drisc_logENK3$_0clEv
+# Func Hash:
+15054570649744680239
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_hart_regsENK3$_0clEv
+# Func Hash:
+45221952730193
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_mailboxesENK3$_0clEv
+# Func Hash:
+4749112401
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_mem_pagesENK3$_0clEv
+# Func Hash:
+4752426705
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_mem_statsENK3$_0clEv
+# Func Hash:
+3395888209
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_mmio_readENK3$_0clEv
+# Func Hash:
+185285518806557777
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_page_poolENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ16orrery_pc_countsENK3$_0clEv
+# Func Hash:
+5543634001
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_pc_cyclesENK3$_0clEv
+# Func Hash:
+5543634001
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_split_runENK3$_0clEv
+# Func Hash:
+3395888209
+# Num Counters:
+3
+# Counter Values:
+36
+0
+0
+
+capi.cpp:_ZZ16orrery_tile_infoENK3$_0clEv
+# Func Hash:
+863
+# Num Counters:
+2
+# Counter Values:
+8704
+0
+
+capi.cpp:_ZZ16orrery_trace_getENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ16orrery_tt_disasmENK3$_0clEv
+# Func Hash:
+847
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_chan_statsENK3$_0clEv
+# Func Hash:
+890211718702225
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_done_timesENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+12
+1288
+1288
+1288
+
+capi.cpp:_ZZ17orrery_dram_writeENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+40
+
+capi.cpp:_ZZ17orrery_hart_startENK3$_0clEv
+# Func Hash:
+56974169547777169
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_host_patchENK3$_0clEv
+# Func Hash:
+12347247127763136810
+# Num Counters:
+8
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_lmem_writeENK3$_0clEv
+# Func Hash:
+890207594685521
+# Num Counters:
+5
+# Counter Values:
+512
+0
+0
+512
+512
+
+capi.cpp:_ZZ17orrery_mem_censusENK3$_0clEv
+# Func Hash:
+13033859523027517034
+# Num Counters:
+22
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_mmio_writeENK3$_0clEv
+# Func Hash:
+185285518806557777
+# Num Counters:
+4
+# Counter Values:
+8704
+8704
+0
+0
+
+capi.cpp:_ZZ17orrery_page_pool3ENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ17orrery_run_eventsENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ17orrery_set_timingENK3$_0clEv
+# Func Hash:
+6988812650672686306
+# Num Counters:
+5
+# Counter Values:
+10982
+0
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_soft_resetENK3$_0clEv
+# Func Hash:
+185285518806557777
+# Num Counters:
+4
+# Counter Values:
+1288
+1288
+0
+0
+
+capi.cpp:_ZZ17orrery_system_newENK3$_0clEv
+# Func Hash:
+920795881164927250
+# Num Counters:
+5
+# Counter Values:
+2
+64
+0
+0
+896
+
+capi.cpp:_ZZ17orrery_system_runENK3$_0clEv
+# Func Hash:
+7033166132145301192
+# Num Counters:
+13
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_track_dumpENK3$_0clEv
+# Func Hash:
+88360657
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ17orrery_wait_loopsENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ18orrery_add_payloadENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ18orrery_dedup_freshENK3$_0clEv
+# Func Hash:
+303957300305
+# Num Counters:
+4
+# Counter Values:
+120
+3840
+591360
+30720
+
+capi.cpp:_ZZ18orrery_system_profENK3$_0clEv
+# Func Hash:
+10793852991242731527
+# Num Counters:
+9
+# Counter Values:
+4
+24
+4
+128
+128
+7936
+3968
+3968
+3968
+
+capi.cpp:_ZZ18orrery_system_waitENK3$_0clEv
+# Func Hash:
+5013293928021619542
+# Num Counters:
+15
+# Counter Values:
+66
+0
+0
+0
+0
+66
+66
+0
+0
+66
+0
+0
+0
+0
+66
+
+capi.cpp:_ZZ18orrery_tensix_viewENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ18orrery_wait_cyclesENK3$_0clEv
+# Func Hash:
+5543634001
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ18orrery_wake_tx_getENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ19orrery_add_readonlyENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+28
+
+capi.cpp:_ZZ19orrery_dispatch_addENK3$_0clEv
+# Func Hash:
+18252925817128920792
+# Num Counters:
+18
+# Counter Values:
+3840
+0
+0
+64
+32
+0
+64
+0
+64
+64
+64
+0
+3840
+0
+0
+0
+1920
+0
+
+capi.cpp:_ZZ19orrery_dispatch_preENK3$_0clEv
+# Func Hash:
+15733277016853460675
+# Num Counters:
+16
+# Counter Values:
+1920
+0
+0
+2087392
+665056
+148256
+2087392
+2087392
+148256
+665056
+27520
+0
+0
+0
+32
+0
+
+capi.cpp:_ZZ19orrery_hart_set_regENK3$_0clEv
+# Func Hash:
+17250368392910510481
+# Num Counters:
+7
+# Counter Values:
+1024
+0
+0
+1024
+1024
+1024
+1024
+
+capi.cpp:_ZZ19orrery_keep_payloadENK3$_0clEv
+# Func Hash:
+32
+# Num Counters:
+1
+# Counter Values:
+167
+
+capi.cpp:_ZZ19orrery_mem_page_idsENK3$_0clEv
+# Func Hash:
+4752426705
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ19orrery_noc_countersENK3$_0clEv
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZ19orrery_system_statsENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+70794
+
+capi.cpp:_ZZ19orrery_tx_cause_getENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ20orrery_add_dram_riscENK3$_0clEv
+# Func Hash:
+217338946641
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ20orrery_chan_stats_onENK3$_0clEv
+# Func Hash:
+3395888209
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ20orrery_dispatch_doneENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+64
+3840
+3840
+3840
+
+capi.cpp:_ZZ20orrery_dispatch_waitENK3$_0clEv
+# Func Hash:
+217338946641
+# Num Counters:
+3
+# Counter Values:
+1024
+0
+0
+
+capi.cpp:_ZZ20orrery_drisc_log_getENK3$_0clEv
+# Func Hash:
+5034613031292253957
+# Num Counters:
+9
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ20orrery_l1_write_manyENK3$_0clEv
+# Func Hash:
+5179962705597680565
+# Num Counters:
+5
+# Counter Values:
+186
+38568
+0
+0
+37280
+
+capi.cpp:_ZZ20orrery_read_resp_getENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ20orrery_system_msglogENK3$_0clEv
+# Func Hash:
+7110201737843621529
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ20orrery_wake_word_getENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ21orrery_dispatch_kspanENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+64
+
+capi.cpp:_ZZ21orrery_system_set_nowENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+70720
+
+capi.cpp:_ZZ22orrery_dispatch_kcoresENK3$_0clEv
+# Func Hash:
+32
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ22orrery_dispatch_kspansENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+64
+3840
+3840
+3840
+
+capi.cpp:_ZZ22orrery_drisc_log_countENK3$_0clEv
+# Func Hash:
+859
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZ22orrery_system_dispatchENK3$_0clEv
+# Func Hash:
+8322881972481811866
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ23orrery_add_payload_manyENK3$_0clEv
+# Func Hash:
+1245820144395345
+# Num Counters:
+4
+# Counter Values:
+12
+9176
+9176
+1288
+
+capi.cpp:_ZZ23orrery_dispatch_pre_rtaENK3$_0clEv
+# Func Hash:
+217338946641
+# Num Counters:
+3
+# Counter Values:
+1920
+0
+0
+
+capi.cpp:_ZZ24orrery_dispatch_host_gapENK3$_0clEv
+# Func Hash:
+217338946641
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZ24orrery_dispatch_kdetailsENK3$_0clEv
+# Func Hash:
+18583703893073
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZ25orrery_dispatch_pre_extraENK3$_0clEv
+# Func Hash:
+217338946641
+# Num Counters:
+3
+# Counter Values:
+1280
+0
+0
+
+capi.cpp:_ZZ26orrery_dispatch_go_offsetsENK3$_0clEv
+# Func Hash:
+304044385361
+# Num Counters:
+3
+# Counter Values:
+32
+3840
+3840
+
+capi.cpp:_ZZ26orrery_dispatch_kcore_rowsENK3$_0clEv
+# Func Hash:
+70891217
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZ26orrery_system_dispatch_lowENK3$_0clEv
+# Func Hash:
+17850808559650334353
+# Num Counters:
+14
+# Counter Values:
+225
+7200
+7200
+64
+64
+64
+0
+7200
+0
+225
+0
+2
+223
+223
+
+capi.cpp:_ZZ26orrery_virtual_to_physicalENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+14232
+
+capi.cpp:_ZZ27orrery_system_drop_unlinkedENK3$_0clEv
+# Func Hash:
+32
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ28orrery_dispatch_kspan_detailENK3$_0clEv
+# Func Hash:
+32
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZ10orrery_newENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+91
+
+capi.cpp:_ZZ10orrery_runENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+186
+
+capi.cpp:_ZZ11orrery_diagENK3$_0clEv
+# Func Hash:
+16489501368269029503
+# Num Counters:
+15
+# Counter Values:
+812
+0
+0
+812
+812
+672
+64
+672
+64
+76
+76
+76
+0
+0
+0
+
+capi.cpp:_ZZ11orrery_hartENK3$_0clEv
+# Func Hash:
+2696401
+# Num Counters:
+2
+# Counter Values:
+7728
+7728
+
+capi.cpp:_ZZL8run_donePN12_GLOBAL__N_13RunEmmPmPiENK3$_0clEv
+# Func Hash:
+11262329944
+# Num Counters:
+2
+# Counter Values:
+1300
+0
+
+capi.cpp:_ZZL8run_donePN12_GLOBAL__N_13RunEmmPmPiENK3$_1clEv
+# Func Hash:
+2157931215730445842
+# Num Counters:
+6
+# Counter Values:
+1312
+140154
+140178
+140154
+68582
+70284
+
+capi.cpp:_ZZN12_GLOBAL__N_13Run11launch_nextEmENKUlmE_clEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZN12_GLOBAL__N_13Run11parse_snapsERNS0_6LaunchEENKUlmE_clEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+6651776
+
+capi.cpp:_ZZN12_GLOBAL__N_13Run11strip_snapsERNS0_6LaunchEENKUljE_clEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZN12_GLOBAL__N_13Run11strip_snapsERNS0_6LaunchEENKUljjE_clEjj
+# Func Hash:
+175449617
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZN12_GLOBAL__N_13Run12cmp_dump_tagElENKUlvE_clEv
+# Func Hash:
+290082853976
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZN12_GLOBAL__N_13Run8cmp_blobEPKhmENKUlmE_clEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ16orrery_mem_pagesENK3$_0clEvENKUlmRPN6orrery7MemPageEE0_clEmS3_
+# Func Hash:
+2733201
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZZ16orrery_mem_pagesENK3$_0clEvENKUlmRPN6orrery7MemPageEE_clEmS3_
+# Func Hash:
+2733201
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZZ17orrery_mem_censusENK3$_0clEvENKUlPKN6orrery7MemPageEE_clES3_
+# Func Hash:
+19458657686616
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+capi.cpp:_ZZZ17orrery_mem_censusENK3$_0clEvENKUlmRPN6orrery7MemPageEE0_clEmS3_
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ17orrery_mem_censusENK3$_0clEvENKUlmRPN6orrery7MemPageEE_clEmS3_
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ17orrery_system_runENK3$_0clEvENKUljjmE_clEjjm
+# Func Hash:
+17993879101135631614
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZZ17orrery_system_runENK3$_0clEvENKUlvE0_clEv
+# Func Hash:
+18129
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+capi.cpp:_ZZZ17orrery_system_runENK3$_0clEvENKUlvE_clEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ17orrery_track_dumpENK3$_0clEvENKUljRKN6orrery9SparseMemEE_clEjS3_
+# Func Hash:
+4268751805354716536
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZZ18orrery_system_waitENK3$_0clEvENKUljjmE_clEjjm
+# Func Hash:
+15679627365236341319
+# Num Counters:
+9
+# Counter Values:
+7738
+0
+66
+72
+66
+72
+72
+7668
+72
+
+capi.cpp:_ZZZ18orrery_system_waitENK3$_0clEvENKUlvE0_clEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ18orrery_system_waitENK3$_0clEvENKUlvE1_clEv
+# Func Hash:
+99296
+# Num Counters:
+3
+# Counter Values:
+864
+798
+798
+
+capi.cpp:_ZZZ18orrery_system_waitENK3$_0clEvENKUlvE_clEv
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+1002
+
+capi.cpp:_ZZZ19orrery_dispatch_addENK3$_0clEvENKUlPKhmE_clES1_m
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ19orrery_dispatch_addENK3$_0clEvENKUljjmE_clEjjm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+593024
+
+capi.cpp:_ZZZ19orrery_dispatch_addENK3$_0clEvENKUljmjPKhE_clEjmjS1_
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+149308
+
+capi.cpp:_ZZZ19orrery_dispatch_preENK3$_0clEvENKUlvE_clEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+6264096
+
+capi.cpp:_ZZZ19orrery_mem_page_idsENK3$_0clEvENKUlmPKN6orrery7MemPageEE_clEmS3_
+# Func Hash:
+1732173797949650468
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+capi.cpp:_ZZZ19orrery_mem_page_idsENK3$_0clEvENKUlmRPN6orrery7MemPageEE0_clEmS3_
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ19orrery_mem_page_idsENK3$_0clEvENKUlmRPN6orrery7MemPageEE_clEmS3_
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+capi.cpp:_ZZZ22orrery_system_dispatchENK3$_0clEvENKUljE_clEj
+# Func Hash:
+4055720743212575
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZZ22orrery_system_dispatchENK3$_0clEvENKUlvE_clEv
+# Func Hash:
+1452414366454872
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+capi.cpp:_ZZZ26orrery_system_dispatch_lowENK3$_0clEvENKUljE_clEj
+# Func Hash:
+8173236377178091380
+# Num Counters:
+9
+# Counter Values:
+126371
+317
+317
+64
+64
+126115
+126112
+106692
+256
+
+capi.cpp:_ZZZ26orrery_system_dispatch_lowENK3$_0clEvENKUlvE_clEv
+# Func Hash:
+1452414366454872
+# Num Counters:
+5
+# Counter Values:
+450
+512
+448
+64
+64
+
+capi.cpp:_ZZZN12_GLOBAL__N_13Run11launch_nextEmENKUlmE_clEmENKUlmE_clEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_111dedup_indexEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+126
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_112trisc_threadEjjPKc
+# Func Hash:
+56973289281098840
+# Num Counters:
+5
+# Counter Values:
+285709517
+0
+0
+285709517
+285709517
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_113page_all_zeroEPKh
+# Func Hash:
+290370164250
+# Num Counters:
+4
+# Counter Values:
+1954988
+83324390
+85268842
+83324390
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_114dedup_hash_allERSt6vectorINS0_8DedupEntESaIS2_EE
+# Func Hash:
+6173681689527969885
+# Num Counters:
+5
+# Counter Values:
+126
+112
+112
+98
+98
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_114slab_give_backEPvm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+91
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_114slab_take_backEPvm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+48
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_17push_q4EPKNS_3SimEb
+# Func Hash:
+6345626
+# Num Counters:
+4
+# Counter Values:
+663592578
+663592578
+663592578
+663592578
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19each_wordIZNS_9ReadTrack4hostEmjE3$_0EEvmjOT_
+# Func Hash:
+142190441553
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19each_wordIZNS_9ReadTrack4readEmjE3$_0EEvmjOT_
+# Func Hash:
+142190441553
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19each_wordIZNS_9ReadTrack5wroteEmjE3$_0EEvmjOT_
+# Func Hash:
+142190441553
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19page_hashEPKh
+# Func Hash:
+1160280
+# Num Counters:
+2
+# Counter Values:
+3190853
+408429184
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19page_poolEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+5061958
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19push_noteERNS_4HartEj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+562049692
+0
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19push_waitERNS_4HartEPKNS_3SimEj
+# Func Hash:
+2894617308374097
+# Num Counters:
+5
+# Counter Values:
+663592578
+0
+0
+0
+0
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19xlate_getEPKjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+142115860
+
+chip.cpp:_ZN6orrery12_GLOBAL__N_19xlate_setEPjjj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+3711708
+
+chip.cpp:_ZN6orrery9SparseMem9each_slotIZNS_11dedup_pagesERKSt6vectorIPS0_SaIS3_EEE3$_0EEvT_
+# Func Hash:
+9605655956852784611
+# Num Counters:
+5
+# Counter Values:
+41472
+39424
+14221312
+1032269
+63499
+
+chip.cpp:_ZN6orreryL8all_zeroEPKhj
+# Func Hash:
+18063318082473674102
+# Num Counters:
+6
+# Counter Values:
+63498104
+89986896
+719895168
+5330647
+225728855
+1171591
+
+chip.cpp:_ZZN6orrery11dedup_pagesERKSt6vectorIPNS_9SparseMemESaIS2_EEENK3$_0clEmRPNS_7MemPageE
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+1095768
+
+chip.cpp:_ZZN6orrery12_GLOBAL__N_114dedup_hash_allERSt6vectorINS0_8DedupEntESaIS2_EEENK3$_0clEmm
+# Func Hash:
+1160017
+# Num Counters:
+3
+# Counter Values:
+224
+1954988
+10536
+
+chip.cpp:_ZZN6orrery12_GLOBAL__N_114dedup_hash_allERSt6vectorINS0_8DedupEntESaIS2_EEENK3$_1clEv
+# Func Hash:
+172590168
+# Num Counters:
+2
+# Counter Values:
+2
+0
+
+chip.cpp:_ZZN6orrery4Chip8diag_logEvENK3$_0clEv
+# Func Hash:
+14196221016
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+chip.cpp:_ZZN6orrery4Chip9boot_tileERNS_4TileEENK3$_0clEj
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+2180716
+1090358
+
+chip.cpp:_ZZN6orrery4Chip9boot_tileERNS_4TileEENK3$_1clEj
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+1776544
+888272
+
+chip.cpp:_ZZN6orrery9ReadTrack4hostEmjENK3$_0clEmjm
+# Func Hash:
+174662481
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+chip.cpp:_ZZN6orrery9ReadTrack4readEmjENK3$_0clEmjm
+# Func Hash:
+7185881479452942694
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+chip.cpp:_ZZN6orrery9ReadTrack5wroteEmjENK3$_0clEmjm
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+chip.cpp:_ZZNK6orrery4Chip8log_diagEjRKNS0_9DiagFirstEENK3$_0clEv
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+eth.cpp:_ZN6orrery12_GLOBAL__N_112eth_kept_regEj
+# Func Hash:
+106599451781021
+# Num Counters:
+6
+# Counter Values:
+91929191
+91926631
+91454957
+2560
+3584
+3584
+
+host.cpp:_ZN6orreryL10host_imageEj
+# Func Hash:
+890207591797848
+# Num Counters:
+5
+# Counter Values:
+1330112
+0
+0
+1330112
+1330112
+
+host.cpp:_ZZN6orrery13HostBlobIndex5buildERKSt6vectorIhSaIhEEmENK3$_0clEv
+# Func Hash:
+13909742916696
+# Num Counters:
+3
+# Counter Values:
+11236896
+0
+0
+
+host.cpp:_ZZN6orrery16host_blob_filterERKSt6vectorIhSaIhEES4_bENK3$_0clEv
+# Func Hash:
+13909742916696
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+host.cpp:_ZZN6orrery16host_blob_filterERKSt6vectorIhSaIhEES4_bENK3$_1clEj
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+host.cpp:_ZZN6orrery16host_blob_filterERKSt6vectorIhSaIhEES4_bENK3$_2clEj
+# Func Hash:
+99227
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+host.cpp:_ZZN6orrery3Sim15host_blob_applyEPKhmEN5ResetD2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+145259
+
+host.cpp:_ZZN6orrery3Sim15host_blob_applyEPKhmENK3$_0clEv
+# Func Hash:
+13909742916696
+# Num Counters:
+3
+# Counter Values:
+22605227
+0
+0
+
+orrery_add_dram_risc
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_add_payload
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_add_payload_many
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+12
+
+orrery_add_readonly
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+28
+
+orrery_chan_stats
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_chan_stats_on
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_clock_pcs
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_clone
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+12
+
+orrery_count_pcs
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dedup
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+6
+
+orrery_dedup_fresh
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+120
+
+orrery_diag
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+812
+
+orrery_diag_id
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_diag_kinds
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+812
+
+orrery_dispatch_add
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+3840
+
+orrery_dispatch_done
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+64
+
+orrery_dispatch_done_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+7264
+
+orrery_dispatch_go_offsets
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+32
+
+orrery_dispatch_host_gap
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dispatch_kcore_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dispatch_kcore_rows
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dispatch_kcores
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dispatch_kdetails
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dispatch_kspan
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+64
+
+orrery_dispatch_kspan_detail
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dispatch_kspans
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+64
+
+orrery_dispatch_more
+# Func Hash:
+34531288209
+# Num Counters:
+4
+# Counter Values:
+320
+0
+64
+0
+
+orrery_dispatch_pre
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1920
+
+orrery_dispatch_pre_extra
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1280
+
+orrery_dispatch_pre_rta
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1920
+
+orrery_dispatch_queued
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+11296
+
+orrery_dispatch_starved
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+64
+
+orrery_dispatch_wait
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1024
+
+orrery_done_times
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+12
+
+orrery_dram_bytes_held
+# Func Hash:
+21592
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+orrery_dram_read
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_dram_write
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+40
+
+orrery_drisc_log
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_drisc_log_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_drisc_log_get
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_free
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+103
+
+orrery_hart
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+7728
+
+orrery_hart_regs
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_hart_set_reg
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1024
+
+orrery_hart_start
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_hart_watched
+# Func Hash:
+16794237716943882897
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+orrery_harts
+# Func Hash:
+19458657686616
+# Num Counters:
+3
+# Counter Values:
+12
+6440
+0
+
+orrery_host_patch
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_image_add
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+284
+
+orrery_images_clear
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_keep_payload
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+167
+
+orrery_l1_bytes_held
+# Func Hash:
+21592
+# Num Counters:
+2
+# Counter Values:
+12
+1848
+
+orrery_l1_read
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+8256
+
+orrery_l1_write
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+94272
+
+orrery_l1_write_many
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+186
+
+orrery_last_error
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_lmem_write
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+512
+
+orrery_log_noc
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_mailboxes
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_mem_census
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_mem_page_ids
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+orrery_mem_pages
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+orrery_mem_stats
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_mmio_read
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_mmio_write
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+8704
+
+orrery_new
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+91
+
+orrery_noc_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_noc_counters
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_noc_get
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_page_pool
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_page_pool3
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_pc_counts
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_pc_cycles
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_read_resp_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_read_resp_get
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_run
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+186
+
+orrery_run_events
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_set_done
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+30
+
+orrery_set_timing
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+10982
+
+orrery_soft_reset
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+1288
+
+orrery_source_digest
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_split_run
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+36
+
+orrery_start
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+76
+
+orrery_stats
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+12
+
+orrery_system_dispatch
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_system_dispatch_low
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+225
+
+orrery_system_drop_unlinked
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_system_free
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+2
+
+orrery_system_msglog
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_system_new
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+2
+
+orrery_system_prof
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+4
+
+orrery_system_run
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_system_set_now
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+70720
+
+orrery_system_stalled
+# Func Hash:
+4350395613340646971
+# Num Counters:
+10
+# Counter Values:
+144
+4608
+0
+0
+0
+0
+0
+0
+144
+144
+
+orrery_system_stats
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+70794
+
+orrery_system_wait
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+66
+
+orrery_tensix_view
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_tile_at
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+9480
+9480
+
+orrery_tile_info
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+8704
+
+orrery_trace
+# Func Hash:
+539550865
+# Num Counters:
+4
+# Counter Values:
+0
+0
+0
+0
+
+orrery_trace_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_trace_get
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_trace_tx
+# Func Hash:
+32
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_track
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_track_dump
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_tt_disasm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_tx_cause_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_tx_cause_get
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_virtual_to_physical
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+14232
+
+orrery_wait_cycles
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_wait_loops
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_wait_pcs
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_wake_tx_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_wake_tx_get
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_wake_word_count
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+orrery_wake_word_get
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110block_kindEh
+# Func Hash:
+1564
+# Num Counters:
+1
+# Counter Values:
+6408763344
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110exec_storeILj1ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+406188895
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110exec_storeILj1ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+406188895
+# Num Counters:
+3
+# Counter Values:
+11285466
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110exec_storeILj2ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+406188895
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110exec_storeILj2ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+406188895
+# Num Counters:
+3
+# Counter Values:
+7545251
+0
+7545251
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110exec_storeILj4ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+406188895
+# Num Counters:
+3
+# Counter Values:
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110exec_storeILj4ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+406188895
+# Num Counters:
+3
+# Counter Values:
+1096248061
+1096248061
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110fetch_pageERNS_4HartEj
+# Func Hash:
+185317267201426520
+# Num Counters:
+3
+# Counter Values:
+40102607
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110pipe_issueERNS_4HartEj
+# Func Hash:
+175711761
+# Num Counters:
+2
+# Counter Values:
+28028619
+20560249
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110pipe_storeERNS_4HartEj
+# Func Hash:
+6308766815216374838
+# Num Counters:
+7
+# Counter Values:
+235472533
+143532580
+77416911
+98144274
+98156886
+98144274
+59726244
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110post_blockILb0ELb0EEEvRNS_4HartENS_3ClsEPKjPmjbRKNS_5DecOpE
+# Func Hash:
+3459904237064649779
+# Num Counters:
+21
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110post_blockILb0ELb1EEEvRNS_4HartENS_3ClsEPKjPmjbRKNS_5DecOpE
+# Func Hash:
+3459904237064649779
+# Num Counters:
+21
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110post_blockILb1ELb0EEEvRNS_4HartENS_3ClsEPKjPmjbRKNS_5DecOpE
+# Func Hash:
+3459904237064649779
+# Num Counters:
+21
+# Counter Values:
+70855468
+70855468
+63642932
+1194304
+6018232
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110post_blockILb1ELb1EEEvRNS_4HartENS_3ClsEPKjPmjbRKNS_5DecOpE
+# Func Hash:
+3459904237064649779
+# Num Counters:
+21
+# Counter Values:
+71423862
+71423862
+64212251
+1194304
+6017307
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_110sq_timeoutERNS_6RvPipeEm
+# Func Hash:
+4508417064530369024
+# Num Counters:
+9
+# Counter Values:
+379960082
+320768123
+127247877
+191802225
+127247877
+127247877
+68055918
+0
+5481033
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_111decode_memoEjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+57369146
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_111fp32_is_nanEj
+# Func Hash:
+1564
+# Num Counters:
+1
+# Counter Values:
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_111fp32_to_i32Ej
+# Func Hash:
+2882801783636829
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_111fp32_to_u32Ej
+# Func Hash:
+45043777869325
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_111store_valueILb0EEENS_4StepERNS_4HartEjjjj
+# Func Hash:
+663618022938726701
+# Num Counters:
+9
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_111store_valueILb1EEENS_4StepERNS_4HartEjjjj
+# Func Hash:
+5294358402306755147
+# Num Counters:
+10
+# Counter Values:
+1115078778
+0
+0
+1115078778
+235472533
+321624988
+311697040
+5641328
+184056343
+451341825
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_112check_fmt_rmEjjjb
+# Func Hash:
+4064625114711262471
+# Num Counters:
+6
+# Counter Values:
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_112fp32_min_maxEjjb
+# Func Hash:
+17568850068886375247
+# Num Counters:
+7
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_112pipe_ret_useERNS_6RvPipeEjjm
+# Func Hash:
+5626743212733497315
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_112sq_drain_anyERKNS_6RvPipeEm
+# Func Hash:
+8511343308294498421
+# Num Counters:
+8
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_113fp32_classifyEj
+# Func Hash:
+13451126404829742759
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_113no_fetch_pageERKNS_4HartEj
+# Func Hash:
+99290
+# Num Counters:
+3
+# Counter Values:
+40102607
+40102607
+40102607
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_113pipe_done_defERNS_4HartEmj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+346425937
+241575477
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_113pipe_issue_opERNS_4HartERKNS_5DecOpE
+# Func Hash:
+13055435677657880281
+# Num Counters:
+6
+# Counter Values:
+6463326885
+5219774686
+1243551175
+995533195
+995533195
+995533195
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_114do_store_valueERNS_4HartEjjjj
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_115pipe_issue_waitERNS_4HartEj
+# Func Hash:
+11139941033999746033
+# Num Counters:
+12
+# Counter Values:
+7468370
+7468370
+7468370
+6532834
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_115pipe_ret_use_ifERNS_6RvPipeEjjm
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+255487374
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_116pipe_load_commitERNS_4HartEj
+# Func Hash:
+45786906010769
+# Num Counters:
+3
+# Counter Values:
+221904116
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_117pipe_issue_wait_rERNS_4HartEjjjj
+# Func Hash:
+11139941033999746033
+# Num Counters:
+12
+# Counter Values:
+248019004
+243844490
+248018492
+148440746
+4174002
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_121fp32_round_to_integerEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14divsEjj
+# Func Hash:
+2878486316389901
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14execILb0ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+12407408671488396431
+# Num Counters:
+59
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14execILb0ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+12407408671488396431
+# Num Counters:
+59
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14execILb1ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+18286653367061076817
+# Num Counters:
+60
+# Counter Values:
+142279330
+142279330
+142279330
+142279330
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+561003
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+141718327
+12035539
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14execILb1ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+18286653367061076817
+# Num Counters:
+60
+# Counter Values:
+82592160
+82592160
+54563541
+54563541
+28028619
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+54563541
+0
+0
+0
+0
+0
+54563541
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14mulhEjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14remsEjj
+# Func Hash:
+2878486316389901
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_14stopENS_3AccE
+# Func Hash:
+99167
+# Num Counters:
+2
+# Counter Values:
+593544840
+34296134
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15brev8Ej
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15do_fpERNS_4HartEjj
+# Func Hash:
+14070449619293888109
+# Num Counters:
+67
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15imm_bEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+5662100
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15imm_iEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+21663905
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15imm_jEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+327318
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15imm_sEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+5356764
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15imm_uEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+2524704
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15mulhuEjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+2388608
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15orc_bEj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_15set_xERNS_4HartEjj
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+3599748723
+3516173574
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_16decodeEjj
+# Func Hash:
+16281006150655863191
+# Num Counters:
+50
+# Counter Values:
+57369146
+9814212
+47554934
+9171634
+5356764
+11871698
+11871698
+7456972
+0
+2029424
+2224
+1302
+264610
+1880293
+1880205
+1880293
+1880205
+236873
+210085
+236873
+210085
+26788
+26788
+26788
+12502438
+12502438
+2575468
+3148431
+36566
+0
+2228445
+504
+3356
+0
+233601
+3657334
+125485
+493248
+2482010
+42694
+5662100
+0
+327318
+327318
+165505
+258043
+165505
+59570
+59570
+78708
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_16do_amoERNS_4HartEjj
+# Func Hash:
+6467493513380790064
+# Num Counters:
+10
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_16do_csrERNS_4HartEjj
+# Func Hash:
+5197427347178632492
+# Num Counters:
+13
+# Counter Values:
+184480
+0
+0
+0
+0
+184480
+0
+0
+138616
+138616
+45864
+45864
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_16lookupERNS_4HartEj
+# Func Hash:
+862406768001215001
+# Num Counters:
+7
+# Counter Values:
+6491355504
+0
+40102607
+0
+0
+5246007819
+1192148267
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_16mulhsuEjj
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_17alu_immEjjj
+# Func Hash:
+10853858152137874031
+# Num Counters:
+32
+# Counter Values:
+561003
+0
+0
+561003
+0
+561003
+0
+0
+0
+0
+0
+561003
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_17alu_regEjjjjPNS_3ClsE
+# Func Hash:
+15395492331288430698
+# Num Counters:
+36
+# Counter Values:
+141718327
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+2388608
+0
+4264854
+4255638
+0
+7770685
+7770685
+0
+10184928
+0
+1833216
+19384068
+45131268
+14641162
+0
+0
+960
+0
+0
+36118578
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_17do_loadERNS_4HartEjj
+# Func Hash:
+3510717970347986722
+# Num Counters:
+23
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_17l0_dropERNS_6RvPipeEjb
+# Func Hash:
+8272986956316228342
+# Num Counters:
+6
+# Counter Values:
+263316672
+263316672
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_17ld_portERNS_6RvPipeEjm
+# Func Hash:
+1909050879262609806
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_17sq_portERNS_6RvPipeEm
+# Func Hash:
+2213153416280
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18do_fenceERNS_4HartEjj
+# Func Hash:
+10492688356974384346
+# Num Counters:
+18
+# Counter Values:
+27844139
+0
+0
+0
+0
+27844139
+27844139
+0
+0
+0
+27844139
+0
+27844139
+27844139
+27844139
+27844139
+27844139
+27844139
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18do_storeERNS_4HartEjj
+# Func Hash:
+375341642524511295
+# Num Counters:
+8
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18is_localERKNS_4HartEjj
+# Func Hash:
+6350749
+# Num Counters:
+3
+# Counter Values:
+2381621094
+1790445272
+812489856
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18read_csrERNS_4HartEjj
+# Func Hash:
+13909776471128
+# Num Counters:
+3
+# Counter Values:
+184480
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb0ELb0ELb0EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb0ELb0ELb1EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb0ELb1ELb0EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb0ELb1ELb1EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb1ELb0ELb0EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+482055420
+482055420
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb1ELb0ELb1EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+96491642
+96491642
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb1ELb1ELb0EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18run_stepILb1ELb1ELb1EEENS_4StepERNS_4HartEjPKjPmS7_S7_PjS8_
+# Func Hash:
+172590289
+# Num Counters:
+2
+# Counter Values:
+374400964
+374400964
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18sq_closeERNS_6RvPipeEm
+# Func Hash:
+11262329933
+# Num Counters:
+3
+# Counter Values:
+93932988
+34023030
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_18step_rawERNS_4HartEjj
+# Func Hash:
+5848094046902713689
+# Num Counters:
+46
+# Counter Values:
+28028619
+28028619
+0
+0
+28028619
+0
+0
+0
+0
+0
+0
+0
+0
+27844139
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+184480
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj1ELb0ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+11497478674719967699
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj1ELb0ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+9464634224523469844
+# Num Counters:
+14
+# Counter Values:
+77310564
+0
+0
+30447404
+0
+0
+46863160
+46863160
+20114989
+26748171
+26748171
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj1ELb1ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+11497478674719967699
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj1ELb1ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+9464634224523469844
+# Num Counters:
+14
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj2ELb0ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+11497478674719967699
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj2ELb0ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+9464634224523469844
+# Num Counters:
+14
+# Counter Values:
+38049602
+0
+0
+23664228
+0
+23664228
+14385374
+14385374
+5503134
+8882240
+8882240
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj2ELb1ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+11497478674719967699
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj2ELb1ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+9464634224523469844
+# Num Counters:
+14
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj4ELb0ELb0EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+11497478674719967699
+# Num Counters:
+12
+# Counter Values:
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19exec_loadILj4ELb0ELb1EEENS_4StepERNS_4HartERKNS_5DecOpEj
+# Func Hash:
+9464634224523469844
+# Num Counters:
+14
+# Counter Values:
+1151182150
+0
+0
+436753236
+436753236
+0
+714428914
+294454755
+282327488
+432101426
+186273705
+245827721
+0
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19memo_condERKNS_4HartE
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+6491355504
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19pipe_loadERNS_4HartEj
+# Func Hash:
+4493996064953431638
+# Num Counters:
+42
+# Counter Values:
+355703289
+355703289
+133798829
+1312516
+398156
+854950064
+854950064
+854950064
+863692376
+854950064
+1076158056
+863692376
+23984997
+298312
+34248994
+23984997
+696468
+0
+112429270
+109350758
+0
+0
+0
+0
+0
+2173065
+2173065
+2173065
+103988729
+2173065
+105624292
+103988729
+0
+355703289
+0
+0
+0
+0
+355378334
+355703289
+355378334
+0
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19pipe_regsEjPjS1_S1_
+# Func Hash:
+13847800981575107219
+# Num Counters:
+18
+# Counter Values:
+881206896
+9814212
+871392684
+721940618
+5356764
+11871698
+76159206
+2482010
+42694
+504586
+59570
+17584321
+0
+2472
+0
+0
+0
+35388745
+
+rv32.cpp:_ZN6orrery12_GLOBAL__N_19write_csrERNS_4HartEjjj
+# Func Hash:
+2018672490321098263
+# Num Counters:
+5
+# Counter Values:
+184480
+0
+0
+0
+0
+
+rv32.cpp:_ZN6orreryL14pipe_load_holdERNS_4HartERNS_6RvPipeEmPj
+# Func Hash:
+12367559348345041098
+# Num Counters:
+27
+# Counter Values:
+112774432
+112774432
+32588696
+112774432
+112774432
+80185736
+80185736
+80185736
+312674363
+316711604
+312674363
+48666669
+5389356
+105886249
+48666669
+312442483
+105886249
+37978052
+107385076
+74796380
+0
+0
+0
+0
+0
+0
+74796380
+
+rv32.cpp:_ZN6orreryL15pipe_ret_own_ifERNS_6RvPipeEjm
+# Func Hash:
+11042104401
+# Num Counters:
+3
+# Counter Values:
+1162795317
+0
+0
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_110sfpu_readsEjj
+# Func Hash:
+12992706706541085777
+# Num Counters:
+23
+# Counter Values:
+368355896
+0
+39136768
+11973120
+33202176
+0
+3432448
+0
+73766912
+56894216
+53482624
+606208
+606208
+6882056
+1196032
+929792
+3735552
+2087336
+7274496
+73149952
+73149952
+73149952
+73149952
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_111regs_differEPKjS2_
+# Func Hash:
+1160280
+# Num Counters:
+2
+# Counter Values:
+79251723
+1268027568
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_111sfpu_is_madEj
+# Func Hash:
+12808408588342097990
+# Num Counters:
+11
+# Counter Values:
+368355896
+280611384
+280611384
+313813560
+280611384
+325786680
+313813560
+364923448
+325786680
+364923448
+364923448
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_112words_differEPKjS2_j
+# Func Hash:
+1160280
+# Num Counters:
+2
+# Counter Values:
+10404914
+589879746
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_114find_cfg_fieldEPKc
+# Func Hash:
+354775827537
+# Num Counters:
+3
+# Counter Values:
+336
+39382
+336
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_17dest_rdERKSt6vectorIjSaIjEES5_RKNS0_5DestFE
+# Func Hash:
+715420407309
+# Num Counters:
+3
+# Counter Values:
+29782135
+0
+29782135
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_17unit_ofEjj
+# Func Hash:
+7690680054358735762
+# Num Counters:
+22
+# Counter Values:
+1098599
+105098
+1097775
+105098
+103
+390
+993111
+993008
+993214
+993111
+296
+992829
+992712
+412101
+851308
+412101
+49770
+439207
+49770
+381403
+388613
+381403
+
+sim.cpp:_ZN6orrery12_GLOBAL__N_18dest_tabEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+119323183
+
+sim.cpp:_ZN6orreryL10tt_privateEjNS_6TtUnitE
+# Func Hash:
+8782045161045711694
+# Num Counters:
+8
+# Counter Values:
+1072231
+972730
+972811
+972730
+972811
+972811
+972901
+972811
+
+sim.cpp:_ZN6orreryL11dest_periodERKNS_4RingIjEEj
+# Func Hash:
+7401574399784078729
+# Num Counters:
+8
+# Counter Values:
+213748
+3419968
+2134440
+11755084
+12826864
+11755084
+213748
+0
+
+sim.cpp:_ZN6orreryL11ret_slot_ofEj
+# Func Hash:
+6354911
+# Num Counters:
+3
+# Counter Values:
+46376
+46376
+46376
+
+sim.cpp:_ZN6orreryL12phase_resumeEmmmm
+# Func Hash:
+99164
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+sim.cpp:_ZN6orreryL13scratch_bytesEj
+# Func Hash:
+174924888
+# Num Counters:
+2
+# Counter Values:
+14810120
+32
+
+sim.cpp:_ZN6orreryL8dest_gapEPKhj
+# Func Hash:
+3687327822632116629
+# Num Counters:
+4
+# Counter Values:
+213748
+6839936
+5129952
+427496
+
+sim.cpp:_ZN6orreryL9dest_stepERjS0_RKNS_3Sim6DestAmE
+# Func Hash:
+1745851312082156632
+# Num Counters:
+4
+# Counter Values:
+90823536
+483840
+266484
+1665268
+
+sim.cpp:_ZZN6orrery12_GLOBAL__N_18dest_tabEvENK3$_0clEv
+# Func Hash:
+16838203115095490140
+# Num Counters:
+10
+# Counter Values:
+7
+56
+224
+224
+224
+224
+224
+224
+224
+224
+
+sim.cpp:_ZZN6orrery3Sim10dest_batchERNS_4TileERNS0_7TtStateEjjmPmS5_S5_S5_S5_ENK3$_0clEj
+# Func Hash:
+2956735384458317
+# Num Counters:
+4
+# Counter Values:
+3419968
+3419968
+1068740
+3355840
+
+sim.cpp:_ZZN6orrery3Sim10held_readyEjjjENK3$_0clEm
+# Func Hash:
+406442975
+# Num Counters:
+4
+# Counter Values:
+312486565
+312486565
+312474517
+221804167
+
+sim.cpp:_ZZN6orrery3Sim10held_readyEjjjENK3$_1clEm
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+0
+
+sim.cpp:_ZZN6orrery3Sim10l1_writtenEjjjENK3$_0clEjRSt6vectorIjSaIjEE
+# Func Hash:
+13050477684714406866
+# Num Counters:
+8
+# Counter Values:
+24052360
+3474137
+28763233
+164740
+8020270
+12331018
+8020270
+1017232
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_0clEmm
+# Func Hash:
+11178443864
+# Num Counters:
+2
+# Counter Values:
+8517328
+8517328
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_1clEj
+# Func Hash:
+1549
+# Num Counters:
+2
+# Counter Values:
+8907730
+8907730
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_2clEPNS0_7NocPortEmm
+# Func Hash:
+263678876966212367
+# Num Counters:
+8
+# Counter Values:
+2804648
+2804648
+0
+0
+0
+0
+0
+0
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_3clEmjij
+# Func Hash:
+10980029585
+# Num Counters:
+4
+# Counter Values:
+24855124
+8088802
+8088802
+8088802
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_4clEjS5_j
+# Func Hash:
+14239136105576353298
+# Num Counters:
+21
+# Counter Values:
+13358408
+3570316
+8432929
+3570316
+0
+0
+8432929
+18436
+15232
+15232
+7616
+11195037
+11205857
+11195037
+4925479
+2152551
+1446232
+2765312
+1446232
+8082880
+17128
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_5clEmS5_j
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+8985576
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_6clEm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+5315874
+
+sim.cpp:_ZZN6orrery3Sim10noc_issue_ERNS_4TileEjjRKNS_6NocTxnEENK3$_7clEm
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+4273856
+
+sim.cpp:_ZZN6orrery3Sim10tt_executeERNS_4TileERNS0_7TtStateEjjRKNS0_5TtDecEmPmENK3$_0clEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+39926307
+
+sim.cpp:_ZZN6orrery3Sim10tt_executeERNS_4TileERNS0_7TtStateEjjRKNS0_5TtDecEmPmENK3$_1clEm
+# Func Hash:
+17684320126080975531
+# Num Counters:
+11
+# Counter Values:
+903369712
+368355896
+388042240
+0
+903369712
+903369712
+0
+156248940
+87744512
+368355896
+87744512
+
+sim.cpp:_ZZN6orrery3Sim10tt_executeERNS_4TileERNS0_7TtStateEjjRKNS0_5TtDecEmPmENK3$_2clEmjjb
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+80064000
+
+sim.cpp:_ZZN6orrery3Sim10tt_executeERNS_4TileERNS0_7TtStateEjjRKNS0_5TtDecEmPmENK3$_3clEj
+# Func Hash:
+13909776471128
+# Num Counters:
+3
+# Counter Values:
+22703872
+0
+0
+
+sim.cpp:_ZZN6orrery3Sim10tt_executeERNS_4TileERNS0_7TtStateEjjRKNS0_5TtDecEmPmENK3$_4clEj
+# Func Hash:
+1568
+# Num Counters:
+1
+# Counter Values:
+94006280
+
+sim.cpp:_ZZN6orrery3Sim10tt_executeERNS_4TileERNS0_7TtStateEjjRKNS0_5TtDecEmPmENK3$_5clEbbj
+# Func Hash:
+5886972176295995275
+# Num Counters:
+15
+# Counter Values:
+103944908
+9008648
+26470728
+9008648
+765056
+27506496
+765056
+188342408
+148568456
+0
+39773952
+0
+188342408
+148568456
+39773952
+
+sim.cpp:_ZZN6orrery3Sim11route_linksEjjjmjbEN4Swap2goEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+0
+
+sim.cpp:_ZZN6orrery3Sim11route_linksEjjjmjbEN4SwapD2Ev
+# Func Hash:
+42129
+# Num Counters:
+2
+# Counter Values:
+11675876
+0
+
+sim.cpp:_ZZN6orrery3Sim14tt_decode_slotERNS0_5TtDecEjENK3$_0clESt16initializer_listIPKcE
+# Func Hash:
+337
+# Num Counters:
+2
+# Counter Values:
+286428
+720728
+
+sim.cpp:_ZZN6orrery3Sim15route_links_rawEjjjmjbENK3$_0clEi
+# Func Hash:
+3697074900550491012
+# Num Counters:
+12
+# Counter Values:
+135133788
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+sim.cpp:_ZZN6orrery3Sim3runEmRKSt8functionIFbvEEmEN3OffD2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+151554
+
+sim.cpp:_ZZN6orrery3Sim3runEmRKSt8functionIFbvEEmENK3$_0clEv
+# Func Hash:
+11262329944
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+sim.cpp:_ZZN6orrery3Sim4parkEjRNS_4HartEENK3$_0clISt4pairIjjEEEDaRT_
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+3913888
+
+sim.cpp:_ZZN6orrery3Sim4parkEjRNS_4HartEENK3$_1clERKNS0_8WatchEntE
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+111395957
+
+sim.cpp:_ZZN6orrery3Sim6run_tbEmRKSt8functionIFbvEEmEN8TcontOffD2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+151461
+
+sim.cpp:_ZZN6orrery3Sim6run_tbEmRKSt8functionIFbvEEmENK3$_0clEmjj
+# Func Hash:
+699025760163574198
+# Num Counters:
+25
+# Counter Values:
+1374437163
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1374437163
+1374437163
+631483624
+0
+0
+367444279
+375509260
+0
+0
+0
+0
+650
+33325436
+650
+6
+
+sim.cpp:_ZZN6orrery3Sim7diag_mcERKNS_4TileEjRKNS_6NocTxnEmmENK3$_0clEii
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+3480748
+
+sim.cpp:_ZZN6orrery3Sim8req_tickEjEN8HeldNoteD2Ev
+# Func Hash:
+13
+# Num Counters:
+2
+# Counter Values:
+214696282
+10835068
+
+sim.cpp:_ZZN6orrery3Sim8req_tickEjENK3$_0clEjjjj
+# Func Hash:
+242972221004940376
+# Num Counters:
+4
+# Counter Values:
+133005082
+23631082
+23631082
+124549681
+
+sim.cpp:_ZZZN6orrery12_GLOBAL__N_18dest_tabEvENK3$_0clEvENKUlRNS0_5DestFEPKNS_8CfgFieldEE_clES3_S6_
+# Func Hash:
+715420406622
+# Num Counters:
+3
+# Counter Values:
+231
+0
+0
+
+system.cpp:_ZN6orrery12_GLOBAL__N_16now_nsEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+310894
+
+system.cpp:_ZN6orrery12_GLOBAL__N_17sat_addEmm
+# Func Hash:
+99164
+# Num Counters:
+2
+# Counter Values:
+57570831
+0
+
+system.cpp:_ZZN6orrery6System10async_loopEjENK3$_0clERKNS0_5InboxES4_
+# Func Hash:
+9884831129843017499
+# Num Counters:
+4
+# Counter Values:
+861194
+815980
+575
+532
+
+system.cpp:_ZZN6orrery6System10async_pickEmjENK3$_0clEjmim
+# Func Hash:
+14226140445543955560
+# Num Counters:
+8
+# Counter Values:
+3808449
+286865
+0
+0
+0
+2065344
+281155
+5063
+
+system.cpp:_ZZN6orrery6System8handoverEvENK3$_0clERKZNS0_8handoverEvE3OutS4_
+# Func Hash:
+9884831129843017499
+# Num Counters:
+4
+# Counter Values:
+73362
+37000
+32844
+3518
+
+system.cpp:_ZZN6orrery6System8run_chipEjmjEN3OwnD2Ev
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+151368
+
+system.cpp:_ZZN6orrery6System9run_asyncEmRKSt8functionIFbjEEENK3$_0clEv
+# Func Hash:
+1160280
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+system.cpp:_ZZN6orrery6SystemC1ESt6vectorIPNS_3SimESaIS3_EES1_IS1_INS0_4LinkESaIS6_EESaIS8_EEmjENK3$_0clEv
+# Func Hash:
+0
+# Num Counters:
+1
+# Counter Values:
+2
+
+system.cpp:_ZZN6orrery6SystemC1ESt6vectorIPNS_3SimESaIS3_EES1_IS1_INS0_4LinkESaIS6_EESaIS8_EEmjENK3$_1clEj
+# Func Hash:
+2952346736600145
+# Num Counters:
+3
+# Counter Values:
+512
+62
+0
+
+system.cpp:_ZZNK6orrery6System10async_pathEvENK3$_0clEPNS_3SimE
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+14464
+
+tensix.cpp:_ZN6orrery12_GLOBAL__N_111replay_fastERNS_4RingIjEEPKjRjS6_j
+# Func Hash:
+79732889025610840
+# Num Counters:
+5
+# Counter Values:
+103830540
+1420471808
+19292160
+84538380
+84538380
+
+tensix.cpp:_ZN6orrery12_GLOBAL__N_113mop_step_instERKNS_8MopStateEjjPj
+# Func Hash:
+4838090567596190628
+# Num Counters:
+23
+# Counter Values:
+401713792
+41709568
+19512832
+9756416
+0
+11098368
+11098368
+0
+0
+0
+10845696
+50229904
+48126352
+159084608
+108854704
+33195408
+22590124
+50229904
+25865616
+50229904
+50229904
+24364288
+0
+
+tensix.cpp:_ZN6orrery12_GLOBAL__N_16is_nopEj
+# Func Hash:
+1567
+# Num Counters:
+1
+# Counter Values:
+2349536332
+
+tensix.cpp:_ZZN6orrery11TensixFront14buffered_afterERKSt6vectorISt4pairIjbESaIS3_EEmjENK3$_0clIS3_S3_EEDaRKT_RKT0_
+# Func Hash:
+1563
+# Num Counters:
+1
+# Counter Values:
+0
+
+tensix.cpp:_ZZNK6orrery11TensixFront11push_startsEjRSt6vectorISt4pairIjbESaIS3_EEENK3$_0clEjj
+# Func Hash:
+176236561
+# Num Counters:
+2
+# Counter Values:
+0
+0
+
+tensix.cpp:_ZZNK6orrery11TensixFront8bufferedEjENK3$_0clEjj
+# Func Hash:
+2034398218360958908
+# Num Counters:
+5
+# Counter Values:
+0
+0
+0
+0
+0
+
+tensix_isa.cpp:_ZN6orrery12_GLOBAL__N_15TableC2Ev
+# Func Hash:
+337
+# Num Counters:
+2
+# Counter Values:
+14
+1918
+
+tensix_isa.cpp:_ZN6orrery12_GLOBAL__N_15tableEv
+# Func Hash:
+24
+# Num Counters:
+1
+# Counter Values:
+41806508
+

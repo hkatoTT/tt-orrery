@@ -1,0 +1,5 @@
+/* The shared library's exports on Linux (Makefile SHLIB_EXPORT): the C API only. */
+{
+  global: orrery_*;
+  local: *;
+};
