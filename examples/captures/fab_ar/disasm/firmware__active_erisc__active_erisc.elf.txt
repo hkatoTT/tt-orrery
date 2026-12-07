@@ -1,0 +1,4489 @@
+
+elf/firmware/active_erisc/active_erisc.elf:     file format elf32-littleriscv
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .device_print_strings 00000000  06400000  06400000  00004464  2**0
+                  CONTENTS
+  1 .device_print_strings_info 00000000  06500000  06500000  00004464  2**0
+                  CONTENTS
+  2 .tt_zone_str  00000000  06600000  06600000  00004464  2**0
+                  CONTENTS
+  3 .tt_zone_meta 00000000  06700000  06700000  00004464  2**0
+                  CONTENTS
+  4 .text         000043bc  00003330  00003330  000000a0  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  5 .data         00000004  ffb00700  ffb00700  00004460  2**2
+                  CONTENTS, ALLOC, LOAD, DATA
+  6 .bss          00000da0  ffb00708  ffb00708  00004464  2**3
+                  ALLOC
+  7 .segments     00000018  00000000  00000000  00004464  2**0
+                  CONTENTS, READONLY
+  8 .riscv.attributes 00000050  00000000  00000000  0000447c  2**0
+                  CONTENTS, READONLY
+  9 .comment      0000002c  00000000  00000000  000044cc  2**0
+                  CONTENTS, READONLY
+ 10 .debug_aranges 00000028  00000000  00000000  000044f8  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 11 .debug_info   00010c06  00000000  00000000  00004520  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 12 .debug_abbrev 000014d1  00000000  00000000  00015126  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 13 .debug_line   00006e1c  00000000  00000000  000165f7  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 14 .debug_frame  0000019c  00000000  00000000  0001d414  2**2
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 15 .debug_str    0000cf59  00000000  00000000  0001d5b0  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 16 .debug_loclists 0000e96c  00000000  00000000  0002a509  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 17 .debug_rnglists 00000660  00000000  00000000  00038e75  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 18 .debug_line_str 00000ba3  00000000  00000000  000394d5  2**0
+                  CONTENTS, READONLY, DEBUGGING, OCTETS
+SYMBOL TABLE:
+06400000 l    d  .device_print_strings	00000000 .device_print_strings
+06500000 l    d  .device_print_strings_info	00000000 .device_print_strings_info
+06600000 l    d  .tt_zone_str	00000000 .tt_zone_str
+06700000 l    d  .tt_zone_meta	00000000 .tt_zone_meta
+00003330 l    d  .text	00000000 .text
+ffb00700 l    d  .data	00000000 .data
+ffb00708 l    d  .bss	00000000 .bss
+00000000 l    d  .segments	00000000 .segments
+00000000 l    d  .riscv.attributes	00000000 .riscv.attributes
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .debug_loclists	00000000 .debug_loclists
+00000000 l    d  .debug_rnglists	00000000 .debug_rnglists
+00000000 l    d  .debug_line_str	00000000 .debug_line_str
+000033b4 l     F .text	0000002c _Z39update_next_link_status_check_timestampv
+000033e0 l     F .text	00000068 _ZL41update_boot_results_eth_link_status_checkv
+00003448 l     F .text	00000108 _ZN15kernel_profiler13init_profilerEttt.constprop.0
+00003550 l     F .text	00000134 _Z23wait_subordinate_eriscsv
+ffb00734 l     O .bss	00000001 kg_noc_mode
+000036f0 l     F .text	0000004c _Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount
+0000373c l     F .text	00000538 _ZN15kernel_profiler15finish_profilerEb.constprop.0
+ffb00740 l     O .bss	00000001 noc_index
+00003c74 l     F .text	00000018 _ZL17return_to_base_fwv
+00003cf4 l       .text	00000000 done_loop
+00003cf8 l     F .text	00003970 main.isra.0
+ffb007a8 l     O .bss	00000130 _ZL8gJumpBuf
+00000000 l    df *ABS*	00000000 libc_a-setjmp.o
+000076a8 g     F .text	00000044 longjmp
+00007668 g     F .text	00000040 setjmp
+ffb00704 g       .data	00000000 __ldm_data_end
+06600000 g       .tt_zone_str	00000000 __tt_zone_str_start
+00003684 g     F .text	0000006c resume_from_reset
+ffb00760 g     O .bss	00000004 _ZN15kernel_profiler9stackSizeE
+06600000 g       .tt_zone_str	00000000 __tt_zone_str_end
+ffb00724 g     O .bss	00000008 noc_nonposted_writes_num_issued
+ffb00ab8 g     O .bss	000001e0 bank_to_l1_offset
+ffb008d8 g     O .bss	000001e0 l1_bank_to_noc_xy
+ffb0072c g     O .bss	00000008 noc_reads_num_issued
+06500000 g       .device_print_strings_info	00000000 __device_print_strings_info_end
+06700000 g       .tt_zone_meta	00000000 __tt_zone_meta_start
+ffb014b0 g       *ABS*	00000000 __fw_export_ldm_end
+ffb0071c g     O .bss	00000008 noc_nonposted_writes_acked
+ffb00788 g     O .bss	00000020 dram_bank_to_noc_xy
+ffb00744 g     O .bss	00000002 my_y
+ffb00708 g     O .bss	00000004 crta_l1_base
+ffb0070c g     O .bss	00000004 rta_l1_base
+06400000 g       .device_print_strings	00000000 __device_print_strings_end
+ffb00700 g     O .data	00000004 erisc_exit
+ffb00758 g     O .bss	00000008 _ZN15kernel_profiler6sumIDsE
+00003c8c g     F .text	0000006c enter_reset
+06700000 g       .tt_zone_meta	00000000 __tt_zone_meta_end
+ffb00713 g     O .bss	00000001 my_logical_x_
+0000510d  w      .debug_info	00000000 .hidden active_erisc.cc.ac414a56
+0000f4eb  w      .debug_info	00000000 .hidden active_erisc_crt0.cc.69d37944
+ffb00710 g     O .bss	00000001 my_relative_y_
+ffb00712 g     O .bss	00000001 my_logical_y_
+ffb00708 g       .bss	00000000 __ldm_bss_start
+00003330 g     F .text	00000084 _start
+06400000 g       .device_print_strings	00000000 __device_print_strings_start
+ffb00ca8 g     O .bss	00000800 cb_interface
+ffb00711 g     O .bss	00000001 my_relative_x_
+ffb00750 g     O .bss	00000008 _ZN15kernel_profiler4sumsE
+ffb00738 g     O .bss	00000008 noc_posted_writes_num_issued
+ffb00700 g       .data	00000000 __ldm_data_start
+00007710 g       *ABS*	00000000 __fw_export_text_end
+ffb00c98 g     O .bss	00000010 sem_l1_base
+ffb00768 g     O .bss	00000020 bank_to_dram_offset
+ffb00748 g     O .bss	00000002 my_x
+06500000 g       .device_print_strings_info	00000000 __device_print_strings_info_start
+ffb0074c g     O .bss	00000004 _ZN15kernel_profiler10traceCountE
+ffb014a8 g       .bss	00000000 __ldm_bss_end
+ffb00764 g     O .bss	00000004 _ZN15kernel_profiler6wIndexE
+ffb00714 g     O .bss	00000008 noc_nonposted_atomics_acked
+
+
+
+Disassembly of section .text:
+
+00003330 <_start>:
+    3330:	ff010113          	addi	sp,sp,-16
+    3334:	ffb007b7          	lui	a5,0xffb00
+    3338:	ffb016b7          	lui	a3,0xffb01
+    333c:	00112623          	sw	ra,12(sp)
+    3340:	71878793          	addi	a5,a5,1816 # ffb00718 <noc_nonposted_atomics_acked+0x4>
+    3344:	4a868693          	addi	a3,a3,1192 # ffb014a8 <__ldm_bss_end>
+    3348:	04f6f663          	bgeu	a3,a5,3394 <_start+0x64>
+    334c:	ff878713          	addi	a4,a5,-8
+    3350:	00e6e863          	bltu	a3,a4,3360 <_start+0x30>
+    3354:	fe07aa23          	sw	zero,-12(a5)
+    3358:	fe07a823          	sw	zero,-16(a5)
+    335c:	00078713          	mv	a4,a5
+    3360:	ffb017b7          	lui	a5,0xffb01
+    3364:	ffc70693          	addi	a3,a4,-4
+    3368:	4a878793          	addi	a5,a5,1192 # ffb014a8 <__ldm_bss_end>
+    336c:	00d7e463          	bltu	a5,a3,3374 <_start+0x44>
+    3370:	fe072c23          	sw	zero,-8(a4)
+    3374:	ffb00537          	lui	a0,0xffb00
+    3378:	7a850513          	addi	a0,a0,1960 # ffb007a8 <_ZL8gJumpBuf>
+    337c:	2ec040ef          	jal	7668 <setjmp>
+    3380:	02050663          	beqz	a0,33ac <_start+0x7c>
+    3384:	0ff0000f          	fence
+    3388:	00c12083          	lw	ra,12(sp)
+    338c:	01010113          	addi	sp,sp,16
+    3390:	00008067          	ret
+    3394:	fe07ae23          	sw	zero,-4(a5)
+    3398:	fe07ac23          	sw	zero,-8(a5)
+    339c:	fe07aa23          	sw	zero,-12(a5)
+    33a0:	fe07a823          	sw	zero,-16(a5)
+    33a4:	01078793          	addi	a5,a5,16
+    33a8:	fa1ff06f          	j	3348 <_start+0x18>
+    33ac:	14d000ef          	jal	3cf8 <main.isra.0>
+    33b0:	fd5ff06f          	j	3384 <_start+0x54>
+
+000033b4 <_Z39update_next_link_status_check_timestampv>:
+    33b4:	ffb127b7          	lui	a5,0xffb12
+    33b8:	1f07a703          	lw	a4,496(a5) # ffb121f0 <__fw_export_ldm_end+0x10d40>
+    33bc:	1f87a583          	lw	a1,504(a5)
+    33c0:	3b9ad7b7          	lui	a5,0x3b9ad
+    33c4:	a0078793          	addi	a5,a5,-1536 # 3b9aca00 <__tt_zone_meta_end+0x352aca00>
+    33c8:	00f707b3          	add	a5,a4,a5
+    33cc:	00e7b733          	sltu	a4,a5,a4
+    33d0:	00b706b3          	add	a3,a4,a1
+    33d4:	5af02c23          	sw	a5,1464(zero) # 5b8 <_start-0x2d78>
+    33d8:	5ad02e23          	sw	a3,1468(zero) # 5bc <_start-0x2d74>
+    33dc:	00008067          	ret
+
+000033e0 <_ZL41update_boot_results_eth_link_status_checkv>:
+    33e0:	ffb127b7          	lui	a5,0xffb12
+    33e4:	1f07a703          	lw	a4,496(a5) # ffb121f0 <__fw_export_ldm_end+0x10d40>
+    33e8:	1f87a783          	lw	a5,504(a5)
+    33ec:	5b802503          	lw	a0,1464(zero) # 5b8 <_start-0x2d78>
+    33f0:	5bc02583          	lw	a1,1468(zero) # 5bc <_start-0x2d74>
+    33f4:	40a706b3          	sub	a3,a4,a0
+    33f8:	00d73733          	sltu	a4,a4,a3
+    33fc:	40b787b3          	sub	a5,a5,a1
+    3400:	40e787b3          	sub	a5,a5,a4
+    3404:	80000737          	lui	a4,0x80000
+    3408:	fff70713          	addi	a4,a4,-1 # 7fffffff <__tt_zone_meta_end+0x798fffff>
+    340c:	02f76c63          	bltu	a4,a5,3444 <_ZL41update_boot_results_eth_link_status_checkv+0x64>
+    3410:	00e79663          	bne	a5,a4,341c <_ZL41update_boot_results_eth_link_status_checkv+0x3c>
+    3414:	ffe00793          	li	a5,-2
+    3418:	02d7e663          	bltu	a5,a3,3444 <_ZL41update_boot_results_eth_link_status_checkv+0x64>
+    341c:	ff010113          	addi	sp,sp,-16
+    3420:	00112623          	sw	ra,12(sp)
+    3424:	0ff0000f          	fence
+    3428:	0007d7b7          	lui	a5,0x7d
+    342c:	f087a783          	lw	a5,-248(a5) # 7cf08 <active_erisc_crt0.cc.69d37944+0x6da1d>
+    3430:	fff00513          	li	a0,-1
+    3434:	000780e7          	jalr	a5
+    3438:	00c12083          	lw	ra,12(sp)
+    343c:	01010113          	addi	sp,sp,16
+    3440:	f75ff06f          	j	33b4 <_Z39update_next_link_status_check_timestampv>
+    3444:	00008067          	ret
+
+00003448 <_ZN15kernel_profiler13init_profilerEttt.constprop.0>:
+    3448:	ffb007b7          	lui	a5,0xffb00
+    344c:	00c00713          	li	a4,12
+    3450:	76e7a223          	sw	a4,1892(a5) # ffb00764 <_ZN15kernel_profiler6wIndexE>
+    3454:	ffb007b7          	lui	a5,0xffb00
+    3458:	7607a023          	sw	zero,1888(a5) # ffb00760 <_ZN15kernel_profiler9stackSizeE>
+    345c:	ffb00737          	lui	a4,0xffb00
+    3460:	ffb007b7          	lui	a5,0xffb00
+    3464:	75078793          	addi	a5,a5,1872 # ffb00750 <_ZN15kernel_profiler4sumsE>
+    3468:	75870713          	addi	a4,a4,1880 # ffb00758 <_ZN15kernel_profiler6sumIDsE>
+    346c:	000016b7          	lui	a3,0x1
+    3470:	00072023          	sw	zero,0(a4)
+    3474:	0007a023          	sw	zero,0(a5)
+    3478:	00072223          	sw	zero,4(a4)
+    347c:	0007a223          	sw	zero,4(a5)
+    3480:	adc6a783          	lw	a5,-1316(a3) # adc <_start-0x2854>
+    3484:	ae06aa23          	sw	zero,-1292(a3)
+    3488:	a1068593          	addi	a1,a3,-1520
+    348c:	06079e63          	bnez	a5,3508 <_ZN15kernel_profiler13init_profilerEttt.constprop.0+0xc0>
+    3490:	ffb007b7          	lui	a5,0xffb00
+    3494:	74c7a783          	lw	a5,1868(a5) # ffb0074c <_ZN15kernel_profiler10traceCountE>
+    3498:	b006a823          	sw	zero,-1264(a3)
+    349c:	b006aa23          	sw	zero,-1260(a3)
+    34a0:	b006ac23          	sw	zero,-1256(a3)
+    34a4:	b006ae23          	sw	zero,-1252(a3)
+    34a8:	b186a603          	lw	a2,-1256(a3)
+    34ac:	00002537          	lui	a0,0x2
+    34b0:	1fffe737          	lui	a4,0x1fffe
+    34b4:	fff50513          	addi	a0,a0,-1 # 1fff <_start-0x1331>
+    34b8:	00d79793          	slli	a5,a5,0xd
+    34bc:	00e7f7b3          	and	a5,a5,a4
+    34c0:	31068713          	addi	a4,a3,784
+    34c4:	00a67633          	and	a2,a2,a0
+    34c8:	00f66633          	or	a2,a2,a5
+    34cc:	b0c6ac23          	sw	a2,-1256(a3)
+    34d0:	3006a823          	sw	zero,784(a3)
+    34d4:	3006aa23          	sw	zero,788(a3)
+    34d8:	3006ac23          	sw	zero,792(a3)
+    34dc:	3006ae23          	sw	zero,796(a3)
+    34e0:	3186a683          	lw	a3,792(a3)
+    34e4:	00a6f6b3          	and	a3,a3,a0
+    34e8:	00f6e7b3          	or	a5,a3,a5
+    34ec:	00f72423          	sw	a5,8(a4) # 1fffe008 <__tt_zone_meta_end+0x198fe008>
+    34f0:	ffb007b7          	lui	a5,0xffb00
+    34f4:	7487c783          	lbu	a5,1864(a5) # ffb00748 <my_x>
+    34f8:	0cf5a823          	sw	a5,208(a1)
+    34fc:	ffb007b7          	lui	a5,0xffb00
+    3500:	7447c783          	lbu	a5,1860(a5) # ffb00744 <my_y>
+    3504:	0cf5aa23          	sw	a5,212(a1)
+    3508:	00400713          	li	a4,4
+    350c:	80000637          	lui	a2,0x80000
+    3510:	00c00693          	li	a3,12
+    3514:	00271793          	slli	a5,a4,0x2
+    3518:	7ff78793          	addi	a5,a5,2047
+    351c:	30c7a8a3          	sw	a2,785(a5)
+    3520:	00170713          	addi	a4,a4,1
+    3524:	fed718e3          	bne	a4,a3,3514 <_ZN15kernel_profiler13init_profilerEttt.constprop.0+0xcc>
+    3528:	00001737          	lui	a4,0x1
+    352c:	00400793          	li	a5,4
+    3530:	31070713          	addi	a4,a4,784 # 1310 <_start-0x2020>
+    3534:	800005b7          	lui	a1,0x80000
+    3538:	00c00693          	li	a3,12
+    353c:	20e7c633          	sh2add	a2,a5,a4
+    3540:	00178793          	addi	a5,a5,1
+    3544:	00b62023          	sw	a1,0(a2) # 80000000 <__tt_zone_meta_end+0x79900000>
+    3548:	fed79ae3          	bne	a5,a3,353c <_ZN15kernel_profiler13init_profilerEttt.constprop.0+0xf4>
+    354c:	00008067          	ret
+
+00003550 <_Z23wait_subordinate_eriscsv>:
+    3550:	fc010113          	addi	sp,sp,-64
+    3554:	02812c23          	sw	s0,56(sp)
+    3558:	02912a23          	sw	s1,52(sp)
+    355c:	03212823          	sw	s2,48(sp)
+    3560:	03312623          	sw	s3,44(sp)
+    3564:	03412423          	sw	s4,40(sp)
+    3568:	03612023          	sw	s6,32(sp)
+    356c:	01712e23          	sw	s7,28(sp)
+    3570:	02112e23          	sw	ra,60(sp)
+    3574:	03512223          	sw	s5,36(sp)
+    3578:	ffb00b37          	lui	s6,0xffb00
+    357c:	00100b93          	li	s7,1
+    3580:	ffb20437          	lui	s0,0xffb20
+    3584:	ffb00a37          	lui	s4,0xffb00
+    3588:	ffb009b7          	lui	s3,0xffb00
+    358c:	ffb00937          	lui	s2,0xffb00
+    3590:	ffb004b7          	lui	s1,0xffb00
+    3594:	0ff0000f          	fence
+    3598:	734b4783          	lbu	a5,1844(s6) # ffb00734 <kg_noc_mode>
+    359c:	ffb00ab7          	lui	s5,0xffb00
+    35a0:	05778063          	beq	a5,s7,35e0 <_Z23wait_subordinate_eriscsv+0x90>
+    35a4:	72caa783          	lw	a5,1836(s5) # ffb0072c <noc_reads_num_issued>
+    35a8:	20842703          	lw	a4,520(s0) # ffb20208 <__fw_export_ldm_end+0x1ed58>
+    35ac:	fef71ee3          	bne	a4,a5,35a8 <_Z23wait_subordinate_eriscsv+0x58>
+    35b0:	724a2783          	lw	a5,1828(s4) # ffb00724 <noc_nonposted_writes_num_issued>
+    35b4:	22842703          	lw	a4,552(s0)
+    35b8:	fef71ee3          	bne	a4,a5,35b4 <_Z23wait_subordinate_eriscsv+0x64>
+    35bc:	71c9a783          	lw	a5,1820(s3) # ffb0071c <noc_nonposted_writes_acked>
+    35c0:	20442703          	lw	a4,516(s0)
+    35c4:	fef71ee3          	bne	a4,a5,35c0 <_Z23wait_subordinate_eriscsv+0x70>
+    35c8:	71492783          	lw	a5,1812(s2) # ffb00714 <noc_nonposted_atomics_acked>
+    35cc:	20042703          	lw	a4,512(s0)
+    35d0:	fef71ee3          	bne	a4,a5,35cc <_Z23wait_subordinate_eriscsv+0x7c>
+    35d4:	7384a783          	lw	a5,1848(s1) # ffb00738 <noc_posted_writes_num_issued>
+    35d8:	22c42703          	lw	a4,556(s0)
+    35dc:	fef71ee3          	bne	a4,a5,35d8 <_Z23wait_subordinate_eriscsv+0x88>
+    35e0:	0007d737          	lui	a4,0x7d
+    35e4:	c7072783          	lw	a5,-912(a4) # 7cc70 <active_erisc_crt0.cc.69d37944+0x6d785>
+    35e8:	dcba0637          	lui	a2,0xdcba0
+    35ec:	0807c7b3          	zext.h	a5,a5
+    35f0:	00f12623          	sw	a5,12(sp)
+    35f4:	00c12783          	lw	a5,12(sp)
+    35f8:	00178793          	addi	a5,a5,1
+    35fc:	00f12623          	sw	a5,12(sp)
+    3600:	00c12783          	lw	a5,12(sp)
+    3604:	0807c7b3          	zext.h	a5,a5
+    3608:	00f12623          	sw	a5,12(sp)
+    360c:	00c12783          	lw	a5,12(sp)
+    3610:	00c7e7b3          	or	a5,a5,a2
+    3614:	c6f72a23          	sw	a5,-908(a4)
+    3618:	0ff0000f          	fence
+    361c:	f0472783          	lw	a5,-252(a4)
+    3620:	000780e7          	jalr	a5
+    3624:	dbdff0ef          	jal	33e0 <_ZL41update_boot_results_eth_link_status_checkv>
+    3628:	20842583          	lw	a1,520(s0)
+    362c:	22842603          	lw	a2,552(s0)
+    3630:	20442683          	lw	a3,516(s0)
+    3634:	20042703          	lw	a4,512(s0)
+    3638:	22c42783          	lw	a5,556(s0)
+    363c:	72baa623          	sw	a1,1836(s5)
+    3640:	72ca2223          	sw	a2,1828(s4)
+    3644:	70d9ae23          	sw	a3,1820(s3)
+    3648:	70e92a23          	sw	a4,1812(s2)
+    364c:	72f4ac23          	sw	a5,1848(s1)
+    3650:	10802783          	lw	a5,264(zero) # 108 <_start-0x3228>
+    3654:	f40790e3          	bnez	a5,3594 <_Z23wait_subordinate_eriscsv+0x44>
+    3658:	03c12083          	lw	ra,60(sp)
+    365c:	03812403          	lw	s0,56(sp)
+    3660:	03412483          	lw	s1,52(sp)
+    3664:	03012903          	lw	s2,48(sp)
+    3668:	02c12983          	lw	s3,44(sp)
+    366c:	02812a03          	lw	s4,40(sp)
+    3670:	02412a83          	lw	s5,36(sp)
+    3674:	02012b03          	lw	s6,32(sp)
+    3678:	01c12b83          	lw	s7,28(sp)
+    367c:	04010113          	addi	sp,sp,64
+    3680:	00008067          	ret
+
+00003684 <resume_from_reset>:
+    3684:	000402b7          	lui	t0,0x40
+    3688:	ffb00337          	lui	t1,0xffb00
+    368c:	000013b7          	lui	t2,0x1
+    3690:	80038393          	addi	t2,t2,-2048 # 800 <_start-0x2b30>
+    3694:	0002ae03          	lw	t3,0(t0) # 40000 <active_erisc_crt0.cc.69d37944+0x30b15>
+    3698:	01c32023          	sw	t3,0(t1) # ffb00000 <__tt_zone_meta_end+0xf9400000>
+    369c:	00428293          	addi	t0,t0,4
+    36a0:	00430313          	addi	t1,t1,4
+    36a4:	fff38393          	addi	t2,t2,-1
+    36a8:	fe0396e3          	bnez	t2,3694 <resume_from_reset+0x10>
+    36ac:	10402103          	lw	sp,260(zero) # 104 <_start-0x322c>
+    36b0:	00012083          	lw	ra,0(sp)
+    36b4:	00412403          	lw	s0,4(sp)
+    36b8:	00812483          	lw	s1,8(sp)
+    36bc:	00c12903          	lw	s2,12(sp)
+    36c0:	01012983          	lw	s3,16(sp)
+    36c4:	01412a03          	lw	s4,20(sp)
+    36c8:	01812a83          	lw	s5,24(sp)
+    36cc:	01c12b03          	lw	s6,28(sp)
+    36d0:	02012b83          	lw	s7,32(sp)
+    36d4:	02412c03          	lw	s8,36(sp)
+    36d8:	02812c83          	lw	s9,40(sp)
+    36dc:	02c12d03          	lw	s10,44(sp)
+    36e0:	03012d83          	lw	s11,48(sp)
+    36e4:	03412183          	lw	gp,52(sp)
+    36e8:	04010113          	addi	sp,sp,64
+    36ec:	00008067          	ret
+
+000036f0 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount>:
+    36f0:	00200793          	li	a5,2
+    36f4:	02c7c063          	blt	a5,a2,3714 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount+0x24>
+    36f8:	00c05c63          	blez	a2,3710 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount+0x20>
+    36fc:	0005a703          	lw	a4,0(a1) # 80000000 <__tt_zone_meta_end+0x79900000>
+    3700:	00e52023          	sw	a4,0(a0)
+    3704:	00f61663          	bne	a2,a5,3710 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount+0x20>
+    3708:	0045a783          	lw	a5,4(a1)
+    370c:	00f52223          	sw	a5,4(a0)
+    3710:	00008067          	ret
+    3714:	0005a803          	lw	a6,0(a1)
+    3718:	0045a683          	lw	a3,4(a1)
+    371c:	0085a703          	lw	a4,8(a1)
+    3720:	00c58593          	addi	a1,a1,12
+    3724:	00c50513          	addi	a0,a0,12
+    3728:	ffd60613          	addi	a2,a2,-3 # dcb9fffd <__tt_zone_meta_end+0xd649fffd>
+    372c:	ff052a23          	sw	a6,-12(a0)
+    3730:	fed52c23          	sw	a3,-8(a0)
+    3734:	fee52e23          	sw	a4,-4(a0)
+    3738:	fbdff06f          	j	36f4 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount+0x4>
+
+0000373c <_ZN15kernel_profiler15finish_profilerEb.constprop.0>:
+    373c:	000017b7          	lui	a5,0x1
+    3740:	af47a703          	lw	a4,-1292(a5) # af4 <_start-0x283c>
+    3744:	00100793          	li	a5,1
+    3748:	52f70463          	beq	a4,a5,3c70 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x534>
+    374c:	fa010113          	addi	sp,sp,-96
+    3750:	ffb005b7          	lui	a1,0xffb00
+    3754:	04812e23          	sw	s0,92(sp)
+    3758:	04912c23          	sw	s1,88(sp)
+    375c:	05212a23          	sw	s2,84(sp)
+    3760:	05312823          	sw	s3,80(sp)
+    3764:	05412623          	sw	s4,76(sp)
+    3768:	05512423          	sw	s5,72(sp)
+    376c:	05612223          	sw	s6,68(sp)
+    3770:	05712023          	sw	s7,64(sp)
+    3774:	03812e23          	sw	s8,60(sp)
+    3778:	03912c23          	sw	s9,56(sp)
+    377c:	03a12a23          	sw	s10,52(sp)
+    3780:	03b12823          	sw	s11,48(sp)
+    3784:	00000613          	li	a2,0
+    3788:	75058593          	addi	a1,a1,1872 # ffb00750 <_ZN15kernel_profiler4sumsE>
+    378c:	ffb00537          	lui	a0,0xffb00
+    3790:	1ff00313          	li	t1,511
+    3794:	00400893          	li	a7,4
+    3798:	00b607b3          	add	a5,a2,a1
+    379c:	0007a803          	lw	a6,0(a5)
+    37a0:	04080463          	beqz	a6,37e8 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0xac>
+    37a4:	76452683          	lw	a3,1892(a0) # ffb00764 <_ZN15kernel_profiler6wIndexE>
+    37a8:	04d36063          	bltu	t1,a3,37e8 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0xac>
+    37ac:	ffb007b7          	lui	a5,0xffb00
+    37b0:	75878793          	addi	a5,a5,1880 # ffb00758 <_ZN15kernel_profiler6sumIDsE>
+    37b4:	00f607b3          	add	a5,a2,a5
+    37b8:	0007a783          	lw	a5,0(a5)
+    37bc:	0ffff737          	lui	a4,0xffff
+    37c0:	00c79793          	slli	a5,a5,0xc
+    37c4:	00e7f7b3          	and	a5,a5,a4
+    37c8:	a0000737          	lui	a4,0xa0000
+    37cc:	00e7e7b3          	or	a5,a5,a4
+    37d0:	00269713          	slli	a4,a3,0x2
+    37d4:	7ff70713          	addi	a4,a4,2047 # a00007ff <__tt_zone_meta_end+0x999007ff>
+    37d8:	30f728a3          	sw	a5,785(a4)
+    37dc:	00268693          	addi	a3,a3,2
+    37e0:	31072aa3          	sw	a6,789(a4)
+    37e4:	76d52223          	sw	a3,1892(a0)
+    37e8:	29161263          	bne	a2,a7,3a6c <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x330>
+    37ec:	00000693          	li	a3,0
+    37f0:	ffb00637          	lui	a2,0xffb00
+    37f4:	1ff00593          	li	a1,511
+    37f8:	80000537          	lui	a0,0x80000
+    37fc:	76462783          	lw	a5,1892(a2) # ffb00764 <_ZN15kernel_profiler6wIndexE>
+    3800:	0037f713          	andi	a4,a5,3
+    3804:	26e6e863          	bltu	a3,a4,3a74 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x338>
+    3808:	00001737          	lui	a4,0x1
+    380c:	a6f72823          	sw	a5,-1424(a4) # a70 <_start-0x28c0>
+    3810:	ae872483          	lw	s1,-1304(a4)
+    3814:	aec72903          	lw	s2,-1300(a4)
+    3818:	ad872783          	lw	a5,-1320(a4)
+    381c:	ffb206b7          	lui	a3,0xffb20
+    3820:	01c68e93          	addi	t4,a3,28 # ffb2001c <__fw_export_ldm_end+0x1eb6c>
+    3824:	78040637          	lui	a2,0x78040
+    3828:	01468f13          	addi	t5,a3,20
+    382c:	fff60613          	addi	a2,a2,-1 # 7803ffff <__tt_zone_meta_end+0x7193ffff>
+    3830:	00c68f93          	addi	t6,a3,12
+    3834:	02068293          	addi	t0,a3,32
+    3838:	000033b7          	lui	t2,0x3
+    383c:	00000e13          	li	t3,0
+    3840:	0ff4fa13          	zext.b	s4,s1
+    3844:	005a1a13          	slli	s4,s4,0x5
+    3848:	00f12023          	sw	a5,0(sp)
+    384c:	0003b7b7          	lui	a5,0x3b
+    3850:	98078793          	addi	a5,a5,-1664 # 3a980 <active_erisc_crt0.cc.69d37944+0x2b495>
+    3854:	02f907b3          	mul	a5,s2,a5
+    3858:	1fffec37          	lui	s8,0x1fffe
+    385c:	00f12223          	sw	a5,4(sp)
+    3860:	ffb007b7          	lui	a5,0xffb00
+    3864:	7407c503          	lbu	a0,1856(a5) # ffb00740 <noc_index>
+    3868:	ee038393          	addi	t2,t2,-288 # 2ee0 <_start-0x450>
+    386c:	01051793          	slli	a5,a0,0x10
+    3870:	01d78eb3          	add	t4,a5,t4
+    3874:	000ea583          	lw	a1,0(t4)
+    3878:	01e78f33          	add	t5,a5,t5
+    387c:	00c5f633          	and	a2,a1,a2
+    3880:	00c12423          	sw	a2,8(sp)
+    3884:	000f2603          	lw	a2,0(t5)
+    3888:	00d789b3          	add	s3,a5,a3
+    388c:	00c12623          	sw	a2,12(sp)
+    3890:	0009a603          	lw	a2,0(s3)
+    3894:	01f78fb3          	add	t6,a5,t6
+    3898:	00c12823          	sw	a2,16(sp)
+    389c:	000fa603          	lw	a2,0(t6)
+    38a0:	005782b3          	add	t0,a5,t0
+    38a4:	00c12a23          	sw	a2,20(sp)
+    38a8:	0002a603          	lw	a2,0(t0)
+    38ac:	00c12c23          	sw	a2,24(sp)
+    38b0:	00868613          	addi	a2,a3,8
+    38b4:	00c78633          	add	a2,a5,a2
+    38b8:	00062603          	lw	a2,0(a2)
+    38bc:	00c12e23          	sw	a2,28(sp)
+    38c0:	00468613          	addi	a2,a3,4
+    38c4:	00c78633          	add	a2,a5,a2
+    38c8:	00062603          	lw	a2,0(a2)
+    38cc:	02c12023          	sw	a2,32(sp)
+    38d0:	01868613          	addi	a2,a3,24
+    38d4:	00c78633          	add	a2,a5,a2
+    38d8:	00062583          	lw	a1,0(a2)
+    38dc:	02b12223          	sw	a1,36(sp)
+    38e0:	02868593          	addi	a1,a3,40
+    38e4:	01068693          	addi	a3,a3,16
+    38e8:	00b785b3          	add	a1,a5,a1
+    38ec:	00d786b3          	add	a3,a5,a3
+    38f0:	0005a583          	lw	a1,0(a1)
+    38f4:	0006a683          	lw	a3,0(a3)
+    38f8:	02b12423          	sw	a1,40(sp)
+    38fc:	00062023          	sw	zero,0(a2)
+    3900:	02d12623          	sw	a3,44(sp)
+    3904:	a7070613          	addi	a2,a4,-1424
+    3908:	b1070713          	addi	a4,a4,-1264
+    390c:	00872683          	lw	a3,8(a4)
+    3910:	01ca65b3          	or	a1,s4,t3
+    3914:	0186f6b3          	and	a3,a3,s8
+    3918:	00b6e6b3          	or	a3,a3,a1
+    391c:	00d72423          	sw	a3,8(a4)
+    3920:	00062683          	lw	a3,0(a2)
+    3924:	1a068863          	beqz	a3,3ad4 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x398>
+    3928:	00062583          	lw	a1,0(a2)
+    392c:	fa062683          	lw	a3,-96(a2)
+    3930:	fa062883          	lw	a7,-96(a2)
+    3934:	fa062803          	lw	a6,-96(a2)
+    3938:	fa060313          	addi	t1,a2,-96
+    393c:	00d585b3          	add	a1,a1,a3
+    3940:	14b3ec63          	bltu	t2,a1,3a98 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x35c>
+    3944:	00062683          	lw	a3,0(a2)
+    3948:	fab62023          	sw	a1,-96(a2)
+    394c:	00269693          	slli	a3,a3,0x2
+    3950:	00012583          	lw	a1,0(sp)
+    3954:	18058063          	beqz	a1,3ad4 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x398>
+    3958:	000015b7          	lui	a1,0x1
+    395c:	0324d8b3          	divu	a7,s1,s2
+    3960:	ad85aa83          	lw	s5,-1320(a1) # ad8 <_start-0x2858>
+    3964:	00412303          	lw	t1,4(sp)
+    3968:	0038d593          	srli	a1,a7,0x3
+    396c:	fff30313          	addi	t1,t1,-1
+    3970:	03f36313          	ori	t1,t1,63
+    3974:	00130313          	addi	t1,t1,1
+    3978:	0003b437          	lui	s0,0x3b
+    397c:	02b30333          	mul	t1,t1,a1
+    3980:	98040413          	addi	s0,s0,-1664 # 3a980 <active_erisc_crt0.cc.69d37944+0x2b495>
+    3984:	0324f5b3          	remu	a1,s1,s2
+    3988:	028585b3          	mul	a1,a1,s0
+    398c:	ffb00437          	lui	s0,0xffb00
+    3990:	76840413          	addi	s0,s0,1896 # ffb00768 <bank_to_dram_offset>
+    3994:	0078f893          	andi	a7,a7,7
+    3998:	01000b37          	lui	s6,0x1000
+    399c:	015585b3          	add	a1,a1,s5
+    39a0:	00b305b3          	add	a1,t1,a1
+    39a4:	2088c333          	sh2add	t1,a7,s0
+    39a8:	211568b3          	sh3add	a7,a0,a7
+    39ac:	2088a8b3          	sh1add	a7,a7,s0
+    39b0:	00032303          	lw	t1,0(t1)
+    39b4:	0000cab7          	lui	s5,0xc
+    39b8:	006585b3          	add	a1,a1,t1
+    39bc:	b80a8a93          	addi	s5,s5,-1152 # bb80 <__fw_export_text_end+0x4470>
+    39c0:	41c00333          	neg	t1,t3
+    39c4:	01537333          	and	t1,t1,s5
+    39c8:	00658333          	add	t1,a1,t1
+    39cc:	0208d583          	lhu	a1,32(a7)
+    39d0:	20684833          	sh2add	a6,a6,t1
+    39d4:	ffb208b7          	lui	a7,0xffb20
+    39d8:	04088893          	addi	a7,a7,64 # ffb20040 <__fw_export_ldm_end+0x1eb90>
+    39dc:	00002ab7          	lui	s5,0x2
+    39e0:	ffb00337          	lui	t1,0xffb00
+    39e4:	73830313          	addi	t1,t1,1848 # ffb00738 <noc_posted_writes_num_issued>
+    39e8:	00459593          	slli	a1,a1,0x4
+    39ec:	20654333          	sh2add	t1,a0,t1
+    39f0:	00e68cb3          	add	s9,a3,a4
+    39f4:	00004437          	lui	s0,0x4
+    39f8:	011788b3          	add	a7,a5,a7
+    39fc:	082a8a93          	addi	s5,s5,130 # 2082 <_start-0x12ae>
+    3a00:	fffb0b13          	addi	s6,s6,-1 # ffffff <active_erisc_crt0.cc.69d37944+0xff0b14>
+    3a04:	00100d13          	li	s10,1
+    3a08:	40dc8bb3          	sub	s7,s9,a3
+    3a0c:	20d46c63          	bltu	s0,a3,3c24 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x4e8>
+    3a10:	ffb208b7          	lui	a7,0xffb20
+    3a14:	04088893          	addi	a7,a7,64 # ffb20040 <__fw_export_ldm_end+0x1eb90>
+    3a18:	011788b3          	add	a7,a5,a7
+    3a1c:	0008a303          	lw	t1,0(a7)
+    3a20:	fe031ee3          	bnez	t1,3a1c <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x2e0>
+    3a24:	00002337          	lui	t1,0x2
+    3a28:	08230313          	addi	t1,t1,130 # 2082 <_start-0x12ae>
+    3a2c:	006ea023          	sw	t1,0(t4)
+    3a30:	0179a023          	sw	s7,0(s3)
+    3a34:	010fa023          	sw	a6,0(t6)
+    3a38:	00459813          	slli	a6,a1,0x4
+    3a3c:	00885593          	srli	a1,a6,0x8
+    3a40:	00bf2023          	sw	a1,0(t5)
+    3a44:	00d2a023          	sw	a3,0(t0)
+    3a48:	00100693          	li	a3,1
+    3a4c:	00d8a023          	sw	a3,0(a7)
+    3a50:	ffb006b7          	lui	a3,0xffb00
+    3a54:	73868693          	addi	a3,a3,1848 # ffb00738 <noc_posted_writes_num_issued>
+    3a58:	20d546b3          	sh2add	a3,a0,a3
+    3a5c:	0006a583          	lw	a1,0(a3)
+    3a60:	00158593          	addi	a1,a1,1
+    3a64:	00b6a023          	sw	a1,0(a3)
+    3a68:	06c0006f          	j	3ad4 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x398>
+    3a6c:	00400613          	li	a2,4
+    3a70:	d29ff06f          	j	3798 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x5c>
+    3a74:	00f5ee63          	bltu	a1,a5,3a90 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x354>
+    3a78:	00279713          	slli	a4,a5,0x2
+    3a7c:	7ff70713          	addi	a4,a4,2047
+    3a80:	30a728a3          	sw	a0,785(a4)
+    3a84:	00278793          	addi	a5,a5,2
+    3a88:	30072aa3          	sw	zero,789(a4)
+    3a8c:	76f62223          	sw	a5,1892(a2)
+    3a90:	00168693          	addi	a3,a3,1
+    3a94:	d69ff06f          	j	37fc <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0xc0>
+    3a98:	00100593          	li	a1,1
+    3a9c:	000016b7          	lui	a3,0x1
+    3aa0:	00c88893          	addi	a7,a7,12
+    3aa4:	01c595b3          	sll	a1,a1,t3
+    3aa8:	a1068693          	addi	a3,a3,-1520 # a10 <_start-0x2920>
+    3aac:	0113ee63          	bltu	t2,a7,3ac8 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x38c>
+    3ab0:	01132023          	sw	a7,0(t1)
+    3ab4:	0e06a883          	lw	a7,224(a3)
+    3ab8:	00b8e8b3          	or	a7,a7,a1
+    3abc:	0f16a023          	sw	a7,224(a3)
+    3ac0:	03000693          	li	a3,48
+    3ac4:	e8dff06f          	j	3950 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x214>
+    3ac8:	0e06a803          	lw	a6,224(a3)
+    3acc:	00b86833          	or	a6,a6,a1
+    3ad0:	0f06a023          	sw	a6,224(a3)
+    3ad4:	001e0693          	addi	a3,t3,1
+    3ad8:	7ff70713          	addi	a4,a4,2047
+    3adc:	00200593          	li	a1,2
+    3ae0:	00170713          	addi	a4,a4,1
+    3ae4:	00460613          	addi	a2,a2,4
+    3ae8:	00100e13          	li	t3,1
+    3aec:	e2b690e3          	bne	a3,a1,390c <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x1d0>
+    3af0:	ffb00737          	lui	a4,0xffb00
+    3af4:	73870713          	addi	a4,a4,1848 # ffb00738 <noc_posted_writes_num_issued>
+    3af8:	20e54533          	sh2add	a0,a0,a4
+    3afc:	ffb20737          	lui	a4,0xffb20
+    3b00:	22c70613          	addi	a2,a4,556 # ffb2022c <__fw_export_ldm_end+0x1ed7c>
+    3b04:	00052683          	lw	a3,0(a0) # 80000000 <__tt_zone_meta_end+0x79900000>
+    3b08:	00c787b3          	add	a5,a5,a2
+    3b0c:	0007a603          	lw	a2,0(a5)
+    3b10:	fed61ee3          	bne	a2,a3,3b0c <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x3d0>
+    3b14:	0ff0000f          	fence
+    3b18:	000017b7          	lui	a5,0x1
+    3b1c:	adc7a683          	lw	a3,-1316(a5) # adc <_start-0x2854>
+    3b20:	04070713          	addi	a4,a4,64
+    3b24:	00168693          	addi	a3,a3,1
+    3b28:	acd7ae23          	sw	a3,-1316(a5)
+    3b2c:	00100693          	li	a3,1
+    3b30:	aed7aa23          	sw	a3,-1292(a5)
+    3b34:	ffb007b7          	lui	a5,0xffb00
+    3b38:	7407c783          	lbu	a5,1856(a5) # ffb00740 <noc_index>
+    3b3c:	01079793          	slli	a5,a5,0x10
+    3b40:	00e78733          	add	a4,a5,a4
+    3b44:	00072683          	lw	a3,0(a4)
+    3b48:	fe069ee3          	bnez	a3,3b44 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x408>
+    3b4c:	ffb20737          	lui	a4,0xffb20
+    3b50:	00812603          	lw	a2,8(sp)
+    3b54:	01c70693          	addi	a3,a4,28 # ffb2001c <__fw_export_ldm_end+0x1eb6c>
+    3b58:	00d786b3          	add	a3,a5,a3
+    3b5c:	00c6a023          	sw	a2,0(a3)
+    3b60:	00c12603          	lw	a2,12(sp)
+    3b64:	01470693          	addi	a3,a4,20
+    3b68:	00d786b3          	add	a3,a5,a3
+    3b6c:	00c6a023          	sw	a2,0(a3)
+    3b70:	01012603          	lw	a2,16(sp)
+    3b74:	00e786b3          	add	a3,a5,a4
+    3b78:	00c6a023          	sw	a2,0(a3)
+    3b7c:	01412603          	lw	a2,20(sp)
+    3b80:	00c70693          	addi	a3,a4,12
+    3b84:	00d786b3          	add	a3,a5,a3
+    3b88:	00c6a023          	sw	a2,0(a3)
+    3b8c:	01812603          	lw	a2,24(sp)
+    3b90:	02070693          	addi	a3,a4,32
+    3b94:	00d786b3          	add	a3,a5,a3
+    3b98:	00c6a023          	sw	a2,0(a3)
+    3b9c:	01c12603          	lw	a2,28(sp)
+    3ba0:	00870693          	addi	a3,a4,8
+    3ba4:	00d786b3          	add	a3,a5,a3
+    3ba8:	00c6a023          	sw	a2,0(a3)
+    3bac:	02012603          	lw	a2,32(sp)
+    3bb0:	00470693          	addi	a3,a4,4
+    3bb4:	00d786b3          	add	a3,a5,a3
+    3bb8:	00c6a023          	sw	a2,0(a3)
+    3bbc:	02412603          	lw	a2,36(sp)
+    3bc0:	01870693          	addi	a3,a4,24
+    3bc4:	00d786b3          	add	a3,a5,a3
+    3bc8:	00c6a023          	sw	a2,0(a3)
+    3bcc:	02812603          	lw	a2,40(sp)
+    3bd0:	02870693          	addi	a3,a4,40
+    3bd4:	01070713          	addi	a4,a4,16
+    3bd8:	00d786b3          	add	a3,a5,a3
+    3bdc:	00e787b3          	add	a5,a5,a4
+    3be0:	02c12703          	lw	a4,44(sp)
+    3be4:	05c12403          	lw	s0,92(sp)
+    3be8:	00c6a023          	sw	a2,0(a3)
+    3bec:	00e7a023          	sw	a4,0(a5)
+    3bf0:	05812483          	lw	s1,88(sp)
+    3bf4:	05412903          	lw	s2,84(sp)
+    3bf8:	05012983          	lw	s3,80(sp)
+    3bfc:	04c12a03          	lw	s4,76(sp)
+    3c00:	04812a83          	lw	s5,72(sp)
+    3c04:	04412b03          	lw	s6,68(sp)
+    3c08:	04012b83          	lw	s7,64(sp)
+    3c0c:	03c12c03          	lw	s8,60(sp)
+    3c10:	03812c83          	lw	s9,56(sp)
+    3c14:	03412d03          	lw	s10,52(sp)
+    3c18:	03012d83          	lw	s11,48(sp)
+    3c1c:	06010113          	addi	sp,sp,96
+    3c20:	00008067          	ret
+    3c24:	0008ad83          	lw	s11,0(a7)
+    3c28:	fe0d9ee3          	bnez	s11,3c24 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x4e8>
+    3c2c:	015ea023          	sw	s5,0(t4)
+    3c30:	0179a023          	sw	s7,0(s3)
+    3c34:	0045db93          	srli	s7,a1,0x4
+    3c38:	010fa023          	sw	a6,0(t6)
+    3c3c:	016bfbb3          	and	s7,s7,s6
+    3c40:	017f2023          	sw	s7,0(t5)
+    3c44:	0082a023          	sw	s0,0(t0)
+    3c48:	01a8a023          	sw	s10,0(a7)
+    3c4c:	00032b83          	lw	s7,0(t1)
+    3c50:	408686b3          	sub	a3,a3,s0
+    3c54:	001b8b93          	addi	s7,s7,1
+    3c58:	01732023          	sw	s7,0(t1)
+    3c5c:	00880bb3          	add	s7,a6,s0
+    3c60:	010bbdb3          	sltu	s11,s7,a6
+    3c64:	00bd85b3          	add	a1,s11,a1
+    3c68:	000b8813          	mv	a6,s7
+    3c6c:	d9dff06f          	j	3a08 <_ZN15kernel_profiler15finish_profilerEb.constprop.0+0x2cc>
+    3c70:	00008067          	ret
+
+00003c74 <_ZL17return_to_base_fwv>:
+    3c74:	ffb00537          	lui	a0,0xffb00
+    3c78:	ff010113          	addi	sp,sp,-16
+    3c7c:	00100593          	li	a1,1
+    3c80:	7a850513          	addi	a0,a0,1960 # ffb007a8 <_ZL8gJumpBuf>
+    3c84:	00112623          	sw	ra,12(sp)
+    3c88:	221030ef          	jal	76a8 <longjmp>
+
+00003c8c <enter_reset>:
+    3c8c:	fc010113          	addi	sp,sp,-64
+    3c90:	00112023          	sw	ra,0(sp)
+    3c94:	00812223          	sw	s0,4(sp)
+    3c98:	00912423          	sw	s1,8(sp)
+    3c9c:	01212623          	sw	s2,12(sp)
+    3ca0:	01312823          	sw	s3,16(sp)
+    3ca4:	01412a23          	sw	s4,20(sp)
+    3ca8:	01512c23          	sw	s5,24(sp)
+    3cac:	01612e23          	sw	s6,28(sp)
+    3cb0:	03712023          	sw	s7,32(sp)
+    3cb4:	03812223          	sw	s8,36(sp)
+    3cb8:	03912423          	sw	s9,40(sp)
+    3cbc:	03a12623          	sw	s10,44(sp)
+    3cc0:	03b12823          	sw	s11,48(sp)
+    3cc4:	02312a23          	sw	gp,52(sp)
+    3cc8:	ffb002b7          	lui	t0,0xffb00
+    3ccc:	00040337          	lui	t1,0x40
+    3cd0:	000013b7          	lui	t2,0x1
+    3cd4:	80038393          	addi	t2,t2,-2048 # 800 <_start-0x2b30>
+    3cd8:	0002ae03          	lw	t3,0(t0) # ffb00000 <__tt_zone_meta_end+0xf9400000>
+    3cdc:	01c32023          	sw	t3,0(t1) # 40000 <active_erisc_crt0.cc.69d37944+0x30b15>
+    3ce0:	00428293          	addi	t0,t0,4
+    3ce4:	00430313          	addi	t1,t1,4
+    3ce8:	fff38393          	addi	t2,t2,-1
+    3cec:	fe0396e3          	bnez	t2,3cd8 <enter_reset+0x4c>
+    3cf0:	10202223          	sw	sp,260(zero) # 104 <_start-0x322c>
+
+00003cf4 <done_loop>:
+    3cf4:	0000006f          	j	3cf4 <done_loop>
+
+00003cf8 <main.isra.0>:
+    3cf8:	fb010113          	addi	sp,sp,-80
+    3cfc:	04112623          	sw	ra,76(sp)
+    3d00:	04812423          	sw	s0,72(sp)
+    3d04:	04912223          	sw	s1,68(sp)
+    3d08:	05212023          	sw	s2,64(sp)
+    3d0c:	03312e23          	sw	s3,60(sp)
+    3d10:	03412c23          	sw	s4,56(sp)
+    3d14:	03512a23          	sw	s5,52(sp)
+    3d18:	03612823          	sw	s6,48(sp)
+    3d1c:	03712623          	sw	s7,44(sp)
+    3d20:	03812423          	sw	s8,40(sp)
+    3d24:	03912223          	sw	s9,36(sp)
+    3d28:	03a12023          	sw	s10,32(sp)
+    3d2c:	01b12e23          	sw	s11,28(sp)
+    3d30:	00200313          	li	t1,2
+    3d34:	7c032073          	csrs	0x7c0,t1
+    3d38:	00100313          	li	t1,1
+    3d3c:	01231313          	slli	t1,t1,0x12
+    3d40:	0ff0000f          	fence
+    3d44:	7c032073          	csrs	0x7c0,t1
+    3d48:	00200313          	li	t1,2
+    3d4c:	7c033073          	csrc	0x7c0,t1
+    3d50:	0ff0000f          	fence
+    3d54:	0ff0000f          	fence
+    3d58:	00800313          	li	t1,8
+    3d5c:	7c032073          	csrs	0x7c0,t1
+    3d60:	ffb00537          	lui	a0,0xffb00
+    3d64:	ffb00637          	lui	a2,0xffb00
+    3d68:	70050513          	addi	a0,a0,1792 # ffb00700 <erisc_exit>
+    3d6c:	70460613          	addi	a2,a2,1796 # ffb00704 <__ldm_data_end>
+    3d70:	40a60633          	sub	a2,a2,a0
+    3d74:	0000f5b7          	lui	a1,0xf
+    3d78:	40265613          	srai	a2,a2,0x2
+    3d7c:	33058593          	addi	a1,a1,816 # f330 <__fw_export_text_end+0x7c20>
+    3d80:	ffb00437          	lui	s0,0xffb00
+    3d84:	96dff0ef          	jal	36f0 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount>
+    3d88:	000134b7          	lui	s1,0x13
+    3d8c:	76840413          	addi	s0,s0,1896 # ffb00768 <bank_to_dram_offset>
+    3d90:	c3048593          	addi	a1,s1,-976 # 12c30 <active_erisc_crt0.cc.69d37944+0x3745>
+    3d94:	00800613          	li	a2,8
+    3d98:	02040513          	addi	a0,s0,32
+    3d9c:	955ff0ef          	jal	36f0 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount>
+    3da0:	ffb00d37          	lui	s10,0xffb00
+    3da4:	c5048593          	addi	a1,s1,-944
+    3da8:	07800613          	li	a2,120
+    3dac:	17040513          	addi	a0,s0,368
+    3db0:	941ff0ef          	jal	36f0 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount>
+    3db4:	ffb00db7          	lui	s11,0xffb00
+    3db8:	e3048593          	addi	a1,s1,-464
+    3dbc:	00800613          	li	a2,8
+    3dc0:	00040513          	mv	a0,s0
+    3dc4:	92dff0ef          	jal	36f0 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount>
+    3dc8:	ffb00937          	lui	s2,0xffb00
+    3dcc:	e5048593          	addi	a1,s1,-432
+    3dd0:	07800613          	li	a2,120
+    3dd4:	ffb144b7          	lui	s1,0xffb14
+    3dd8:	35040513          	addi	a0,s0,848
+    3ddc:	915ff0ef          	jal	36f0 <_Z20l1_to_local_mem_copyPmU11rvtt_l1_ptrS_11L1WordCount>
+    3de0:	0204a023          	sw	zero,32(s1) # ffb14020 <__fw_export_ldm_end+0x12b70>
+    3de4:	0204a223          	sw	zero,36(s1)
+    3de8:	0204a423          	sw	zero,40(s1)
+    3dec:	0204a623          	sw	zero,44(s1)
+    3df0:	0204a823          	sw	zero,48(s1)
+    3df4:	dc0ff0ef          	jal	33b4 <_Z39update_next_link_status_check_timestampv>
+    3df8:	ffb009b7          	lui	s3,0xffb00
+    3dfc:	0007d737          	lui	a4,0x7d
+    3e00:	bc072023          	sw	zero,-1088(a4) # 7cbc0 <active_erisc_crt0.cc.69d37944+0x6d6d5>
+    3e04:	bc472683          	lw	a3,-1084(a4)
+    3e08:	1234b7b7          	lui	a5,0x1234b
+    3e0c:	00168693          	addi	a3,a3,1
+    3e10:	bcd72223          	sw	a3,-1084(a4)
+    3e14:	bc072c23          	sw	zero,-1064(a4)
+    3e18:	ffb996b7          	lui	a3,0xffb99
+    3e1c:	8506a603          	lw	a2,-1968(a3) # ffb98850 <__fw_export_ldm_end+0x973a0>
+    3e20:	8546a683          	lw	a3,-1964(a3)
+    3e24:	bcd78793          	addi	a5,a5,-1075 # 1234abcd <__tt_zone_meta_end+0xbc4abcd>
+    3e28:	bcd72623          	sw	a3,-1076(a4)
+    3e2c:	bcc72423          	sw	a2,-1080(a4)
+    3e30:	bcf72023          	sw	a5,-1088(a4)
+    3e34:	ffb007b7          	lui	a5,0xffb00
+    3e38:	74078023          	sb	zero,1856(a5) # ffb00740 <noc_index>
+    3e3c:	000017b7          	lui	a5,0x1
+    3e40:	9f37c683          	lbu	a3,-1549(a5) # 9f3 <_start-0x293d>
+    3e44:	ffb00637          	lui	a2,0xffb00
+    3e48:	10078793          	addi	a5,a5,256
+    3e4c:	ffb00537          	lui	a0,0xffb00
+    3e50:	ffb005b7          	lui	a1,0xffb00
+    3e54:	ffb00a37          	lui	s4,0xffb00
+    3e58:	ffb00ab7          	lui	s5,0xffb00
+    3e5c:	72490913          	addi	s2,s2,1828 # ffb00724 <noc_nonposted_writes_num_issued>
+    3e60:	71c98993          	addi	s3,s3,1820 # ffb0071c <noc_nonposted_writes_acked>
+    3e64:	714a0a13          	addi	s4,s4,1812 # ffb00714 <noc_nonposted_atomics_acked>
+    3e68:	738a8a93          	addi	s5,s5,1848 # ffb00738 <noc_posted_writes_num_issued>
+    3e6c:	70d609a3          	sb	a3,1811(a2) # ffb00713 <my_logical_x_>
+    3e70:	8f47c783          	lbu	a5,-1804(a5)
+    3e74:	70fd0923          	sb	a5,1810(s10) # ffb00712 <my_logical_y_>
+    3e78:	ffb207b7          	lui	a5,0xffb20
+    3e7c:	1487a683          	lw	a3,328(a5) # ffb20148 <__fw_export_ldm_end+0x1ec98>
+    3e80:	22c78793          	addi	a5,a5,556
+    3e84:	03f6f613          	andi	a2,a3,63
+    3e88:	0066d693          	srli	a3,a3,0x6
+    3e8c:	03f6f693          	andi	a3,a3,63
+    3e90:	74d58223          	sb	a3,1860(a1) # ffb00744 <my_y>
+    3e94:	74c50423          	sb	a2,1864(a0) # ffb00748 <my_x>
+    3e98:	ffb306b7          	lui	a3,0xffb30
+    3e9c:	1486a603          	lw	a2,328(a3) # ffb30148 <__fw_export_ldm_end+0x2ec98>
+    3ea0:	74850513          	addi	a0,a0,1864
+    3ea4:	03f67813          	andi	a6,a2,63
+    3ea8:	00665613          	srli	a2,a2,0x6
+    3eac:	74458593          	addi	a1,a1,1860
+    3eb0:	03f67613          	andi	a2,a2,63
+    3eb4:	00c580a3          	sb	a2,1(a1)
+    3eb8:	010500a3          	sb	a6,1(a0)
+    3ebc:	10002423          	sw	zero,264(zero) # 108 <_start-0x3228>
+    3ec0:	04000613          	li	a2,64
+    3ec4:	10c00423          	sb	a2,264(zero) # 108 <_start-0x3228>
+    3ec8:	fdc7af83          	lw	t6,-36(a5)
+    3ecc:	2086af03          	lw	t5,520(a3)
+    3ed0:	ffc7ae83          	lw	t4,-4(a5)
+    3ed4:	2286ae03          	lw	t3,552(a3)
+    3ed8:	fd87a303          	lw	t1,-40(a5)
+    3edc:	2046a883          	lw	a7,516(a3)
+    3ee0:	fd47a803          	lw	a6,-44(a5)
+    3ee4:	2006a503          	lw	a0,512(a3)
+    3ee8:	0007a583          	lw	a1,0(a5)
+    3eec:	22c6a603          	lw	a2,556(a3)
+    3ef0:	05f72023          	sw	t6,64(a4)
+    3ef4:	06072423          	sw	zero,104(a4)
+    3ef8:	04072a23          	sw	zero,84(a4)
+    3efc:	07e72e23          	sw	t5,124(a4)
+    3f00:	05d72223          	sw	t4,68(a4)
+    3f04:	06072623          	sw	zero,108(a4)
+    3f08:	04072c23          	sw	zero,88(a4)
+    3f0c:	09c72023          	sw	t3,128(a4)
+    3f10:	04672423          	sw	t1,72(a4)
+    3f14:	06072823          	sw	zero,112(a4)
+    3f18:	04072e23          	sw	zero,92(a4)
+    3f1c:	09172223          	sw	a7,132(a4)
+    3f20:	05072623          	sw	a6,76(a4)
+    3f24:	06072a23          	sw	zero,116(a4)
+    3f28:	06072023          	sw	zero,96(a4)
+    3f2c:	08a72423          	sw	a0,136(a4)
+    3f30:	04b72823          	sw	a1,80(a4)
+    3f34:	06072c23          	sw	zero,120(a4)
+    3f38:	06072223          	sw	zero,100(a4)
+    3f3c:	08c72623          	sw	a2,140(a4)
+    3f40:	00009737          	lui	a4,0x9
+    3f44:	33070713          	addi	a4,a4,816 # 9330 <__fw_export_text_end+0x1c20>
+    3f48:	00e4a423          	sw	a4,8(s1)
+    3f4c:	720d8a23          	sb	zero,1844(s11) # ffb00734 <kg_noc_mode>
+    3f50:	f1c7a603          	lw	a2,-228(a5)
+    3f54:	dc07ac23          	sw	zero,-552(a5)
+    3f58:	00665713          	srli	a4,a2,0x6
+    3f5c:	03f77713          	andi	a4,a4,63
+    3f60:	03f67613          	andi	a2,a2,63
+    3f64:	00461613          	slli	a2,a2,0x4
+    3f68:	00a71713          	slli	a4,a4,0xa
+    3f6c:	00c76733          	or	a4,a4,a2
+    3f70:	de07a223          	sw	zero,-540(a5)
+    3f74:	00475713          	srli	a4,a4,0x4
+    3f78:	dce7ae23          	sw	a4,-548(a5)
+    3f7c:	ffb215b7          	lui	a1,0xffb21
+    3f80:	0005a223          	sw	zero,4(a1) # ffb21004 <__fw_export_ldm_end+0x1fb54>
+    3f84:	00e5a423          	sw	a4,8(a1)
+    3f88:	ffb228b7          	lui	a7,0xffb22
+    3f8c:	00400813          	li	a6,4
+    3f90:	8108a623          	sw	a6,-2036(a7) # ffb2180c <__fw_export_ldm_end+0x2035c>
+    3f94:	8008a823          	sw	zero,-2032(a7)
+    3f98:	00002337          	lui	t1,0x2
+    3f9c:	80e8aa23          	sw	a4,-2028(a7)
+    3fa0:	09030313          	addi	t1,t1,144 # 2090 <_start-0x12a0>
+    3fa4:	8065ae23          	sw	t1,-2020(a1)
+    3fa8:	8005a823          	sw	zero,-2032(a1)
+    3fac:	8005a223          	sw	zero,-2044(a1)
+    3fb0:	80e5aa23          	sw	a4,-2028(a1)
+    3fb4:	1486a603          	lw	a2,328(a3)
+    3fb8:	0006a223          	sw	zero,4(a3)
+    3fbc:	00665713          	srli	a4,a2,0x6
+    3fc0:	03f77713          	andi	a4,a4,63
+    3fc4:	03f67613          	andi	a2,a2,63
+    3fc8:	00461613          	slli	a2,a2,0x4
+    3fcc:	00a71713          	slli	a4,a4,0xa
+    3fd0:	00c76733          	or	a4,a4,a2
+    3fd4:	0006a823          	sw	zero,16(a3)
+    3fd8:	00475713          	srli	a4,a4,0x4
+    3fdc:	00e6a423          	sw	a4,8(a3)
+    3fe0:	ffb31637          	lui	a2,0xffb31
+    3fe4:	00062223          	sw	zero,4(a2) # ffb31004 <__fw_export_ldm_end+0x2fb54>
+    3fe8:	00e62423          	sw	a4,8(a2)
+    3fec:	ffb32537          	lui	a0,0xffb32
+    3ff0:	81052623          	sw	a6,-2036(a0) # ffb3180c <__fw_export_ldm_end+0x3035c>
+    3ff4:	80052823          	sw	zero,-2032(a0)
+    3ff8:	80e52a23          	sw	a4,-2028(a0)
+    3ffc:	80662e23          	sw	t1,-2020(a2)
+    4000:	80062823          	sw	zero,-2032(a2)
+    4004:	80062223          	sw	zero,-2044(a2)
+    4008:	80e62a23          	sw	a4,-2028(a2)
+    400c:	fdc7af03          	lw	t5,-36(a5)
+    4010:	ffb004b7          	lui	s1,0xffb00
+    4014:	ffc7ae83          	lw	t4,-4(a5)
+    4018:	fd87ae03          	lw	t3,-40(a5)
+    401c:	fd47a303          	lw	t1,-44(a5)
+    4020:	0007a703          	lw	a4,0(a5)
+    4024:	72c48493          	addi	s1,s1,1836 # ffb0072c <noc_reads_num_issued>
+    4028:	01e4a023          	sw	t5,0(s1)
+    402c:	01d92023          	sw	t4,0(s2)
+    4030:	01c9a023          	sw	t3,0(s3)
+    4034:	006a2023          	sw	t1,0(s4)
+    4038:	00eaa023          	sw	a4,0(s5)
+    403c:	2086af03          	lw	t5,520(a3)
+    4040:	2286ae83          	lw	t4,552(a3)
+    4044:	2046ae03          	lw	t3,516(a3)
+    4048:	2006a303          	lw	t1,512(a3)
+    404c:	22c6a703          	lw	a4,556(a3)
+    4050:	01e4a223          	sw	t5,4(s1)
+    4054:	01d92223          	sw	t4,4(s2)
+    4058:	01c9a223          	sw	t3,4(s3)
+    405c:	006a2223          	sw	t1,4(s4)
+    4060:	00eaa223          	sw	a4,4(s5)
+    4064:	de07a623          	sw	zero,-532(a5)
+    4068:	8005ac23          	sw	zero,-2024(a1)
+    406c:	0005ac23          	sw	zero,24(a1)
+    4070:	8008ac23          	sw	zero,-2024(a7)
+    4074:	0006ac23          	sw	zero,24(a3)
+    4078:	80062c23          	sw	zero,-2024(a2)
+    407c:	00062c23          	sw	zero,24(a2)
+    4080:	80052c23          	sw	zero,-2024(a0)
+    4084:	00000713          	li	a4,0
+    4088:	000106b7          	lui	a3,0x10
+    408c:	00e48633          	add	a2,s1,a4
+    4090:	00062603          	lw	a2,0(a2)
+    4094:	fdc78513          	addi	a0,a5,-36
+    4098:	00052583          	lw	a1,0(a0)
+    409c:	fec59ee3          	bne	a1,a2,4098 <main.isra.0+0x3a0>
+    40a0:	00e90633          	add	a2,s2,a4
+    40a4:	00062603          	lw	a2,0(a2)
+    40a8:	ffc7a583          	lw	a1,-4(a5)
+    40ac:	fec59ee3          	bne	a1,a2,40a8 <main.isra.0+0x3b0>
+    40b0:	00e98633          	add	a2,s3,a4
+    40b4:	00062603          	lw	a2,0(a2)
+    40b8:	fd87a583          	lw	a1,-40(a5)
+    40bc:	fec59ee3          	bne	a1,a2,40b8 <main.isra.0+0x3c0>
+    40c0:	00ea0633          	add	a2,s4,a4
+    40c4:	00062603          	lw	a2,0(a2)
+    40c8:	fd47a583          	lw	a1,-44(a5)
+    40cc:	fec59ee3          	bne	a1,a2,40c8 <main.isra.0+0x3d0>
+    40d0:	00ea8633          	add	a2,s5,a4
+    40d4:	00062603          	lw	a2,0(a2)
+    40d8:	0007a583          	lw	a1,0(a5)
+    40dc:	fec59ee3          	bne	a1,a2,40d8 <main.isra.0+0x3e0>
+    40e0:	00d787b3          	add	a5,a5,a3
+    40e4:	01070463          	beq	a4,a6,40ec <main.isra.0+0x3f4>
+    40e8:	3140306f          	j	73fc <active_erisc.cc.ac414a56+0x22ef>
+    40ec:	ffb127b7          	lui	a5,0xffb12
+    40f0:	1a07a823          	sw	zero,432(a5) # ffb121b0 <__fw_export_ldm_end+0x10d00>
+    40f4:	000037b7          	lui	a5,0x3
+    40f8:	68478793          	addi	a5,a5,1668 # 3684 <resume_from_reset>
+    40fc:	ffb14737          	lui	a4,0xffb14
+    4100:	00f72023          	sw	a5,0(a4) # ffb14000 <__fw_export_ldm_end+0x12b50>
+    4104:	00001b37          	lui	s6,0x1
+    4108:	b85ff0ef          	jal	3c8c <enter_reset>
+    410c:	c44ff0ef          	jal	3550 <_Z23wait_subordinate_eriscsv>
+    4110:	00100b93          	li	s7,1
+    4114:	a17b2423          	sw	s7,-1528(s6) # a08 <_start-0x2928>
+    4118:	580009a3          	sb	zero,1427(zero) # 593 <_start-0x2d9d>
+    411c:	10002623          	sw	zero,268(zero) # 10c <_start-0x3224>
+    4120:	0ff0000f          	fence
+    4124:	ffb007b7          	lui	a5,0xffb00
+    4128:	7407a623          	sw	zero,1868(a5) # ffb0074c <_ZN15kernel_profiler10traceCountE>
+    412c:	00000c13          	li	s8,0
+    4130:	ffb20cb7          	lui	s9,0xffb20
+    4134:	0007d637          	lui	a2,0x7d
+    4138:	dcba0537          	lui	a0,0xdcba0
+    413c:	59304683          	lbu	a3,1427(zero) # 593 <_start-0x2d9d>
+    4140:	08000793          	li	a5,128
+    4144:	0ff6f593          	zext.b	a1,a3
+    4148:	00f68463          	beq	a3,a5,4150 <main.isra.0+0x458>
+    414c:	2b80306f          	j	7404 <active_erisc.cc.ac414a56+0x22f7>
+    4150:	af8ff0ef          	jal	3448 <_ZN15kernel_profiler13init_profilerEttt.constprop.0>
+    4154:	ffb12637          	lui	a2,0xffb12
+    4158:	1f462783          	lw	a5,500(a2) # ffb121f4 <__fw_export_ldm_end+0x10d44>
+    415c:	fffb0693          	addi	a3,s6,-1
+    4160:	ffb00737          	lui	a4,0xffb00
+    4164:	00d7f7b3          	and	a5,a5,a3
+    4168:	8d0326b7          	lui	a3,0x8d032
+    416c:	00d7e7b3          	or	a5,a5,a3
+    4170:	b2fb2023          	sw	a5,-1248(s6)
+    4174:	1f062783          	lw	a5,496(a2)
+    4178:	b2fb2223          	sw	a5,-1244(s6)
+    417c:	10c02603          	lw	a2,268(zero) # 10c <_start-0x3224>
+    4180:	09000793          	li	a5,144
+    4184:	02f607b3          	mul	a5,a2,a5
+    4188:	17c7a583          	lw	a1,380(a5)
+    418c:	b0bb2e23          	sw	a1,-1252(s6)
+    4190:	30bb2e23          	sw	a1,796(s6)
+    4194:	1797c683          	lbu	a3,377(a5)
+    4198:	0ff6fc93          	zext.b	s9,a3
+    419c:	739d8a23          	sb	s9,1844(s11)
+    41a0:	1787c583          	lbu	a1,376(a5)
+    41a4:	1947c803          	lbu	a6,404(a5)
+    41a8:	0ff5f593          	zext.b	a1,a1
+    41ac:	74b70023          	sb	a1,1856(a4) # ffb00740 <noc_index>
+    41b0:	ffb00737          	lui	a4,0xffb00
+    41b4:	71374503          	lbu	a0,1811(a4) # ffb00713 <my_logical_x_>
+    41b8:	41050533          	sub	a0,a0,a6
+    41bc:	ffb00837          	lui	a6,0xffb00
+    41c0:	70a808a3          	sb	a0,1809(a6) # ffb00711 <my_relative_x_>
+    41c4:	1957c503          	lbu	a0,405(a5)
+    41c8:	712d4783          	lbu	a5,1810(s10)
+    41cc:	40a787b3          	sub	a5,a5,a0
+    41d0:	ffb00537          	lui	a0,0xffb00
+    41d4:	70f50823          	sb	a5,1808(a0) # ffb00710 <my_relative_y_>
+    41d8:	ffb207b7          	lui	a5,0xffb20
+    41dc:	000c8463          	beqz	s9,41e4 <main.isra.0+0x4ec>
+    41e0:	3480306f          	j	7528 <active_erisc.cc.ac414a56+0x241b>
+    41e4:	0c0c0263          	beqz	s8,42a8 <main.isra.0+0x5b0>
+    41e8:	1487a503          	lw	a0,328(a5) # ffb20148 <__fw_export_ldm_end+0x1ec98>
+    41ec:	0007a223          	sw	zero,4(a5)
+    41f0:	00655713          	srli	a4,a0,0x6
+    41f4:	03f77713          	andi	a4,a4,63
+    41f8:	03f57513          	andi	a0,a0,63
+    41fc:	00451513          	slli	a0,a0,0x4
+    4200:	00a71713          	slli	a4,a4,0xa
+    4204:	00a76733          	or	a4,a4,a0
+    4208:	0007a823          	sw	zero,16(a5)
+    420c:	00475713          	srli	a4,a4,0x4
+    4210:	00e7a423          	sw	a4,8(a5)
+    4214:	ffb217b7          	lui	a5,0xffb21
+    4218:	0007a223          	sw	zero,4(a5) # ffb21004 <__fw_export_ldm_end+0x1fb54>
+    421c:	00e7a423          	sw	a4,8(a5)
+    4220:	ffb22537          	lui	a0,0xffb22
+    4224:	00400813          	li	a6,4
+    4228:	81052623          	sw	a6,-2036(a0) # ffb2180c <__fw_export_ldm_end+0x2035c>
+    422c:	80052823          	sw	zero,-2032(a0)
+    4230:	80e52a23          	sw	a4,-2028(a0)
+    4234:	00002537          	lui	a0,0x2
+    4238:	09050513          	addi	a0,a0,144 # 2090 <_start-0x12a0>
+    423c:	80a7ae23          	sw	a0,-2020(a5)
+    4240:	8007a823          	sw	zero,-2032(a5)
+    4244:	8007a223          	sw	zero,-2044(a5)
+    4248:	80e7aa23          	sw	a4,-2028(a5)
+    424c:	ffb308b7          	lui	a7,0xffb30
+    4250:	1488a703          	lw	a4,328(a7) # ffb30148 <__fw_export_ldm_end+0x2ec98>
+    4254:	0008a223          	sw	zero,4(a7)
+    4258:	00675793          	srli	a5,a4,0x6
+    425c:	03f7f793          	andi	a5,a5,63
+    4260:	03f77713          	andi	a4,a4,63
+    4264:	00471713          	slli	a4,a4,0x4
+    4268:	00a79793          	slli	a5,a5,0xa
+    426c:	00e7e7b3          	or	a5,a5,a4
+    4270:	0008a823          	sw	zero,16(a7)
+    4274:	0047d793          	srli	a5,a5,0x4
+    4278:	00f8a423          	sw	a5,8(a7)
+    427c:	ffb31737          	lui	a4,0xffb31
+    4280:	00072223          	sw	zero,4(a4) # ffb31004 <__fw_export_ldm_end+0x2fb54>
+    4284:	00f72423          	sw	a5,8(a4)
+    4288:	ffb328b7          	lui	a7,0xffb32
+    428c:	8108a623          	sw	a6,-2036(a7) # ffb3180c <__fw_export_ldm_end+0x3035c>
+    4290:	8008a823          	sw	zero,-2032(a7)
+    4294:	80f8aa23          	sw	a5,-2028(a7)
+    4298:	80a72e23          	sw	a0,-2020(a4)
+    429c:	80072823          	sw	zero,-2032(a4)
+    42a0:	80072223          	sw	zero,-2044(a4)
+    42a4:	80f72a23          	sw	a5,-2028(a4)
+    42a8:	ffb20737          	lui	a4,0xffb20
+    42ac:	01059793          	slli	a5,a1,0x10
+    42b0:	20870513          	addi	a0,a4,520 # ffb20208 <__fw_export_ldm_end+0x1ed58>
+    42b4:	00a78533          	add	a0,a5,a0
+    42b8:	00052803          	lw	a6,0(a0)
+    42bc:	22870513          	addi	a0,a4,552
+    42c0:	00a78533          	add	a0,a5,a0
+    42c4:	00052883          	lw	a7,0(a0)
+    42c8:	20470513          	addi	a0,a4,516
+    42cc:	00a78533          	add	a0,a5,a0
+    42d0:	00052303          	lw	t1,0(a0)
+    42d4:	20070513          	addi	a0,a4,512
+    42d8:	22c70713          	addi	a4,a4,556
+    42dc:	00a78533          	add	a0,a5,a0
+    42e0:	00e787b3          	add	a5,a5,a4
+    42e4:	2095c733          	sh2add	a4,a1,s1
+    42e8:	00052503          	lw	a0,0(a0)
+    42ec:	0007a783          	lw	a5,0(a5)
+    42f0:	01072023          	sw	a6,0(a4)
+    42f4:	2125c733          	sh2add	a4,a1,s2
+    42f8:	01172023          	sw	a7,0(a4)
+    42fc:	2135c733          	sh2add	a4,a1,s3
+    4300:	00672023          	sw	t1,0(a4)
+    4304:	2145c733          	sh2add	a4,a1,s4
+    4308:	2155c5b3          	sh2add	a1,a1,s5
+    430c:	00a72023          	sw	a0,0(a4)
+    4310:	00f5a023          	sw	a5,0(a1)
+    4314:	09000793          	li	a5,144
+    4318:	02f60633          	mul	a2,a2,a5
+    431c:	18062783          	lw	a5,384(a2)
+    4320:	0027f713          	andi	a4,a5,2
+    4324:	00070663          	beqz	a4,4330 <main.isra.0+0x638>
+    4328:	f8000713          	li	a4,-128
+    432c:	10e00423          	sb	a4,264(zero) # 108 <_start-0x3228>
+    4330:	0017f793          	andi	a5,a5,1
+    4334:	00079463          	bnez	a5,433c <main.isra.0+0x644>
+    4338:	08c0306f          	j	73c4 <active_erisc.cc.ac414a56+0x22b7>
+    433c:	00000013          	nop
+    4340:	00000013          	nop
+    4344:	00000013          	nop
+    4348:	00000013          	nop
+    434c:	00000013          	nop
+    4350:	00000013          	nop
+    4354:	00000013          	nop
+    4358:	00000013          	nop
+    435c:	00000013          	nop
+    4360:	00000013          	nop
+    4364:	00000013          	nop
+    4368:	00000013          	nop
+    436c:	00000013          	nop
+    4370:	00000013          	nop
+    4374:	00000013          	nop
+    4378:	00000013          	nop
+    437c:	00000013          	nop
+    4380:	00000013          	nop
+    4384:	00000013          	nop
+    4388:	00000013          	nop
+    438c:	00000013          	nop
+    4390:	00000013          	nop
+    4394:	00000013          	nop
+    4398:	00000013          	nop
+    439c:	00000013          	nop
+    43a0:	00000013          	nop
+    43a4:	00000013          	nop
+    43a8:	00000013          	nop
+    43ac:	00000013          	nop
+    43b0:	00000013          	nop
+    43b4:	00000013          	nop
+    43b8:	00000013          	nop
+    43bc:	00000013          	nop
+    43c0:	00000013          	nop
+    43c4:	00000013          	nop
+    43c8:	00000013          	nop
+    43cc:	00000013          	nop
+    43d0:	00000013          	nop
+    43d4:	00000013          	nop
+    43d8:	00000013          	nop
+    43dc:	00000013          	nop
+    43e0:	00000013          	nop
+    43e4:	00000013          	nop
+    43e8:	00000013          	nop
+    43ec:	00000013          	nop
+    43f0:	00000013          	nop
+    43f4:	00000013          	nop
+    43f8:	00000013          	nop
+    43fc:	00000013          	nop
+    4400:	00000013          	nop
+    4404:	00000013          	nop
+    4408:	00000013          	nop
+    440c:	00000013          	nop
+    4410:	00000013          	nop
+    4414:	00000013          	nop
+    4418:	00000013          	nop
+    441c:	00000013          	nop
+    4420:	00000013          	nop
+    4424:	00000013          	nop
+    4428:	00000013          	nop
+    442c:	00000013          	nop
+    4430:	00000013          	nop
+    4434:	00000013          	nop
+    4438:	00000013          	nop
+    443c:	00000013          	nop
+    4440:	00000013          	nop
+    4444:	00000013          	nop
+    4448:	00000013          	nop
+    444c:	00000013          	nop
+    4450:	00000013          	nop
+    4454:	00000013          	nop
+    4458:	00000013          	nop
+    445c:	00000013          	nop
+    4460:	00000013          	nop
+    4464:	00000013          	nop
+    4468:	00000013          	nop
+    446c:	00000013          	nop
+    4470:	00000013          	nop
+    4474:	00000013          	nop
+    4478:	00000013          	nop
+    447c:	00000013          	nop
+    4480:	00000013          	nop
+    4484:	00000013          	nop
+    4488:	00000013          	nop
+    448c:	00000013          	nop
+    4490:	00000013          	nop
+    4494:	00000013          	nop
+    4498:	00000013          	nop
+    449c:	00000013          	nop
+    44a0:	00000013          	nop
+    44a4:	00000013          	nop
+    44a8:	00000013          	nop
+    44ac:	00000013          	nop
+    44b0:	00000013          	nop
+    44b4:	00000013          	nop
+    44b8:	00000013          	nop
+    44bc:	00000013          	nop
+    44c0:	00000013          	nop
+    44c4:	00000013          	nop
+    44c8:	00000013          	nop
+    44cc:	00000013          	nop
+    44d0:	00000013          	nop
+    44d4:	00000013          	nop
+    44d8:	00000013          	nop
+    44dc:	00000013          	nop
+    44e0:	00000013          	nop
+    44e4:	00000013          	nop
+    44e8:	00000013          	nop
+    44ec:	00000013          	nop
+    44f0:	00000013          	nop
+    44f4:	00000013          	nop
+    44f8:	00000013          	nop
+    44fc:	00000013          	nop
+    4500:	00000013          	nop
+    4504:	00000013          	nop
+    4508:	00000013          	nop
+    450c:	00000013          	nop
+    4510:	00000013          	nop
+    4514:	00000013          	nop
+    4518:	00000013          	nop
+    451c:	00000013          	nop
+    4520:	00000013          	nop
+    4524:	00000013          	nop
+    4528:	00000013          	nop
+    452c:	00000013          	nop
+    4530:	00000013          	nop
+    4534:	00000013          	nop
+    4538:	00000013          	nop
+    453c:	00000013          	nop
+    4540:	00000013          	nop
+    4544:	00000013          	nop
+    4548:	00000013          	nop
+    454c:	00000013          	nop
+    4550:	00000013          	nop
+    4554:	00000013          	nop
+    4558:	00000013          	nop
+    455c:	00000013          	nop
+    4560:	00000013          	nop
+    4564:	00000013          	nop
+    4568:	00000013          	nop
+    456c:	00000013          	nop
+    4570:	00000013          	nop
+    4574:	00000013          	nop
+    4578:	00000013          	nop
+    457c:	00000013          	nop
+    4580:	00000013          	nop
+    4584:	00000013          	nop
+    4588:	00000013          	nop
+    458c:	00000013          	nop
+    4590:	00000013          	nop
+    4594:	00000013          	nop
+    4598:	00000013          	nop
+    459c:	00000013          	nop
+    45a0:	00000013          	nop
+    45a4:	00000013          	nop
+    45a8:	00000013          	nop
+    45ac:	00000013          	nop
+    45b0:	00000013          	nop
+    45b4:	00000013          	nop
+    45b8:	00000013          	nop
+    45bc:	00000013          	nop
+    45c0:	00000013          	nop
+    45c4:	00000013          	nop
+    45c8:	00000013          	nop
+    45cc:	00000013          	nop
+    45d0:	00000013          	nop
+    45d4:	00000013          	nop
+    45d8:	00000013          	nop
+    45dc:	00000013          	nop
+    45e0:	00000013          	nop
+    45e4:	00000013          	nop
+    45e8:	00000013          	nop
+    45ec:	00000013          	nop
+    45f0:	00000013          	nop
+    45f4:	00000013          	nop
+    45f8:	00000013          	nop
+    45fc:	00000013          	nop
+    4600:	00000013          	nop
+    4604:	00000013          	nop
+    4608:	00000013          	nop
+    460c:	00000013          	nop
+    4610:	00000013          	nop
+    4614:	00000013          	nop
+    4618:	00000013          	nop
+    461c:	00000013          	nop
+    4620:	00000013          	nop
+    4624:	00000013          	nop
+    4628:	00000013          	nop
+    462c:	00000013          	nop
+    4630:	00000013          	nop
+    4634:	00000013          	nop
+    4638:	00000013          	nop
+    463c:	00000013          	nop
+    4640:	00000013          	nop
+    4644:	00000013          	nop
+    4648:	00000013          	nop
+    464c:	00000013          	nop
+    4650:	00000013          	nop
+    4654:	00000013          	nop
+    4658:	00000013          	nop
+    465c:	00000013          	nop
+    4660:	00000013          	nop
+    4664:	00000013          	nop
+    4668:	00000013          	nop
+    466c:	00000013          	nop
+    4670:	00000013          	nop
+    4674:	00000013          	nop
+    4678:	00000013          	nop
+    467c:	00000013          	nop
+    4680:	00000013          	nop
+    4684:	00000013          	nop
+    4688:	00000013          	nop
+    468c:	00000013          	nop
+    4690:	00000013          	nop
+    4694:	00000013          	nop
+    4698:	00000013          	nop
+    469c:	00000013          	nop
+    46a0:	00000013          	nop
+    46a4:	00000013          	nop
+    46a8:	00000013          	nop
+    46ac:	00000013          	nop
+    46b0:	00000013          	nop
+    46b4:	00000013          	nop
+    46b8:	00000013          	nop
+    46bc:	00000013          	nop
+    46c0:	00000013          	nop
+    46c4:	00000013          	nop
+    46c8:	00000013          	nop
+    46cc:	00000013          	nop
+    46d0:	00000013          	nop
+    46d4:	00000013          	nop
+    46d8:	00000013          	nop
+    46dc:	00000013          	nop
+    46e0:	00000013          	nop
+    46e4:	00000013          	nop
+    46e8:	00000013          	nop
+    46ec:	00000013          	nop
+    46f0:	00000013          	nop
+    46f4:	00000013          	nop
+    46f8:	00000013          	nop
+    46fc:	00000013          	nop
+    4700:	00000013          	nop
+    4704:	00000013          	nop
+    4708:	00000013          	nop
+    470c:	00000013          	nop
+    4710:	00000013          	nop
+    4714:	00000013          	nop
+    4718:	00000013          	nop
+    471c:	00000013          	nop
+    4720:	00000013          	nop
+    4724:	00000013          	nop
+    4728:	00000013          	nop
+    472c:	00000013          	nop
+    4730:	00000013          	nop
+    4734:	00000013          	nop
+    4738:	00000013          	nop
+    473c:	00000013          	nop
+    4740:	00000013          	nop
+    4744:	00000013          	nop
+    4748:	00000013          	nop
+    474c:	00000013          	nop
+    4750:	00000013          	nop
+    4754:	00000013          	nop
+    4758:	00000013          	nop
+    475c:	00000013          	nop
+    4760:	00000013          	nop
+    4764:	00000013          	nop
+    4768:	00000013          	nop
+    476c:	00000013          	nop
+    4770:	00000013          	nop
+    4774:	00000013          	nop
+    4778:	00000013          	nop
+    477c:	00000013          	nop
+    4780:	00000013          	nop
+    4784:	00000013          	nop
+    4788:	00000013          	nop
+    478c:	00000013          	nop
+    4790:	00000013          	nop
+    4794:	00000013          	nop
+    4798:	00000013          	nop
+    479c:	00000013          	nop
+    47a0:	00000013          	nop
+    47a4:	00000013          	nop
+    47a8:	00000013          	nop
+    47ac:	00000013          	nop
+    47b0:	00000013          	nop
+    47b4:	00000013          	nop
+    47b8:	00000013          	nop
+    47bc:	00000013          	nop
+    47c0:	00000013          	nop
+    47c4:	00000013          	nop
+    47c8:	00000013          	nop
+    47cc:	00000013          	nop
+    47d0:	00000013          	nop
+    47d4:	00000013          	nop
+    47d8:	00000013          	nop
+    47dc:	00000013          	nop
+    47e0:	00000013          	nop
+    47e4:	00000013          	nop
+    47e8:	00000013          	nop
+    47ec:	00000013          	nop
+    47f0:	00000013          	nop
+    47f4:	00000013          	nop
+    47f8:	00000013          	nop
+    47fc:	00000013          	nop
+    4800:	00000013          	nop
+    4804:	00000013          	nop
+    4808:	00000013          	nop
+    480c:	00000013          	nop
+    4810:	00000013          	nop
+    4814:	00000013          	nop
+    4818:	00000013          	nop
+    481c:	00000013          	nop
+    4820:	00000013          	nop
+    4824:	00000013          	nop
+    4828:	00000013          	nop
+    482c:	00000013          	nop
+    4830:	00000013          	nop
+    4834:	00000013          	nop
+    4838:	00000013          	nop
+    483c:	00000013          	nop
+    4840:	00000013          	nop
+    4844:	00000013          	nop
+    4848:	00000013          	nop
+    484c:	00000013          	nop
+    4850:	00000013          	nop
+    4854:	00000013          	nop
+    4858:	00000013          	nop
+    485c:	00000013          	nop
+    4860:	00000013          	nop
+    4864:	00000013          	nop
+    4868:	00000013          	nop
+    486c:	00000013          	nop
+    4870:	00000013          	nop
+    4874:	00000013          	nop
+    4878:	00000013          	nop
+    487c:	00000013          	nop
+    4880:	00000013          	nop
+    4884:	00000013          	nop
+    4888:	00000013          	nop
+    488c:	00000013          	nop
+    4890:	00000013          	nop
+    4894:	00000013          	nop
+    4898:	00000013          	nop
+    489c:	00000013          	nop
+    48a0:	00000013          	nop
+    48a4:	00000013          	nop
+    48a8:	00000013          	nop
+    48ac:	00000013          	nop
+    48b0:	00000013          	nop
+    48b4:	00000013          	nop
+    48b8:	00000013          	nop
+    48bc:	00000013          	nop
+    48c0:	00000013          	nop
+    48c4:	00000013          	nop
+    48c8:	00000013          	nop
+    48cc:	00000013          	nop
+    48d0:	00000013          	nop
+    48d4:	00000013          	nop
+    48d8:	00000013          	nop
+    48dc:	00000013          	nop
+    48e0:	00000013          	nop
+    48e4:	00000013          	nop
+    48e8:	00000013          	nop
+    48ec:	00000013          	nop
+    48f0:	00000013          	nop
+    48f4:	00000013          	nop
+    48f8:	00000013          	nop
+    48fc:	00000013          	nop
+    4900:	00000013          	nop
+    4904:	00000013          	nop
+    4908:	00000013          	nop
+    490c:	00000013          	nop
+    4910:	00000013          	nop
+    4914:	00000013          	nop
+    4918:	00000013          	nop
+    491c:	00000013          	nop
+    4920:	00000013          	nop
+    4924:	00000013          	nop
+    4928:	00000013          	nop
+    492c:	00000013          	nop
+    4930:	00000013          	nop
+    4934:	00000013          	nop
+    4938:	00000013          	nop
+    493c:	00000013          	nop
+    4940:	00000013          	nop
+    4944:	00000013          	nop
+    4948:	00000013          	nop
+    494c:	00000013          	nop
+    4950:	00000013          	nop
+    4954:	00000013          	nop
+    4958:	00000013          	nop
+    495c:	00000013          	nop
+    4960:	00000013          	nop
+    4964:	00000013          	nop
+    4968:	00000013          	nop
+    496c:	00000013          	nop
+    4970:	00000013          	nop
+    4974:	00000013          	nop
+    4978:	00000013          	nop
+    497c:	00000013          	nop
+    4980:	00000013          	nop
+    4984:	00000013          	nop
+    4988:	00000013          	nop
+    498c:	00000013          	nop
+    4990:	00000013          	nop
+    4994:	00000013          	nop
+    4998:	00000013          	nop
+    499c:	00000013          	nop
+    49a0:	00000013          	nop
+    49a4:	00000013          	nop
+    49a8:	00000013          	nop
+    49ac:	00000013          	nop
+    49b0:	00000013          	nop
+    49b4:	00000013          	nop
+    49b8:	00000013          	nop
+    49bc:	00000013          	nop
+    49c0:	00000013          	nop
+    49c4:	00000013          	nop
+    49c8:	00000013          	nop
+    49cc:	00000013          	nop
+    49d0:	00000013          	nop
+    49d4:	00000013          	nop
+    49d8:	00000013          	nop
+    49dc:	00000013          	nop
+    49e0:	00000013          	nop
+    49e4:	00000013          	nop
+    49e8:	00000013          	nop
+    49ec:	00000013          	nop
+    49f0:	00000013          	nop
+    49f4:	00000013          	nop
+    49f8:	00000013          	nop
+    49fc:	00000013          	nop
+    4a00:	00000013          	nop
+    4a04:	00000013          	nop
+    4a08:	00000013          	nop
+    4a0c:	00000013          	nop
+    4a10:	00000013          	nop
+    4a14:	00000013          	nop
+    4a18:	00000013          	nop
+    4a1c:	00000013          	nop
+    4a20:	00000013          	nop
+    4a24:	00000013          	nop
+    4a28:	00000013          	nop
+    4a2c:	00000013          	nop
+    4a30:	00000013          	nop
+    4a34:	00000013          	nop
+    4a38:	00000013          	nop
+    4a3c:	00000013          	nop
+    4a40:	00000013          	nop
+    4a44:	00000013          	nop
+    4a48:	00000013          	nop
+    4a4c:	00000013          	nop
+    4a50:	00000013          	nop
+    4a54:	00000013          	nop
+    4a58:	00000013          	nop
+    4a5c:	00000013          	nop
+    4a60:	00000013          	nop
+    4a64:	00000013          	nop
+    4a68:	00000013          	nop
+    4a6c:	00000013          	nop
+    4a70:	00000013          	nop
+    4a74:	00000013          	nop
+    4a78:	00000013          	nop
+    4a7c:	00000013          	nop
+    4a80:	00000013          	nop
+    4a84:	00000013          	nop
+    4a88:	00000013          	nop
+    4a8c:	00000013          	nop
+    4a90:	00000013          	nop
+    4a94:	00000013          	nop
+    4a98:	00000013          	nop
+    4a9c:	00000013          	nop
+    4aa0:	00000013          	nop
+    4aa4:	00000013          	nop
+    4aa8:	00000013          	nop
+    4aac:	00000013          	nop
+    4ab0:	00000013          	nop
+    4ab4:	00000013          	nop
+    4ab8:	00000013          	nop
+    4abc:	00000013          	nop
+    4ac0:	00000013          	nop
+    4ac4:	00000013          	nop
+    4ac8:	00000013          	nop
+    4acc:	00000013          	nop
+    4ad0:	00000013          	nop
+    4ad4:	00000013          	nop
+    4ad8:	00000013          	nop
+    4adc:	00000013          	nop
+    4ae0:	00000013          	nop
+    4ae4:	00000013          	nop
+    4ae8:	00000013          	nop
+    4aec:	00000013          	nop
+    4af0:	00000013          	nop
+    4af4:	00000013          	nop
+    4af8:	00000013          	nop
+    4afc:	00000013          	nop
+    4b00:	00000013          	nop
+    4b04:	00000013          	nop
+    4b08:	00000013          	nop
+    4b0c:	00000013          	nop
+    4b10:	00000013          	nop
+    4b14:	00000013          	nop
+    4b18:	00000013          	nop
+    4b1c:	00000013          	nop
+    4b20:	00000013          	nop
+    4b24:	00000013          	nop
+    4b28:	00000013          	nop
+    4b2c:	00000013          	nop
+    4b30:	00000013          	nop
+    4b34:	00000013          	nop
+    4b38:	00000013          	nop
+    4b3c:	00000013          	nop
+    4b40:	00000013          	nop
+    4b44:	00000013          	nop
+    4b48:	00000013          	nop
+    4b4c:	00000013          	nop
+    4b50:	00000013          	nop
+    4b54:	00000013          	nop
+    4b58:	00000013          	nop
+    4b5c:	00000013          	nop
+    4b60:	00000013          	nop
+    4b64:	00000013          	nop
+    4b68:	00000013          	nop
+    4b6c:	00000013          	nop
+    4b70:	00000013          	nop
+    4b74:	00000013          	nop
+    4b78:	00000013          	nop
+    4b7c:	00000013          	nop
+    4b80:	00000013          	nop
+    4b84:	00000013          	nop
+    4b88:	00000013          	nop
+    4b8c:	00000013          	nop
+    4b90:	00000013          	nop
+    4b94:	00000013          	nop
+    4b98:	00000013          	nop
+    4b9c:	00000013          	nop
+    4ba0:	00000013          	nop
+    4ba4:	00000013          	nop
+    4ba8:	00000013          	nop
+    4bac:	00000013          	nop
+    4bb0:	00000013          	nop
+    4bb4:	00000013          	nop
+    4bb8:	00000013          	nop
+    4bbc:	00000013          	nop
+    4bc0:	00000013          	nop
+    4bc4:	00000013          	nop
+    4bc8:	00000013          	nop
+    4bcc:	00000013          	nop
+    4bd0:	00000013          	nop
+    4bd4:	00000013          	nop
+    4bd8:	00000013          	nop
+    4bdc:	00000013          	nop
+    4be0:	00000013          	nop
+    4be4:	00000013          	nop
+    4be8:	00000013          	nop
+    4bec:	00000013          	nop
+    4bf0:	00000013          	nop
+    4bf4:	00000013          	nop
+    4bf8:	00000013          	nop
+    4bfc:	00000013          	nop
+    4c00:	00000013          	nop
+    4c04:	00000013          	nop
+    4c08:	00000013          	nop
+    4c0c:	00000013          	nop
+    4c10:	00000013          	nop
+    4c14:	00000013          	nop
+    4c18:	00000013          	nop
+    4c1c:	00000013          	nop
+    4c20:	00000013          	nop
+    4c24:	00000013          	nop
+    4c28:	00000013          	nop
+    4c2c:	00000013          	nop
+    4c30:	00000013          	nop
+    4c34:	00000013          	nop
+    4c38:	00000013          	nop
+    4c3c:	00000013          	nop
+    4c40:	00000013          	nop
+    4c44:	00000013          	nop
+    4c48:	00000013          	nop
+    4c4c:	00000013          	nop
+    4c50:	00000013          	nop
+    4c54:	00000013          	nop
+    4c58:	00000013          	nop
+    4c5c:	00000013          	nop
+    4c60:	00000013          	nop
+    4c64:	00000013          	nop
+    4c68:	00000013          	nop
+    4c6c:	00000013          	nop
+    4c70:	00000013          	nop
+    4c74:	00000013          	nop
+    4c78:	00000013          	nop
+    4c7c:	00000013          	nop
+    4c80:	00000013          	nop
+    4c84:	00000013          	nop
+    4c88:	00000013          	nop
+    4c8c:	00000013          	nop
+    4c90:	00000013          	nop
+    4c94:	00000013          	nop
+    4c98:	00000013          	nop
+    4c9c:	00000013          	nop
+    4ca0:	00000013          	nop
+    4ca4:	00000013          	nop
+    4ca8:	00000013          	nop
+    4cac:	00000013          	nop
+    4cb0:	00000013          	nop
+    4cb4:	00000013          	nop
+    4cb8:	00000013          	nop
+    4cbc:	00000013          	nop
+    4cc0:	00000013          	nop
+    4cc4:	00000013          	nop
+    4cc8:	00000013          	nop
+    4ccc:	00000013          	nop
+    4cd0:	00000013          	nop
+    4cd4:	00000013          	nop
+    4cd8:	00000013          	nop
+    4cdc:	00000013          	nop
+    4ce0:	00000013          	nop
+    4ce4:	00000013          	nop
+    4ce8:	00000013          	nop
+    4cec:	00000013          	nop
+    4cf0:	00000013          	nop
+    4cf4:	00000013          	nop
+    4cf8:	00000013          	nop
+    4cfc:	00000013          	nop
+    4d00:	00000013          	nop
+    4d04:	00000013          	nop
+    4d08:	00000013          	nop
+    4d0c:	00000013          	nop
+    4d10:	00000013          	nop
+    4d14:	00000013          	nop
+    4d18:	00000013          	nop
+    4d1c:	00000013          	nop
+    4d20:	00000013          	nop
+    4d24:	00000013          	nop
+    4d28:	00000013          	nop
+    4d2c:	00000013          	nop
+    4d30:	00000013          	nop
+    4d34:	00000013          	nop
+    4d38:	00000013          	nop
+    4d3c:	00000013          	nop
+    4d40:	00000013          	nop
+    4d44:	00000013          	nop
+    4d48:	00000013          	nop
+    4d4c:	00000013          	nop
+    4d50:	00000013          	nop
+    4d54:	00000013          	nop
+    4d58:	00000013          	nop
+    4d5c:	00000013          	nop
+    4d60:	00000013          	nop
+    4d64:	00000013          	nop
+    4d68:	00000013          	nop
+    4d6c:	00000013          	nop
+    4d70:	00000013          	nop
+    4d74:	00000013          	nop
+    4d78:	00000013          	nop
+    4d7c:	00000013          	nop
+    4d80:	00000013          	nop
+    4d84:	00000013          	nop
+    4d88:	00000013          	nop
+    4d8c:	00000013          	nop
+    4d90:	00000013          	nop
+    4d94:	00000013          	nop
+    4d98:	00000013          	nop
+    4d9c:	00000013          	nop
+    4da0:	00000013          	nop
+    4da4:	00000013          	nop
+    4da8:	00000013          	nop
+    4dac:	00000013          	nop
+    4db0:	00000013          	nop
+    4db4:	00000013          	nop
+    4db8:	00000013          	nop
+    4dbc:	00000013          	nop
+    4dc0:	00000013          	nop
+    4dc4:	00000013          	nop
+    4dc8:	00000013          	nop
+    4dcc:	00000013          	nop
+    4dd0:	00000013          	nop
+    4dd4:	00000013          	nop
+    4dd8:	00000013          	nop
+    4ddc:	00000013          	nop
+    4de0:	00000013          	nop
+    4de4:	00000013          	nop
+    4de8:	00000013          	nop
+    4dec:	00000013          	nop
+    4df0:	00000013          	nop
+    4df4:	00000013          	nop
+    4df8:	00000013          	nop
+    4dfc:	00000013          	nop
+    4e00:	00000013          	nop
+    4e04:	00000013          	nop
+    4e08:	00000013          	nop
+    4e0c:	00000013          	nop
+    4e10:	00000013          	nop
+    4e14:	00000013          	nop
+    4e18:	00000013          	nop
+    4e1c:	00000013          	nop
+    4e20:	00000013          	nop
+    4e24:	00000013          	nop
+    4e28:	00000013          	nop
+    4e2c:	00000013          	nop
+    4e30:	00000013          	nop
+    4e34:	00000013          	nop
+    4e38:	00000013          	nop
+    4e3c:	00000013          	nop
+    4e40:	00000013          	nop
+    4e44:	00000013          	nop
+    4e48:	00000013          	nop
+    4e4c:	00000013          	nop
+    4e50:	00000013          	nop
+    4e54:	00000013          	nop
+    4e58:	00000013          	nop
+    4e5c:	00000013          	nop
+    4e60:	00000013          	nop
+    4e64:	00000013          	nop
+    4e68:	00000013          	nop
+    4e6c:	00000013          	nop
+    4e70:	00000013          	nop
+    4e74:	00000013          	nop
+    4e78:	00000013          	nop
+    4e7c:	00000013          	nop
+    4e80:	00000013          	nop
+    4e84:	00000013          	nop
+    4e88:	00000013          	nop
+    4e8c:	00000013          	nop
+    4e90:	00000013          	nop
+    4e94:	00000013          	nop
+    4e98:	00000013          	nop
+    4e9c:	00000013          	nop
+    4ea0:	00000013          	nop
+    4ea4:	00000013          	nop
+    4ea8:	00000013          	nop
+    4eac:	00000013          	nop
+    4eb0:	00000013          	nop
+    4eb4:	00000013          	nop
+    4eb8:	00000013          	nop
+    4ebc:	00000013          	nop
+    4ec0:	00000013          	nop
+    4ec4:	00000013          	nop
+    4ec8:	00000013          	nop
+    4ecc:	00000013          	nop
+    4ed0:	00000013          	nop
+    4ed4:	00000013          	nop
+    4ed8:	00000013          	nop
+    4edc:	00000013          	nop
+    4ee0:	00000013          	nop
+    4ee4:	00000013          	nop
+    4ee8:	00000013          	nop
+    4eec:	00000013          	nop
+    4ef0:	00000013          	nop
+    4ef4:	00000013          	nop
+    4ef8:	00000013          	nop
+    4efc:	00000013          	nop
+    4f00:	00000013          	nop
+    4f04:	00000013          	nop
+    4f08:	00000013          	nop
+    4f0c:	00000013          	nop
+    4f10:	00000013          	nop
+    4f14:	00000013          	nop
+    4f18:	00000013          	nop
+    4f1c:	00000013          	nop
+    4f20:	00000013          	nop
+    4f24:	00000013          	nop
+    4f28:	00000013          	nop
+    4f2c:	00000013          	nop
+    4f30:	00000013          	nop
+    4f34:	00000013          	nop
+    4f38:	00000013          	nop
+    4f3c:	00000013          	nop
+    4f40:	00000013          	nop
+    4f44:	00000013          	nop
+    4f48:	00000013          	nop
+    4f4c:	00000013          	nop
+    4f50:	00000013          	nop
+    4f54:	00000013          	nop
+    4f58:	00000013          	nop
+    4f5c:	00000013          	nop
+    4f60:	00000013          	nop
+    4f64:	00000013          	nop
+    4f68:	00000013          	nop
+    4f6c:	00000013          	nop
+    4f70:	00000013          	nop
+    4f74:	00000013          	nop
+    4f78:	00000013          	nop
+    4f7c:	00000013          	nop
+    4f80:	00000013          	nop
+    4f84:	00000013          	nop
+    4f88:	00000013          	nop
+    4f8c:	00000013          	nop
+    4f90:	00000013          	nop
+    4f94:	00000013          	nop
+    4f98:	00000013          	nop
+    4f9c:	00000013          	nop
+    4fa0:	00000013          	nop
+    4fa4:	00000013          	nop
+    4fa8:	00000013          	nop
+    4fac:	00000013          	nop
+    4fb0:	00000013          	nop
+    4fb4:	00000013          	nop
+    4fb8:	00000013          	nop
+    4fbc:	00000013          	nop
+    4fc0:	00000013          	nop
+    4fc4:	00000013          	nop
+    4fc8:	00000013          	nop
+    4fcc:	00000013          	nop
+    4fd0:	00000013          	nop
+    4fd4:	00000013          	nop
+    4fd8:	00000013          	nop
+    4fdc:	00000013          	nop
+    4fe0:	00000013          	nop
+    4fe4:	00000013          	nop
+    4fe8:	00000013          	nop
+    4fec:	00000013          	nop
+    4ff0:	00000013          	nop
+    4ff4:	00000013          	nop
+    4ff8:	00000013          	nop
+    4ffc:	00000013          	nop
+    5000:	00000013          	nop
+    5004:	00000013          	nop
+    5008:	00000013          	nop
+    500c:	00000013          	nop
+    5010:	00000013          	nop
+    5014:	00000013          	nop
+    5018:	00000013          	nop
+    501c:	00000013          	nop
+    5020:	00000013          	nop
+    5024:	00000013          	nop
+    5028:	00000013          	nop
+    502c:	00000013          	nop
+    5030:	00000013          	nop
+    5034:	00000013          	nop
+    5038:	00000013          	nop
+    503c:	00000013          	nop
+    5040:	00000013          	nop
+    5044:	00000013          	nop
+    5048:	00000013          	nop
+    504c:	00000013          	nop
+    5050:	00000013          	nop
+    5054:	00000013          	nop
+    5058:	00000013          	nop
+    505c:	00000013          	nop
+    5060:	00000013          	nop
+    5064:	00000013          	nop
+    5068:	00000013          	nop
+    506c:	00000013          	nop
+    5070:	00000013          	nop
+    5074:	00000013          	nop
+    5078:	00000013          	nop
+    507c:	00000013          	nop
+    5080:	00000013          	nop
+    5084:	00000013          	nop
+    5088:	00000013          	nop
+    508c:	00000013          	nop
+    5090:	00000013          	nop
+    5094:	00000013          	nop
+    5098:	00000013          	nop
+    509c:	00000013          	nop
+    50a0:	00000013          	nop
+    50a4:	00000013          	nop
+    50a8:	00000013          	nop
+    50ac:	00000013          	nop
+    50b0:	00000013          	nop
+    50b4:	00000013          	nop
+    50b8:	00000013          	nop
+    50bc:	00000013          	nop
+    50c0:	00000013          	nop
+    50c4:	00000013          	nop
+    50c8:	00000013          	nop
+    50cc:	00000013          	nop
+    50d0:	00000013          	nop
+    50d4:	00000013          	nop
+    50d8:	00000013          	nop
+    50dc:	00000013          	nop
+    50e0:	00000013          	nop
+    50e4:	00000013          	nop
+    50e8:	00000013          	nop
+    50ec:	00000013          	nop
+    50f0:	00000013          	nop
+    50f4:	00000013          	nop
+    50f8:	00000013          	nop
+    50fc:	00000013          	nop
+    5100:	00000013          	nop
+    5104:	00000013          	nop
+    5108:	00000013          	nop
+    510c:	00000013          	nop
+    5110:	00000013          	nop
+    5114:	00000013          	nop
+    5118:	00000013          	nop
+    511c:	00000013          	nop
+    5120:	00000013          	nop
+    5124:	00000013          	nop
+    5128:	00000013          	nop
+    512c:	00000013          	nop
+    5130:	00000013          	nop
+    5134:	00000013          	nop
+    5138:	00000013          	nop
+    513c:	00000013          	nop
+    5140:	00000013          	nop
+    5144:	00000013          	nop
+    5148:	00000013          	nop
+    514c:	00000013          	nop
+    5150:	00000013          	nop
+    5154:	00000013          	nop
+    5158:	00000013          	nop
+    515c:	00000013          	nop
+    5160:	00000013          	nop
+    5164:	00000013          	nop
+    5168:	00000013          	nop
+    516c:	00000013          	nop
+    5170:	00000013          	nop
+    5174:	00000013          	nop
+    5178:	00000013          	nop
+    517c:	00000013          	nop
+    5180:	00000013          	nop
+    5184:	00000013          	nop
+    5188:	00000013          	nop
+    518c:	00000013          	nop
+    5190:	00000013          	nop
+    5194:	00000013          	nop
+    5198:	00000013          	nop
+    519c:	00000013          	nop
+    51a0:	00000013          	nop
+    51a4:	00000013          	nop
+    51a8:	00000013          	nop
+    51ac:	00000013          	nop
+    51b0:	00000013          	nop
+    51b4:	00000013          	nop
+    51b8:	00000013          	nop
+    51bc:	00000013          	nop
+    51c0:	00000013          	nop
+    51c4:	00000013          	nop
+    51c8:	00000013          	nop
+    51cc:	00000013          	nop
+    51d0:	00000013          	nop
+    51d4:	00000013          	nop
+    51d8:	00000013          	nop
+    51dc:	00000013          	nop
+    51e0:	00000013          	nop
+    51e4:	00000013          	nop
+    51e8:	00000013          	nop
+    51ec:	00000013          	nop
+    51f0:	00000013          	nop
+    51f4:	00000013          	nop
+    51f8:	00000013          	nop
+    51fc:	00000013          	nop
+    5200:	00000013          	nop
+    5204:	00000013          	nop
+    5208:	00000013          	nop
+    520c:	00000013          	nop
+    5210:	00000013          	nop
+    5214:	00000013          	nop
+    5218:	00000013          	nop
+    521c:	00000013          	nop
+    5220:	00000013          	nop
+    5224:	00000013          	nop
+    5228:	00000013          	nop
+    522c:	00000013          	nop
+    5230:	00000013          	nop
+    5234:	00000013          	nop
+    5238:	00000013          	nop
+    523c:	00000013          	nop
+    5240:	00000013          	nop
+    5244:	00000013          	nop
+    5248:	00000013          	nop
+    524c:	00000013          	nop
+    5250:	00000013          	nop
+    5254:	00000013          	nop
+    5258:	00000013          	nop
+    525c:	00000013          	nop
+    5260:	00000013          	nop
+    5264:	00000013          	nop
+    5268:	00000013          	nop
+    526c:	00000013          	nop
+    5270:	00000013          	nop
+    5274:	00000013          	nop
+    5278:	00000013          	nop
+    527c:	00000013          	nop
+    5280:	00000013          	nop
+    5284:	00000013          	nop
+    5288:	00000013          	nop
+    528c:	00000013          	nop
+    5290:	00000013          	nop
+    5294:	00000013          	nop
+    5298:	00000013          	nop
+    529c:	00000013          	nop
+    52a0:	00000013          	nop
+    52a4:	00000013          	nop
+    52a8:	00000013          	nop
+    52ac:	00000013          	nop
+    52b0:	00000013          	nop
+    52b4:	00000013          	nop
+    52b8:	00000013          	nop
+    52bc:	00000013          	nop
+    52c0:	00000013          	nop
+    52c4:	00000013          	nop
+    52c8:	00000013          	nop
+    52cc:	00000013          	nop
+    52d0:	00000013          	nop
+    52d4:	00000013          	nop
+    52d8:	00000013          	nop
+    52dc:	00000013          	nop
+    52e0:	00000013          	nop
+    52e4:	00000013          	nop
+    52e8:	00000013          	nop
+    52ec:	00000013          	nop
+    52f0:	00000013          	nop
+    52f4:	00000013          	nop
+    52f8:	00000013          	nop
+    52fc:	00000013          	nop
+    5300:	00000013          	nop
+    5304:	00000013          	nop
+    5308:	00000013          	nop
+    530c:	00000013          	nop
+    5310:	00000013          	nop
+    5314:	00000013          	nop
+    5318:	00000013          	nop
+    531c:	00000013          	nop
+    5320:	00000013          	nop
+    5324:	00000013          	nop
+    5328:	00000013          	nop
+    532c:	00000013          	nop
+    5330:	00000013          	nop
+    5334:	00000013          	nop
+    5338:	00000013          	nop
+    533c:	00000013          	nop
+    5340:	00000013          	nop
+    5344:	00000013          	nop
+    5348:	00000013          	nop
+    534c:	00000013          	nop
+    5350:	00000013          	nop
+    5354:	00000013          	nop
+    5358:	00000013          	nop
+    535c:	00000013          	nop
+    5360:	00000013          	nop
+    5364:	00000013          	nop
+    5368:	00000013          	nop
+    536c:	00000013          	nop
+    5370:	00000013          	nop
+    5374:	00000013          	nop
+    5378:	00000013          	nop
+    537c:	00000013          	nop
+    5380:	00000013          	nop
+    5384:	00000013          	nop
+    5388:	00000013          	nop
+    538c:	00000013          	nop
+    5390:	00000013          	nop
+    5394:	00000013          	nop
+    5398:	00000013          	nop
+    539c:	00000013          	nop
+    53a0:	00000013          	nop
+    53a4:	00000013          	nop
+    53a8:	00000013          	nop
+    53ac:	00000013          	nop
+    53b0:	00000013          	nop
+    53b4:	00000013          	nop
+    53b8:	00000013          	nop
+    53bc:	00000013          	nop
+    53c0:	00000013          	nop
+    53c4:	00000013          	nop
+    53c8:	00000013          	nop
+    53cc:	00000013          	nop
+    53d0:	00000013          	nop
+    53d4:	00000013          	nop
+    53d8:	00000013          	nop
+    53dc:	00000013          	nop
+    53e0:	00000013          	nop
+    53e4:	00000013          	nop
+    53e8:	00000013          	nop
+    53ec:	00000013          	nop
+    53f0:	00000013          	nop
+    53f4:	00000013          	nop
+    53f8:	00000013          	nop
+    53fc:	00000013          	nop
+    5400:	00000013          	nop
+    5404:	00000013          	nop
+    5408:	00000013          	nop
+    540c:	00000013          	nop
+    5410:	00000013          	nop
+    5414:	00000013          	nop
+    5418:	00000013          	nop
+    541c:	00000013          	nop
+    5420:	00000013          	nop
+    5424:	00000013          	nop
+    5428:	00000013          	nop
+    542c:	00000013          	nop
+    5430:	00000013          	nop
+    5434:	00000013          	nop
+    5438:	00000013          	nop
+    543c:	00000013          	nop
+    5440:	00000013          	nop
+    5444:	00000013          	nop
+    5448:	00000013          	nop
+    544c:	00000013          	nop
+    5450:	00000013          	nop
+    5454:	00000013          	nop
+    5458:	00000013          	nop
+    545c:	00000013          	nop
+    5460:	00000013          	nop
+    5464:	00000013          	nop
+    5468:	00000013          	nop
+    546c:	00000013          	nop
+    5470:	00000013          	nop
+    5474:	00000013          	nop
+    5478:	00000013          	nop
+    547c:	00000013          	nop
+    5480:	00000013          	nop
+    5484:	00000013          	nop
+    5488:	00000013          	nop
+    548c:	00000013          	nop
+    5490:	00000013          	nop
+    5494:	00000013          	nop
+    5498:	00000013          	nop
+    549c:	00000013          	nop
+    54a0:	00000013          	nop
+    54a4:	00000013          	nop
+    54a8:	00000013          	nop
+    54ac:	00000013          	nop
+    54b0:	00000013          	nop
+    54b4:	00000013          	nop
+    54b8:	00000013          	nop
+    54bc:	00000013          	nop
+    54c0:	00000013          	nop
+    54c4:	00000013          	nop
+    54c8:	00000013          	nop
+    54cc:	00000013          	nop
+    54d0:	00000013          	nop
+    54d4:	00000013          	nop
+    54d8:	00000013          	nop
+    54dc:	00000013          	nop
+    54e0:	00000013          	nop
+    54e4:	00000013          	nop
+    54e8:	00000013          	nop
+    54ec:	00000013          	nop
+    54f0:	00000013          	nop
+    54f4:	00000013          	nop
+    54f8:	00000013          	nop
+    54fc:	00000013          	nop
+    5500:	00000013          	nop
+    5504:	00000013          	nop
+    5508:	00000013          	nop
+    550c:	00000013          	nop
+    5510:	00000013          	nop
+    5514:	00000013          	nop
+    5518:	00000013          	nop
+    551c:	00000013          	nop
+    5520:	00000013          	nop
+    5524:	00000013          	nop
+    5528:	00000013          	nop
+    552c:	00000013          	nop
+    5530:	00000013          	nop
+    5534:	00000013          	nop
+    5538:	00000013          	nop
+    553c:	00000013          	nop
+    5540:	00000013          	nop
+    5544:	00000013          	nop
+    5548:	00000013          	nop
+    554c:	00000013          	nop
+    5550:	00000013          	nop
+    5554:	00000013          	nop
+    5558:	00000013          	nop
+    555c:	00000013          	nop
+    5560:	00000013          	nop
+    5564:	00000013          	nop
+    5568:	00000013          	nop
+    556c:	00000013          	nop
+    5570:	00000013          	nop
+    5574:	00000013          	nop
+    5578:	00000013          	nop
+    557c:	00000013          	nop
+    5580:	00000013          	nop
+    5584:	00000013          	nop
+    5588:	00000013          	nop
+    558c:	00000013          	nop
+    5590:	00000013          	nop
+    5594:	00000013          	nop
+    5598:	00000013          	nop
+    559c:	00000013          	nop
+    55a0:	00000013          	nop
+    55a4:	00000013          	nop
+    55a8:	00000013          	nop
+    55ac:	00000013          	nop
+    55b0:	00000013          	nop
+    55b4:	00000013          	nop
+    55b8:	00000013          	nop
+    55bc:	00000013          	nop
+    55c0:	00000013          	nop
+    55c4:	00000013          	nop
+    55c8:	00000013          	nop
+    55cc:	00000013          	nop
+    55d0:	00000013          	nop
+    55d4:	00000013          	nop
+    55d8:	00000013          	nop
+    55dc:	00000013          	nop
+    55e0:	00000013          	nop
+    55e4:	00000013          	nop
+    55e8:	00000013          	nop
+    55ec:	00000013          	nop
+    55f0:	00000013          	nop
+    55f4:	00000013          	nop
+    55f8:	00000013          	nop
+    55fc:	00000013          	nop
+    5600:	00000013          	nop
+    5604:	00000013          	nop
+    5608:	00000013          	nop
+    560c:	00000013          	nop
+    5610:	00000013          	nop
+    5614:	00000013          	nop
+    5618:	00000013          	nop
+    561c:	00000013          	nop
+    5620:	00000013          	nop
+    5624:	00000013          	nop
+    5628:	00000013          	nop
+    562c:	00000013          	nop
+    5630:	00000013          	nop
+    5634:	00000013          	nop
+    5638:	00000013          	nop
+    563c:	00000013          	nop
+    5640:	00000013          	nop
+    5644:	00000013          	nop
+    5648:	00000013          	nop
+    564c:	00000013          	nop
+    5650:	00000013          	nop
+    5654:	00000013          	nop
+    5658:	00000013          	nop
+    565c:	00000013          	nop
+    5660:	00000013          	nop
+    5664:	00000013          	nop
+    5668:	00000013          	nop
+    566c:	00000013          	nop
+    5670:	00000013          	nop
+    5674:	00000013          	nop
+    5678:	00000013          	nop
+    567c:	00000013          	nop
+    5680:	00000013          	nop
+    5684:	00000013          	nop
+    5688:	00000013          	nop
+    568c:	00000013          	nop
+    5690:	00000013          	nop
+    5694:	00000013          	nop
+    5698:	00000013          	nop
+    569c:	00000013          	nop
+    56a0:	00000013          	nop
+    56a4:	00000013          	nop
+    56a8:	00000013          	nop
+    56ac:	00000013          	nop
+    56b0:	00000013          	nop
+    56b4:	00000013          	nop
+    56b8:	00000013          	nop
+    56bc:	00000013          	nop
+    56c0:	00000013          	nop
+    56c4:	00000013          	nop
+    56c8:	00000013          	nop
+    56cc:	00000013          	nop
+    56d0:	00000013          	nop
+    56d4:	00000013          	nop
+    56d8:	00000013          	nop
+    56dc:	00000013          	nop
+    56e0:	00000013          	nop
+    56e4:	00000013          	nop
+    56e8:	00000013          	nop
+    56ec:	00000013          	nop
+    56f0:	00000013          	nop
+    56f4:	00000013          	nop
+    56f8:	00000013          	nop
+    56fc:	00000013          	nop
+    5700:	00000013          	nop
+    5704:	00000013          	nop
+    5708:	00000013          	nop
+    570c:	00000013          	nop
+    5710:	00000013          	nop
+    5714:	00000013          	nop
+    5718:	00000013          	nop
+    571c:	00000013          	nop
+    5720:	00000013          	nop
+    5724:	00000013          	nop
+    5728:	00000013          	nop
+    572c:	00000013          	nop
+    5730:	00000013          	nop
+    5734:	00000013          	nop
+    5738:	00000013          	nop
+    573c:	00000013          	nop
+    5740:	00000013          	nop
+    5744:	00000013          	nop
+    5748:	00000013          	nop
+    574c:	00000013          	nop
+    5750:	00000013          	nop
+    5754:	00000013          	nop
+    5758:	00000013          	nop
+    575c:	00000013          	nop
+    5760:	00000013          	nop
+    5764:	00000013          	nop
+    5768:	00000013          	nop
+    576c:	00000013          	nop
+    5770:	00000013          	nop
+    5774:	00000013          	nop
+    5778:	00000013          	nop
+    577c:	00000013          	nop
+    5780:	00000013          	nop
+    5784:	00000013          	nop
+    5788:	00000013          	nop
+    578c:	00000013          	nop
+    5790:	00000013          	nop
+    5794:	00000013          	nop
+    5798:	00000013          	nop
+    579c:	00000013          	nop
+    57a0:	00000013          	nop
+    57a4:	00000013          	nop
+    57a8:	00000013          	nop
+    57ac:	00000013          	nop
+    57b0:	00000013          	nop
+    57b4:	00000013          	nop
+    57b8:	00000013          	nop
+    57bc:	00000013          	nop
+    57c0:	00000013          	nop
+    57c4:	00000013          	nop
+    57c8:	00000013          	nop
+    57cc:	00000013          	nop
+    57d0:	00000013          	nop
+    57d4:	00000013          	nop
+    57d8:	00000013          	nop
+    57dc:	00000013          	nop
+    57e0:	00000013          	nop
+    57e4:	00000013          	nop
+    57e8:	00000013          	nop
+    57ec:	00000013          	nop
+    57f0:	00000013          	nop
+    57f4:	00000013          	nop
+    57f8:	00000013          	nop
+    57fc:	00000013          	nop
+    5800:	00000013          	nop
+    5804:	00000013          	nop
+    5808:	00000013          	nop
+    580c:	00000013          	nop
+    5810:	00000013          	nop
+    5814:	00000013          	nop
+    5818:	00000013          	nop
+    581c:	00000013          	nop
+    5820:	00000013          	nop
+    5824:	00000013          	nop
+    5828:	00000013          	nop
+    582c:	00000013          	nop
+    5830:	00000013          	nop
+    5834:	00000013          	nop
+    5838:	00000013          	nop
+    583c:	00000013          	nop
+    5840:	00000013          	nop
+    5844:	00000013          	nop
+    5848:	00000013          	nop
+    584c:	00000013          	nop
+    5850:	00000013          	nop
+    5854:	00000013          	nop
+    5858:	00000013          	nop
+    585c:	00000013          	nop
+    5860:	00000013          	nop
+    5864:	00000013          	nop
+    5868:	00000013          	nop
+    586c:	00000013          	nop
+    5870:	00000013          	nop
+    5874:	00000013          	nop
+    5878:	00000013          	nop
+    587c:	00000013          	nop
+    5880:	00000013          	nop
+    5884:	00000013          	nop
+    5888:	00000013          	nop
+    588c:	00000013          	nop
+    5890:	00000013          	nop
+    5894:	00000013          	nop
+    5898:	00000013          	nop
+    589c:	00000013          	nop
+    58a0:	00000013          	nop
+    58a4:	00000013          	nop
+    58a8:	00000013          	nop
+    58ac:	00000013          	nop
+    58b0:	00000013          	nop
+    58b4:	00000013          	nop
+    58b8:	00000013          	nop
+    58bc:	00000013          	nop
+    58c0:	00000013          	nop
+    58c4:	00000013          	nop
+    58c8:	00000013          	nop
+    58cc:	00000013          	nop
+    58d0:	00000013          	nop
+    58d4:	00000013          	nop
+    58d8:	00000013          	nop
+    58dc:	00000013          	nop
+    58e0:	00000013          	nop
+    58e4:	00000013          	nop
+    58e8:	00000013          	nop
+    58ec:	00000013          	nop
+    58f0:	00000013          	nop
+    58f4:	00000013          	nop
+    58f8:	00000013          	nop
+    58fc:	00000013          	nop
+    5900:	00000013          	nop
+    5904:	00000013          	nop
+    5908:	00000013          	nop
+    590c:	00000013          	nop
+    5910:	00000013          	nop
+    5914:	00000013          	nop
+    5918:	00000013          	nop
+    591c:	00000013          	nop
+    5920:	00000013          	nop
+    5924:	00000013          	nop
+    5928:	00000013          	nop
+    592c:	00000013          	nop
+    5930:	00000013          	nop
+    5934:	00000013          	nop
+    5938:	00000013          	nop
+    593c:	00000013          	nop
+    5940:	00000013          	nop
+    5944:	00000013          	nop
+    5948:	00000013          	nop
+    594c:	00000013          	nop
+    5950:	00000013          	nop
+    5954:	00000013          	nop
+    5958:	00000013          	nop
+    595c:	00000013          	nop
+    5960:	00000013          	nop
+    5964:	00000013          	nop
+    5968:	00000013          	nop
+    596c:	00000013          	nop
+    5970:	00000013          	nop
+    5974:	00000013          	nop
+    5978:	00000013          	nop
+    597c:	00000013          	nop
+    5980:	00000013          	nop
+    5984:	00000013          	nop
+    5988:	00000013          	nop
+    598c:	00000013          	nop
+    5990:	00000013          	nop
+    5994:	00000013          	nop
+    5998:	00000013          	nop
+    599c:	00000013          	nop
+    59a0:	00000013          	nop
+    59a4:	00000013          	nop
+    59a8:	00000013          	nop
+    59ac:	00000013          	nop
+    59b0:	00000013          	nop
+    59b4:	00000013          	nop
+    59b8:	00000013          	nop
+    59bc:	00000013          	nop
+    59c0:	00000013          	nop
+    59c4:	00000013          	nop
+    59c8:	00000013          	nop
+    59cc:	00000013          	nop
+    59d0:	00000013          	nop
+    59d4:	00000013          	nop
+    59d8:	00000013          	nop
+    59dc:	00000013          	nop
+    59e0:	00000013          	nop
+    59e4:	00000013          	nop
+    59e8:	00000013          	nop
+    59ec:	00000013          	nop
+    59f0:	00000013          	nop
+    59f4:	00000013          	nop
+    59f8:	00000013          	nop
+    59fc:	00000013          	nop
+    5a00:	00000013          	nop
+    5a04:	00000013          	nop
+    5a08:	00000013          	nop
+    5a0c:	00000013          	nop
+    5a10:	00000013          	nop
+    5a14:	00000013          	nop
+    5a18:	00000013          	nop
+    5a1c:	00000013          	nop
+    5a20:	00000013          	nop
+    5a24:	00000013          	nop
+    5a28:	00000013          	nop
+    5a2c:	00000013          	nop
+    5a30:	00000013          	nop
+    5a34:	00000013          	nop
+    5a38:	00000013          	nop
+    5a3c:	00000013          	nop
+    5a40:	00000013          	nop
+    5a44:	00000013          	nop
+    5a48:	00000013          	nop
+    5a4c:	00000013          	nop
+    5a50:	00000013          	nop
+    5a54:	00000013          	nop
+    5a58:	00000013          	nop
+    5a5c:	00000013          	nop
+    5a60:	00000013          	nop
+    5a64:	00000013          	nop
+    5a68:	00000013          	nop
+    5a6c:	00000013          	nop
+    5a70:	00000013          	nop
+    5a74:	00000013          	nop
+    5a78:	00000013          	nop
+    5a7c:	00000013          	nop
+    5a80:	00000013          	nop
+    5a84:	00000013          	nop
+    5a88:	00000013          	nop
+    5a8c:	00000013          	nop
+    5a90:	00000013          	nop
+    5a94:	00000013          	nop
+    5a98:	00000013          	nop
+    5a9c:	00000013          	nop
+    5aa0:	00000013          	nop
+    5aa4:	00000013          	nop
+    5aa8:	00000013          	nop
+    5aac:	00000013          	nop
+    5ab0:	00000013          	nop
+    5ab4:	00000013          	nop
+    5ab8:	00000013          	nop
+    5abc:	00000013          	nop
+    5ac0:	00000013          	nop
+    5ac4:	00000013          	nop
+    5ac8:	00000013          	nop
+    5acc:	00000013          	nop
+    5ad0:	00000013          	nop
+    5ad4:	00000013          	nop
+    5ad8:	00000013          	nop
+    5adc:	00000013          	nop
+    5ae0:	00000013          	nop
+    5ae4:	00000013          	nop
+    5ae8:	00000013          	nop
+    5aec:	00000013          	nop
+    5af0:	00000013          	nop
+    5af4:	00000013          	nop
+    5af8:	00000013          	nop
+    5afc:	00000013          	nop
+    5b00:	00000013          	nop
+    5b04:	00000013          	nop
+    5b08:	00000013          	nop
+    5b0c:	00000013          	nop
+    5b10:	00000013          	nop
+    5b14:	00000013          	nop
+    5b18:	00000013          	nop
+    5b1c:	00000013          	nop
+    5b20:	00000013          	nop
+    5b24:	00000013          	nop
+    5b28:	00000013          	nop
+    5b2c:	00000013          	nop
+    5b30:	00000013          	nop
+    5b34:	00000013          	nop
+    5b38:	00000013          	nop
+    5b3c:	00000013          	nop
+    5b40:	00000013          	nop
+    5b44:	00000013          	nop
+    5b48:	00000013          	nop
+    5b4c:	00000013          	nop
+    5b50:	00000013          	nop
+    5b54:	00000013          	nop
+    5b58:	00000013          	nop
+    5b5c:	00000013          	nop
+    5b60:	00000013          	nop
+    5b64:	00000013          	nop
+    5b68:	00000013          	nop
+    5b6c:	00000013          	nop
+    5b70:	00000013          	nop
+    5b74:	00000013          	nop
+    5b78:	00000013          	nop
+    5b7c:	00000013          	nop
+    5b80:	00000013          	nop
+    5b84:	00000013          	nop
+    5b88:	00000013          	nop
+    5b8c:	00000013          	nop
+    5b90:	00000013          	nop
+    5b94:	00000013          	nop
+    5b98:	00000013          	nop
+    5b9c:	00000013          	nop
+    5ba0:	00000013          	nop
+    5ba4:	00000013          	nop
+    5ba8:	00000013          	nop
+    5bac:	00000013          	nop
+    5bb0:	00000013          	nop
+    5bb4:	00000013          	nop
+    5bb8:	00000013          	nop
+    5bbc:	00000013          	nop
+    5bc0:	00000013          	nop
+    5bc4:	00000013          	nop
+    5bc8:	00000013          	nop
+    5bcc:	00000013          	nop
+    5bd0:	00000013          	nop
+    5bd4:	00000013          	nop
+    5bd8:	00000013          	nop
+    5bdc:	00000013          	nop
+    5be0:	00000013          	nop
+    5be4:	00000013          	nop
+    5be8:	00000013          	nop
+    5bec:	00000013          	nop
+    5bf0:	00000013          	nop
+    5bf4:	00000013          	nop
+    5bf8:	00000013          	nop
+    5bfc:	00000013          	nop
+    5c00:	00000013          	nop
+    5c04:	00000013          	nop
+    5c08:	00000013          	nop
+    5c0c:	00000013          	nop
+    5c10:	00000013          	nop
+    5c14:	00000013          	nop
+    5c18:	00000013          	nop
+    5c1c:	00000013          	nop
+    5c20:	00000013          	nop
+    5c24:	00000013          	nop
+    5c28:	00000013          	nop
+    5c2c:	00000013          	nop
+    5c30:	00000013          	nop
+    5c34:	00000013          	nop
+    5c38:	00000013          	nop
+    5c3c:	00000013          	nop
+    5c40:	00000013          	nop
+    5c44:	00000013          	nop
+    5c48:	00000013          	nop
+    5c4c:	00000013          	nop
+    5c50:	00000013          	nop
+    5c54:	00000013          	nop
+    5c58:	00000013          	nop
+    5c5c:	00000013          	nop
+    5c60:	00000013          	nop
+    5c64:	00000013          	nop
+    5c68:	00000013          	nop
+    5c6c:	00000013          	nop
+    5c70:	00000013          	nop
+    5c74:	00000013          	nop
+    5c78:	00000013          	nop
+    5c7c:	00000013          	nop
+    5c80:	00000013          	nop
+    5c84:	00000013          	nop
+    5c88:	00000013          	nop
+    5c8c:	00000013          	nop
+    5c90:	00000013          	nop
+    5c94:	00000013          	nop
+    5c98:	00000013          	nop
+    5c9c:	00000013          	nop
+    5ca0:	00000013          	nop
+    5ca4:	00000013          	nop
+    5ca8:	00000013          	nop
+    5cac:	00000013          	nop
+    5cb0:	00000013          	nop
+    5cb4:	00000013          	nop
+    5cb8:	00000013          	nop
+    5cbc:	00000013          	nop
+    5cc0:	00000013          	nop
+    5cc4:	00000013          	nop
+    5cc8:	00000013          	nop
+    5ccc:	00000013          	nop
+    5cd0:	00000013          	nop
+    5cd4:	00000013          	nop
+    5cd8:	00000013          	nop
+    5cdc:	00000013          	nop
+    5ce0:	00000013          	nop
+    5ce4:	00000013          	nop
+    5ce8:	00000013          	nop
+    5cec:	00000013          	nop
+    5cf0:	00000013          	nop
+    5cf4:	00000013          	nop
+    5cf8:	00000013          	nop
+    5cfc:	00000013          	nop
+    5d00:	00000013          	nop
+    5d04:	00000013          	nop
+    5d08:	00000013          	nop
+    5d0c:	00000013          	nop
+    5d10:	00000013          	nop
+    5d14:	00000013          	nop
+    5d18:	00000013          	nop
+    5d1c:	00000013          	nop
+    5d20:	00000013          	nop
+    5d24:	00000013          	nop
+    5d28:	00000013          	nop
+    5d2c:	00000013          	nop
+    5d30:	00000013          	nop
+    5d34:	00000013          	nop
+    5d38:	00000013          	nop
+    5d3c:	00000013          	nop
+    5d40:	00000013          	nop
+    5d44:	00000013          	nop
+    5d48:	00000013          	nop
+    5d4c:	00000013          	nop
+    5d50:	00000013          	nop
+    5d54:	00000013          	nop
+    5d58:	00000013          	nop
+    5d5c:	00000013          	nop
+    5d60:	00000013          	nop
+    5d64:	00000013          	nop
+    5d68:	00000013          	nop
+    5d6c:	00000013          	nop
+    5d70:	00000013          	nop
+    5d74:	00000013          	nop
+    5d78:	00000013          	nop
+    5d7c:	00000013          	nop
+    5d80:	00000013          	nop
+    5d84:	00000013          	nop
+    5d88:	00000013          	nop
+    5d8c:	00000013          	nop
+    5d90:	00000013          	nop
+    5d94:	00000013          	nop
+    5d98:	00000013          	nop
+    5d9c:	00000013          	nop
+    5da0:	00000013          	nop
+    5da4:	00000013          	nop
+    5da8:	00000013          	nop
+    5dac:	00000013          	nop
+    5db0:	00000013          	nop
+    5db4:	00000013          	nop
+    5db8:	00000013          	nop
+    5dbc:	00000013          	nop
+    5dc0:	00000013          	nop
+    5dc4:	00000013          	nop
+    5dc8:	00000013          	nop
+    5dcc:	00000013          	nop
+    5dd0:	00000013          	nop
+    5dd4:	00000013          	nop
+    5dd8:	00000013          	nop
+    5ddc:	00000013          	nop
+    5de0:	00000013          	nop
+    5de4:	00000013          	nop
+    5de8:	00000013          	nop
+    5dec:	00000013          	nop
+    5df0:	00000013          	nop
+    5df4:	00000013          	nop
+    5df8:	00000013          	nop
+    5dfc:	00000013          	nop
+    5e00:	00000013          	nop
+    5e04:	00000013          	nop
+    5e08:	00000013          	nop
+    5e0c:	00000013          	nop
+    5e10:	00000013          	nop
+    5e14:	00000013          	nop
+    5e18:	00000013          	nop
+    5e1c:	00000013          	nop
+    5e20:	00000013          	nop
+    5e24:	00000013          	nop
+    5e28:	00000013          	nop
+    5e2c:	00000013          	nop
+    5e30:	00000013          	nop
+    5e34:	00000013          	nop
+    5e38:	00000013          	nop
+    5e3c:	00000013          	nop
+    5e40:	00000013          	nop
+    5e44:	00000013          	nop
+    5e48:	00000013          	nop
+    5e4c:	00000013          	nop
+    5e50:	00000013          	nop
+    5e54:	00000013          	nop
+    5e58:	00000013          	nop
+    5e5c:	00000013          	nop
+    5e60:	00000013          	nop
+    5e64:	00000013          	nop
+    5e68:	00000013          	nop
+    5e6c:	00000013          	nop
+    5e70:	00000013          	nop
+    5e74:	00000013          	nop
+    5e78:	00000013          	nop
+    5e7c:	00000013          	nop
+    5e80:	00000013          	nop
+    5e84:	00000013          	nop
+    5e88:	00000013          	nop
+    5e8c:	00000013          	nop
+    5e90:	00000013          	nop
+    5e94:	00000013          	nop
+    5e98:	00000013          	nop
+    5e9c:	00000013          	nop
+    5ea0:	00000013          	nop
+    5ea4:	00000013          	nop
+    5ea8:	00000013          	nop
+    5eac:	00000013          	nop
+    5eb0:	00000013          	nop
+    5eb4:	00000013          	nop
+    5eb8:	00000013          	nop
+    5ebc:	00000013          	nop
+    5ec0:	00000013          	nop
+    5ec4:	00000013          	nop
+    5ec8:	00000013          	nop
+    5ecc:	00000013          	nop
+    5ed0:	00000013          	nop
+    5ed4:	00000013          	nop
+    5ed8:	00000013          	nop
+    5edc:	00000013          	nop
+    5ee0:	00000013          	nop
+    5ee4:	00000013          	nop
+    5ee8:	00000013          	nop
+    5eec:	00000013          	nop
+    5ef0:	00000013          	nop
+    5ef4:	00000013          	nop
+    5ef8:	00000013          	nop
+    5efc:	00000013          	nop
+    5f00:	00000013          	nop
+    5f04:	00000013          	nop
+    5f08:	00000013          	nop
+    5f0c:	00000013          	nop
+    5f10:	00000013          	nop
+    5f14:	00000013          	nop
+    5f18:	00000013          	nop
+    5f1c:	00000013          	nop
+    5f20:	00000013          	nop
+    5f24:	00000013          	nop
+    5f28:	00000013          	nop
+    5f2c:	00000013          	nop
+    5f30:	00000013          	nop
+    5f34:	00000013          	nop
+    5f38:	00000013          	nop
+    5f3c:	00000013          	nop
+    5f40:	00000013          	nop
+    5f44:	00000013          	nop
+    5f48:	00000013          	nop
+    5f4c:	00000013          	nop
+    5f50:	00000013          	nop
+    5f54:	00000013          	nop
+    5f58:	00000013          	nop
+    5f5c:	00000013          	nop
+    5f60:	00000013          	nop
+    5f64:	00000013          	nop
+    5f68:	00000013          	nop
+    5f6c:	00000013          	nop
+    5f70:	00000013          	nop
+    5f74:	00000013          	nop
+    5f78:	00000013          	nop
+    5f7c:	00000013          	nop
+    5f80:	00000013          	nop
+    5f84:	00000013          	nop
+    5f88:	00000013          	nop
+    5f8c:	00000013          	nop
+    5f90:	00000013          	nop
+    5f94:	00000013          	nop
+    5f98:	00000013          	nop
+    5f9c:	00000013          	nop
+    5fa0:	00000013          	nop
+    5fa4:	00000013          	nop
+    5fa8:	00000013          	nop
+    5fac:	00000013          	nop
+    5fb0:	00000013          	nop
+    5fb4:	00000013          	nop
+    5fb8:	00000013          	nop
+    5fbc:	00000013          	nop
+    5fc0:	00000013          	nop
+    5fc4:	00000013          	nop
+    5fc8:	00000013          	nop
+    5fcc:	00000013          	nop
+    5fd0:	00000013          	nop
+    5fd4:	00000013          	nop
+    5fd8:	00000013          	nop
+    5fdc:	00000013          	nop
+    5fe0:	00000013          	nop
+    5fe4:	00000013          	nop
+    5fe8:	00000013          	nop
+    5fec:	00000013          	nop
+    5ff0:	00000013          	nop
+    5ff4:	00000013          	nop
+    5ff8:	00000013          	nop
+    5ffc:	00000013          	nop
+    6000:	00000013          	nop
+    6004:	00000013          	nop
+    6008:	00000013          	nop
+    600c:	00000013          	nop
+    6010:	00000013          	nop
+    6014:	00000013          	nop
+    6018:	00000013          	nop
+    601c:	00000013          	nop
+    6020:	00000013          	nop
+    6024:	00000013          	nop
+    6028:	00000013          	nop
+    602c:	00000013          	nop
+    6030:	00000013          	nop
+    6034:	00000013          	nop
+    6038:	00000013          	nop
+    603c:	00000013          	nop
+    6040:	00000013          	nop
+    6044:	00000013          	nop
+    6048:	00000013          	nop
+    604c:	00000013          	nop
+    6050:	00000013          	nop
+    6054:	00000013          	nop
+    6058:	00000013          	nop
+    605c:	00000013          	nop
+    6060:	00000013          	nop
+    6064:	00000013          	nop
+    6068:	00000013          	nop
+    606c:	00000013          	nop
+    6070:	00000013          	nop
+    6074:	00000013          	nop
+    6078:	00000013          	nop
+    607c:	00000013          	nop
+    6080:	00000013          	nop
+    6084:	00000013          	nop
+    6088:	00000013          	nop
+    608c:	00000013          	nop
+    6090:	00000013          	nop
+    6094:	00000013          	nop
+    6098:	00000013          	nop
+    609c:	00000013          	nop
+    60a0:	00000013          	nop
+    60a4:	00000013          	nop
+    60a8:	00000013          	nop
+    60ac:	00000013          	nop
+    60b0:	00000013          	nop
+    60b4:	00000013          	nop
+    60b8:	00000013          	nop
+    60bc:	00000013          	nop
+    60c0:	00000013          	nop
+    60c4:	00000013          	nop
+    60c8:	00000013          	nop
+    60cc:	00000013          	nop
+    60d0:	00000013          	nop
+    60d4:	00000013          	nop
+    60d8:	00000013          	nop
+    60dc:	00000013          	nop
+    60e0:	00000013          	nop
+    60e4:	00000013          	nop
+    60e8:	00000013          	nop
+    60ec:	00000013          	nop
+    60f0:	00000013          	nop
+    60f4:	00000013          	nop
+    60f8:	00000013          	nop
+    60fc:	00000013          	nop
+    6100:	00000013          	nop
+    6104:	00000013          	nop
+    6108:	00000013          	nop
+    610c:	00000013          	nop
+    6110:	00000013          	nop
+    6114:	00000013          	nop
+    6118:	00000013          	nop
+    611c:	00000013          	nop
+    6120:	00000013          	nop
+    6124:	00000013          	nop
+    6128:	00000013          	nop
+    612c:	00000013          	nop
+    6130:	00000013          	nop
+    6134:	00000013          	nop
+    6138:	00000013          	nop
+    613c:	00000013          	nop
+    6140:	00000013          	nop
+    6144:	00000013          	nop
+    6148:	00000013          	nop
+    614c:	00000013          	nop
+    6150:	00000013          	nop
+    6154:	00000013          	nop
+    6158:	00000013          	nop
+    615c:	00000013          	nop
+    6160:	00000013          	nop
+    6164:	00000013          	nop
+    6168:	00000013          	nop
+    616c:	00000013          	nop
+    6170:	00000013          	nop
+    6174:	00000013          	nop
+    6178:	00000013          	nop
+    617c:	00000013          	nop
+    6180:	00000013          	nop
+    6184:	00000013          	nop
+    6188:	00000013          	nop
+    618c:	00000013          	nop
+    6190:	00000013          	nop
+    6194:	00000013          	nop
+    6198:	00000013          	nop
+    619c:	00000013          	nop
+    61a0:	00000013          	nop
+    61a4:	00000013          	nop
+    61a8:	00000013          	nop
+    61ac:	00000013          	nop
+    61b0:	00000013          	nop
+    61b4:	00000013          	nop
+    61b8:	00000013          	nop
+    61bc:	00000013          	nop
+    61c0:	00000013          	nop
+    61c4:	00000013          	nop
+    61c8:	00000013          	nop
+    61cc:	00000013          	nop
+    61d0:	00000013          	nop
+    61d4:	00000013          	nop
+    61d8:	00000013          	nop
+    61dc:	00000013          	nop
+    61e0:	00000013          	nop
+    61e4:	00000013          	nop
+    61e8:	00000013          	nop
+    61ec:	00000013          	nop
+    61f0:	00000013          	nop
+    61f4:	00000013          	nop
+    61f8:	00000013          	nop
+    61fc:	00000013          	nop
+    6200:	00000013          	nop
+    6204:	00000013          	nop
+    6208:	00000013          	nop
+    620c:	00000013          	nop
+    6210:	00000013          	nop
+    6214:	00000013          	nop
+    6218:	00000013          	nop
+    621c:	00000013          	nop
+    6220:	00000013          	nop
+    6224:	00000013          	nop
+    6228:	00000013          	nop
+    622c:	00000013          	nop
+    6230:	00000013          	nop
+    6234:	00000013          	nop
+    6238:	00000013          	nop
+    623c:	00000013          	nop
+    6240:	00000013          	nop
+    6244:	00000013          	nop
+    6248:	00000013          	nop
+    624c:	00000013          	nop
+    6250:	00000013          	nop
+    6254:	00000013          	nop
+    6258:	00000013          	nop
+    625c:	00000013          	nop
+    6260:	00000013          	nop
+    6264:	00000013          	nop
+    6268:	00000013          	nop
+    626c:	00000013          	nop
+    6270:	00000013          	nop
+    6274:	00000013          	nop
+    6278:	00000013          	nop
+    627c:	00000013          	nop
+    6280:	00000013          	nop
+    6284:	00000013          	nop
+    6288:	00000013          	nop
+    628c:	00000013          	nop
+    6290:	00000013          	nop
+    6294:	00000013          	nop
+    6298:	00000013          	nop
+    629c:	00000013          	nop
+    62a0:	00000013          	nop
+    62a4:	00000013          	nop
+    62a8:	00000013          	nop
+    62ac:	00000013          	nop
+    62b0:	00000013          	nop
+    62b4:	00000013          	nop
+    62b8:	00000013          	nop
+    62bc:	00000013          	nop
+    62c0:	00000013          	nop
+    62c4:	00000013          	nop
+    62c8:	00000013          	nop
+    62cc:	00000013          	nop
+    62d0:	00000013          	nop
+    62d4:	00000013          	nop
+    62d8:	00000013          	nop
+    62dc:	00000013          	nop
+    62e0:	00000013          	nop
+    62e4:	00000013          	nop
+    62e8:	00000013          	nop
+    62ec:	00000013          	nop
+    62f0:	00000013          	nop
+    62f4:	00000013          	nop
+    62f8:	00000013          	nop
+    62fc:	00000013          	nop
+    6300:	00000013          	nop
+    6304:	00000013          	nop
+    6308:	00000013          	nop
+    630c:	00000013          	nop
+    6310:	00000013          	nop
+    6314:	00000013          	nop
+    6318:	00000013          	nop
+    631c:	00000013          	nop
+    6320:	00000013          	nop
+    6324:	00000013          	nop
+    6328:	00000013          	nop
+    632c:	00000013          	nop
+    6330:	00000013          	nop
+    6334:	00000013          	nop
+    6338:	00000013          	nop
+    633c:	00000013          	nop
+    6340:	00000013          	nop
+    6344:	00000013          	nop
+    6348:	00000013          	nop
+    634c:	00000013          	nop
+    6350:	00000013          	nop
+    6354:	00000013          	nop
+    6358:	00000013          	nop
+    635c:	00000013          	nop
+    6360:	00000013          	nop
+    6364:	00000013          	nop
+    6368:	00000013          	nop
+    636c:	00000013          	nop
+    6370:	00000013          	nop
+    6374:	00000013          	nop
+    6378:	00000013          	nop
+    637c:	00000013          	nop
+    6380:	00000013          	nop
+    6384:	00000013          	nop
+    6388:	00000013          	nop
+    638c:	00000013          	nop
+    6390:	00000013          	nop
+    6394:	00000013          	nop
+    6398:	00000013          	nop
+    639c:	00000013          	nop
+    63a0:	00000013          	nop
+    63a4:	00000013          	nop
+    63a8:	00000013          	nop
+    63ac:	00000013          	nop
+    63b0:	00000013          	nop
+    63b4:	00000013          	nop
+    63b8:	00000013          	nop
+    63bc:	00000013          	nop
+    63c0:	00000013          	nop
+    63c4:	00000013          	nop
+    63c8:	00000013          	nop
+    63cc:	00000013          	nop
+    63d0:	00000013          	nop
+    63d4:	00000013          	nop
+    63d8:	00000013          	nop
+    63dc:	00000013          	nop
+    63e0:	00000013          	nop
+    63e4:	00000013          	nop
+    63e8:	00000013          	nop
+    63ec:	00000013          	nop
+    63f0:	00000013          	nop
+    63f4:	00000013          	nop
+    63f8:	00000013          	nop
+    63fc:	00000013          	nop
+    6400:	00000013          	nop
+    6404:	00000013          	nop
+    6408:	00000013          	nop
+    640c:	00000013          	nop
+    6410:	00000013          	nop
+    6414:	00000013          	nop
+    6418:	00000013          	nop
+    641c:	00000013          	nop
+    6420:	00000013          	nop
+    6424:	00000013          	nop
+    6428:	00000013          	nop
+    642c:	00000013          	nop
+    6430:	00000013          	nop
+    6434:	00000013          	nop
+    6438:	00000013          	nop
+    643c:	00000013          	nop
+    6440:	00000013          	nop
+    6444:	00000013          	nop
+    6448:	00000013          	nop
+    644c:	00000013          	nop
+    6450:	00000013          	nop
+    6454:	00000013          	nop
+    6458:	00000013          	nop
+    645c:	00000013          	nop
+    6460:	00000013          	nop
+    6464:	00000013          	nop
+    6468:	00000013          	nop
+    646c:	00000013          	nop
+    6470:	00000013          	nop
+    6474:	00000013          	nop
+    6478:	00000013          	nop
+    647c:	00000013          	nop
+    6480:	00000013          	nop
+    6484:	00000013          	nop
+    6488:	00000013          	nop
+    648c:	00000013          	nop
+    6490:	00000013          	nop
+    6494:	00000013          	nop
+    6498:	00000013          	nop
+    649c:	00000013          	nop
+    64a0:	00000013          	nop
+    64a4:	00000013          	nop
+    64a8:	00000013          	nop
+    64ac:	00000013          	nop
+    64b0:	00000013          	nop
+    64b4:	00000013          	nop
+    64b8:	00000013          	nop
+    64bc:	00000013          	nop
+    64c0:	00000013          	nop
+    64c4:	00000013          	nop
+    64c8:	00000013          	nop
+    64cc:	00000013          	nop
+    64d0:	00000013          	nop
+    64d4:	00000013          	nop
+    64d8:	00000013          	nop
+    64dc:	00000013          	nop
+    64e0:	00000013          	nop
+    64e4:	00000013          	nop
+    64e8:	00000013          	nop
+    64ec:	00000013          	nop
+    64f0:	00000013          	nop
+    64f4:	00000013          	nop
+    64f8:	00000013          	nop
+    64fc:	00000013          	nop
+    6500:	00000013          	nop
+    6504:	00000013          	nop
+    6508:	00000013          	nop
+    650c:	00000013          	nop
+    6510:	00000013          	nop
+    6514:	00000013          	nop
+    6518:	00000013          	nop
+    651c:	00000013          	nop
+    6520:	00000013          	nop
+    6524:	00000013          	nop
+    6528:	00000013          	nop
+    652c:	00000013          	nop
+    6530:	00000013          	nop
+    6534:	00000013          	nop
+    6538:	00000013          	nop
+    653c:	00000013          	nop
+    6540:	00000013          	nop
+    6544:	00000013          	nop
+    6548:	00000013          	nop
+    654c:	00000013          	nop
+    6550:	00000013          	nop
+    6554:	00000013          	nop
+    6558:	00000013          	nop
+    655c:	00000013          	nop
+    6560:	00000013          	nop
+    6564:	00000013          	nop
+    6568:	00000013          	nop
+    656c:	00000013          	nop
+    6570:	00000013          	nop
+    6574:	00000013          	nop
+    6578:	00000013          	nop
+    657c:	00000013          	nop
+    6580:	00000013          	nop
+    6584:	00000013          	nop
+    6588:	00000013          	nop
+    658c:	00000013          	nop
+    6590:	00000013          	nop
+    6594:	00000013          	nop
+    6598:	00000013          	nop
+    659c:	00000013          	nop
+    65a0:	00000013          	nop
+    65a4:	00000013          	nop
+    65a8:	00000013          	nop
+    65ac:	00000013          	nop
+    65b0:	00000013          	nop
+    65b4:	00000013          	nop
+    65b8:	00000013          	nop
+    65bc:	00000013          	nop
+    65c0:	00000013          	nop
+    65c4:	00000013          	nop
+    65c8:	00000013          	nop
+    65cc:	00000013          	nop
+    65d0:	00000013          	nop
+    65d4:	00000013          	nop
+    65d8:	00000013          	nop
+    65dc:	00000013          	nop
+    65e0:	00000013          	nop
+    65e4:	00000013          	nop
+    65e8:	00000013          	nop
+    65ec:	00000013          	nop
+    65f0:	00000013          	nop
+    65f4:	00000013          	nop
+    65f8:	00000013          	nop
+    65fc:	00000013          	nop
+    6600:	00000013          	nop
+    6604:	00000013          	nop
+    6608:	00000013          	nop
+    660c:	00000013          	nop
+    6610:	00000013          	nop
+    6614:	00000013          	nop
+    6618:	00000013          	nop
+    661c:	00000013          	nop
+    6620:	00000013          	nop
+    6624:	00000013          	nop
+    6628:	00000013          	nop
+    662c:	00000013          	nop
+    6630:	00000013          	nop
+    6634:	00000013          	nop
+    6638:	00000013          	nop
+    663c:	00000013          	nop
+    6640:	00000013          	nop
+    6644:	00000013          	nop
+    6648:	00000013          	nop
+    664c:	00000013          	nop
+    6650:	00000013          	nop
+    6654:	00000013          	nop
+    6658:	00000013          	nop
+    665c:	00000013          	nop
+    6660:	00000013          	nop
+    6664:	00000013          	nop
+    6668:	00000013          	nop
+    666c:	00000013          	nop
+    6670:	00000013          	nop
+    6674:	00000013          	nop
+    6678:	00000013          	nop
+    667c:	00000013          	nop
+    6680:	00000013          	nop
+    6684:	00000013          	nop
+    6688:	00000013          	nop
+    668c:	00000013          	nop
+    6690:	00000013          	nop
+    6694:	00000013          	nop
+    6698:	00000013          	nop
+    669c:	00000013          	nop
+    66a0:	00000013          	nop
+    66a4:	00000013          	nop
+    66a8:	00000013          	nop
+    66ac:	00000013          	nop
+    66b0:	00000013          	nop
+    66b4:	00000013          	nop
+    66b8:	00000013          	nop
+    66bc:	00000013          	nop
+    66c0:	00000013          	nop
+    66c4:	00000013          	nop
+    66c8:	00000013          	nop
+    66cc:	00000013          	nop
+    66d0:	00000013          	nop
+    66d4:	00000013          	nop
+    66d8:	00000013          	nop
+    66dc:	00000013          	nop
+    66e0:	00000013          	nop
+    66e4:	00000013          	nop
+    66e8:	00000013          	nop
+    66ec:	00000013          	nop
+    66f0:	00000013          	nop
+    66f4:	00000013          	nop
+    66f8:	00000013          	nop
+    66fc:	00000013          	nop
+    6700:	00000013          	nop
+    6704:	00000013          	nop
+    6708:	00000013          	nop
+    670c:	00000013          	nop
+    6710:	00000013          	nop
+    6714:	00000013          	nop
+    6718:	00000013          	nop
+    671c:	00000013          	nop
+    6720:	00000013          	nop
+    6724:	00000013          	nop
+    6728:	00000013          	nop
+    672c:	00000013          	nop
+    6730:	00000013          	nop
+    6734:	00000013          	nop
+    6738:	00000013          	nop
+    673c:	00000013          	nop
+    6740:	00000013          	nop
+    6744:	00000013          	nop
+    6748:	00000013          	nop
+    674c:	00000013          	nop
+    6750:	00000013          	nop
+    6754:	00000013          	nop
+    6758:	00000013          	nop
+    675c:	00000013          	nop
+    6760:	00000013          	nop
+    6764:	00000013          	nop
+    6768:	00000013          	nop
+    676c:	00000013          	nop
+    6770:	00000013          	nop
+    6774:	00000013          	nop
+    6778:	00000013          	nop
+    677c:	00000013          	nop
+    6780:	00000013          	nop
+    6784:	00000013          	nop
+    6788:	00000013          	nop
+    678c:	00000013          	nop
+    6790:	00000013          	nop
+    6794:	00000013          	nop
+    6798:	00000013          	nop
+    679c:	00000013          	nop
+    67a0:	00000013          	nop
+    67a4:	00000013          	nop
+    67a8:	00000013          	nop
+    67ac:	00000013          	nop
+    67b0:	00000013          	nop
+    67b4:	00000013          	nop
+    67b8:	00000013          	nop
+    67bc:	00000013          	nop
+    67c0:	00000013          	nop
+    67c4:	00000013          	nop
+    67c8:	00000013          	nop
+    67cc:	00000013          	nop
+    67d0:	00000013          	nop
+    67d4:	00000013          	nop
+    67d8:	00000013          	nop
+    67dc:	00000013          	nop
+    67e0:	00000013          	nop
+    67e4:	00000013          	nop
+    67e8:	00000013          	nop
+    67ec:	00000013          	nop
+    67f0:	00000013          	nop
+    67f4:	00000013          	nop
+    67f8:	00000013          	nop
+    67fc:	00000013          	nop
+    6800:	00000013          	nop
+    6804:	00000013          	nop
+    6808:	00000013          	nop
+    680c:	00000013          	nop
+    6810:	00000013          	nop
+    6814:	00000013          	nop
+    6818:	00000013          	nop
+    681c:	00000013          	nop
+    6820:	00000013          	nop
+    6824:	00000013          	nop
+    6828:	00000013          	nop
+    682c:	00000013          	nop
+    6830:	00000013          	nop
+    6834:	00000013          	nop
+    6838:	00000013          	nop
+    683c:	00000013          	nop
+    6840:	00000013          	nop
+    6844:	00000013          	nop
+    6848:	00000013          	nop
+    684c:	00000013          	nop
+    6850:	00000013          	nop
+    6854:	00000013          	nop
+    6858:	00000013          	nop
+    685c:	00000013          	nop
+    6860:	00000013          	nop
+    6864:	00000013          	nop
+    6868:	00000013          	nop
+    686c:	00000013          	nop
+    6870:	00000013          	nop
+    6874:	00000013          	nop
+    6878:	00000013          	nop
+    687c:	00000013          	nop
+    6880:	00000013          	nop
+    6884:	00000013          	nop
+    6888:	00000013          	nop
+    688c:	00000013          	nop
+    6890:	00000013          	nop
+    6894:	00000013          	nop
+    6898:	00000013          	nop
+    689c:	00000013          	nop
+    68a0:	00000013          	nop
+    68a4:	00000013          	nop
+    68a8:	00000013          	nop
+    68ac:	00000013          	nop
+    68b0:	00000013          	nop
+    68b4:	00000013          	nop
+    68b8:	00000013          	nop
+    68bc:	00000013          	nop
+    68c0:	00000013          	nop
+    68c4:	00000013          	nop
+    68c8:	00000013          	nop
+    68cc:	00000013          	nop
+    68d0:	00000013          	nop
+    68d4:	00000013          	nop
+    68d8:	00000013          	nop
+    68dc:	00000013          	nop
+    68e0:	00000013          	nop
+    68e4:	00000013          	nop
+    68e8:	00000013          	nop
+    68ec:	00000013          	nop
+    68f0:	00000013          	nop
+    68f4:	00000013          	nop
+    68f8:	00000013          	nop
+    68fc:	00000013          	nop
+    6900:	00000013          	nop
+    6904:	00000013          	nop
+    6908:	00000013          	nop
+    690c:	00000013          	nop
+    6910:	00000013          	nop
+    6914:	00000013          	nop
+    6918:	00000013          	nop
+    691c:	00000013          	nop
+    6920:	00000013          	nop
+    6924:	00000013          	nop
+    6928:	00000013          	nop
+    692c:	00000013          	nop
+    6930:	00000013          	nop
+    6934:	00000013          	nop
+    6938:	00000013          	nop
+    693c:	00000013          	nop
+    6940:	00000013          	nop
+    6944:	00000013          	nop
+    6948:	00000013          	nop
+    694c:	00000013          	nop
+    6950:	00000013          	nop
+    6954:	00000013          	nop
+    6958:	00000013          	nop
+    695c:	00000013          	nop
+    6960:	00000013          	nop
+    6964:	00000013          	nop
+    6968:	00000013          	nop
+    696c:	00000013          	nop
+    6970:	00000013          	nop
+    6974:	00000013          	nop
+    6978:	00000013          	nop
+    697c:	00000013          	nop
+    6980:	00000013          	nop
+    6984:	00000013          	nop
+    6988:	00000013          	nop
+    698c:	00000013          	nop
+    6990:	00000013          	nop
+    6994:	00000013          	nop
+    6998:	00000013          	nop
+    699c:	00000013          	nop
+    69a0:	00000013          	nop
+    69a4:	00000013          	nop
+    69a8:	00000013          	nop
+    69ac:	00000013          	nop
+    69b0:	00000013          	nop
+    69b4:	00000013          	nop
+    69b8:	00000013          	nop
+    69bc:	00000013          	nop
+    69c0:	00000013          	nop
+    69c4:	00000013          	nop
+    69c8:	00000013          	nop
+    69cc:	00000013          	nop
+    69d0:	00000013          	nop
+    69d4:	00000013          	nop
+    69d8:	00000013          	nop
+    69dc:	00000013          	nop
+    69e0:	00000013          	nop
+    69e4:	00000013          	nop
+    69e8:	00000013          	nop
+    69ec:	00000013          	nop
+    69f0:	00000013          	nop
+    69f4:	00000013          	nop
+    69f8:	00000013          	nop
+    69fc:	00000013          	nop
+    6a00:	00000013          	nop
+    6a04:	00000013          	nop
+    6a08:	00000013          	nop
+    6a0c:	00000013          	nop
+    6a10:	00000013          	nop
+    6a14:	00000013          	nop
+    6a18:	00000013          	nop
+    6a1c:	00000013          	nop
+    6a20:	00000013          	nop
+    6a24:	00000013          	nop
+    6a28:	00000013          	nop
+    6a2c:	00000013          	nop
+    6a30:	00000013          	nop
+    6a34:	00000013          	nop
+    6a38:	00000013          	nop
+    6a3c:	00000013          	nop
+    6a40:	00000013          	nop
+    6a44:	00000013          	nop
+    6a48:	00000013          	nop
+    6a4c:	00000013          	nop
+    6a50:	00000013          	nop
+    6a54:	00000013          	nop
+    6a58:	00000013          	nop
+    6a5c:	00000013          	nop
+    6a60:	00000013          	nop
+    6a64:	00000013          	nop
+    6a68:	00000013          	nop
+    6a6c:	00000013          	nop
+    6a70:	00000013          	nop
+    6a74:	00000013          	nop
+    6a78:	00000013          	nop
+    6a7c:	00000013          	nop
+    6a80:	00000013          	nop
+    6a84:	00000013          	nop
+    6a88:	00000013          	nop
+    6a8c:	00000013          	nop
+    6a90:	00000013          	nop
+    6a94:	00000013          	nop
+    6a98:	00000013          	nop
+    6a9c:	00000013          	nop
+    6aa0:	00000013          	nop
+    6aa4:	00000013          	nop
+    6aa8:	00000013          	nop
+    6aac:	00000013          	nop
+    6ab0:	00000013          	nop
+    6ab4:	00000013          	nop
+    6ab8:	00000013          	nop
+    6abc:	00000013          	nop
+    6ac0:	00000013          	nop
+    6ac4:	00000013          	nop
+    6ac8:	00000013          	nop
+    6acc:	00000013          	nop
+    6ad0:	00000013          	nop
+    6ad4:	00000013          	nop
+    6ad8:	00000013          	nop
+    6adc:	00000013          	nop
+    6ae0:	00000013          	nop
+    6ae4:	00000013          	nop
+    6ae8:	00000013          	nop
+    6aec:	00000013          	nop
+    6af0:	00000013          	nop
+    6af4:	00000013          	nop
+    6af8:	00000013          	nop
+    6afc:	00000013          	nop
+    6b00:	00000013          	nop
+    6b04:	00000013          	nop
+    6b08:	00000013          	nop
+    6b0c:	00000013          	nop
+    6b10:	00000013          	nop
+    6b14:	00000013          	nop
+    6b18:	00000013          	nop
+    6b1c:	00000013          	nop
+    6b20:	00000013          	nop
+    6b24:	00000013          	nop
+    6b28:	00000013          	nop
+    6b2c:	00000013          	nop
+    6b30:	00000013          	nop
+    6b34:	00000013          	nop
+    6b38:	00000013          	nop
+    6b3c:	00000013          	nop
+    6b40:	00000013          	nop
+    6b44:	00000013          	nop
+    6b48:	00000013          	nop
+    6b4c:	00000013          	nop
+    6b50:	00000013          	nop
+    6b54:	00000013          	nop
+    6b58:	00000013          	nop
+    6b5c:	00000013          	nop
+    6b60:	00000013          	nop
+    6b64:	00000013          	nop
+    6b68:	00000013          	nop
+    6b6c:	00000013          	nop
+    6b70:	00000013          	nop
+    6b74:	00000013          	nop
+    6b78:	00000013          	nop
+    6b7c:	00000013          	nop
+    6b80:	00000013          	nop
+    6b84:	00000013          	nop
+    6b88:	00000013          	nop
+    6b8c:	00000013          	nop
+    6b90:	00000013          	nop
+    6b94:	00000013          	nop
+    6b98:	00000013          	nop
+    6b9c:	00000013          	nop
+    6ba0:	00000013          	nop
+    6ba4:	00000013          	nop
+    6ba8:	00000013          	nop
+    6bac:	00000013          	nop
+    6bb0:	00000013          	nop
+    6bb4:	00000013          	nop
+    6bb8:	00000013          	nop
+    6bbc:	00000013          	nop
+    6bc0:	00000013          	nop
+    6bc4:	00000013          	nop
+    6bc8:	00000013          	nop
+    6bcc:	00000013          	nop
+    6bd0:	00000013          	nop
+    6bd4:	00000013          	nop
+    6bd8:	00000013          	nop
+    6bdc:	00000013          	nop
+    6be0:	00000013          	nop
+    6be4:	00000013          	nop
+    6be8:	00000013          	nop
+    6bec:	00000013          	nop
+    6bf0:	00000013          	nop
+    6bf4:	00000013          	nop
+    6bf8:	00000013          	nop
+    6bfc:	00000013          	nop
+    6c00:	00000013          	nop
+    6c04:	00000013          	nop
+    6c08:	00000013          	nop
+    6c0c:	00000013          	nop
+    6c10:	00000013          	nop
+    6c14:	00000013          	nop
+    6c18:	00000013          	nop
+    6c1c:	00000013          	nop
+    6c20:	00000013          	nop
+    6c24:	00000013          	nop
+    6c28:	00000013          	nop
+    6c2c:	00000013          	nop
+    6c30:	00000013          	nop
+    6c34:	00000013          	nop
+    6c38:	00000013          	nop
+    6c3c:	00000013          	nop
+    6c40:	00000013          	nop
+    6c44:	00000013          	nop
+    6c48:	00000013          	nop
+    6c4c:	00000013          	nop
+    6c50:	00000013          	nop
+    6c54:	00000013          	nop
+    6c58:	00000013          	nop
+    6c5c:	00000013          	nop
+    6c60:	00000013          	nop
+    6c64:	00000013          	nop
+    6c68:	00000013          	nop
+    6c6c:	00000013          	nop
+    6c70:	00000013          	nop
+    6c74:	00000013          	nop
+    6c78:	00000013          	nop
+    6c7c:	00000013          	nop
+    6c80:	00000013          	nop
+    6c84:	00000013          	nop
+    6c88:	00000013          	nop
+    6c8c:	00000013          	nop
+    6c90:	00000013          	nop
+    6c94:	00000013          	nop
+    6c98:	00000013          	nop
+    6c9c:	00000013          	nop
+    6ca0:	00000013          	nop
+    6ca4:	00000013          	nop
+    6ca8:	00000013          	nop
+    6cac:	00000013          	nop
+    6cb0:	00000013          	nop
+    6cb4:	00000013          	nop
+    6cb8:	00000013          	nop
+    6cbc:	00000013          	nop
+    6cc0:	00000013          	nop
+    6cc4:	00000013          	nop
+    6cc8:	00000013          	nop
+    6ccc:	00000013          	nop
+    6cd0:	00000013          	nop
+    6cd4:	00000013          	nop
+    6cd8:	00000013          	nop
+    6cdc:	00000013          	nop
+    6ce0:	00000013          	nop
+    6ce4:	00000013          	nop
+    6ce8:	00000013          	nop
+    6cec:	00000013          	nop
+    6cf0:	00000013          	nop
+    6cf4:	00000013          	nop
+    6cf8:	00000013          	nop
+    6cfc:	00000013          	nop
+    6d00:	00000013          	nop
+    6d04:	00000013          	nop
+    6d08:	00000013          	nop
+    6d0c:	00000013          	nop
+    6d10:	00000013          	nop
+    6d14:	00000013          	nop
+    6d18:	00000013          	nop
+    6d1c:	00000013          	nop
+    6d20:	00000013          	nop
+    6d24:	00000013          	nop
+    6d28:	00000013          	nop
+    6d2c:	00000013          	nop
+    6d30:	00000013          	nop
+    6d34:	00000013          	nop
+    6d38:	00000013          	nop
+    6d3c:	00000013          	nop
+    6d40:	00000013          	nop
+    6d44:	00000013          	nop
+    6d48:	00000013          	nop
+    6d4c:	00000013          	nop
+    6d50:	00000013          	nop
+    6d54:	00000013          	nop
+    6d58:	00000013          	nop
+    6d5c:	00000013          	nop
+    6d60:	00000013          	nop
+    6d64:	00000013          	nop
+    6d68:	00000013          	nop
+    6d6c:	00000013          	nop
+    6d70:	00000013          	nop
+    6d74:	00000013          	nop
+    6d78:	00000013          	nop
+    6d7c:	00000013          	nop
+    6d80:	00000013          	nop
+    6d84:	00000013          	nop
+    6d88:	00000013          	nop
+    6d8c:	00000013          	nop
+    6d90:	00000013          	nop
+    6d94:	00000013          	nop
+    6d98:	00000013          	nop
+    6d9c:	00000013          	nop
+    6da0:	00000013          	nop
+    6da4:	00000013          	nop
+    6da8:	00000013          	nop
+    6dac:	00000013          	nop
+    6db0:	00000013          	nop
+    6db4:	00000013          	nop
+    6db8:	00000013          	nop
+    6dbc:	00000013          	nop
+    6dc0:	00000013          	nop
+    6dc4:	00000013          	nop
+    6dc8:	00000013          	nop
+    6dcc:	00000013          	nop
+    6dd0:	00000013          	nop
+    6dd4:	00000013          	nop
+    6dd8:	00000013          	nop
+    6ddc:	00000013          	nop
+    6de0:	00000013          	nop
+    6de4:	00000013          	nop
+    6de8:	00000013          	nop
+    6dec:	00000013          	nop
+    6df0:	00000013          	nop
+    6df4:	00000013          	nop
+    6df8:	00000013          	nop
+    6dfc:	00000013          	nop
+    6e00:	00000013          	nop
+    6e04:	00000013          	nop
+    6e08:	00000013          	nop
+    6e0c:	00000013          	nop
+    6e10:	00000013          	nop
+    6e14:	00000013          	nop
+    6e18:	00000013          	nop
+    6e1c:	00000013          	nop
+    6e20:	00000013          	nop
+    6e24:	00000013          	nop
+    6e28:	00000013          	nop
+    6e2c:	00000013          	nop
+    6e30:	00000013          	nop
+    6e34:	00000013          	nop
+    6e38:	00000013          	nop
+    6e3c:	00000013          	nop
+    6e40:	00000013          	nop
+    6e44:	00000013          	nop
+    6e48:	00000013          	nop
+    6e4c:	00000013          	nop
+    6e50:	00000013          	nop
+    6e54:	00000013          	nop
+    6e58:	00000013          	nop
+    6e5c:	00000013          	nop
+    6e60:	00000013          	nop
+    6e64:	00000013          	nop
+    6e68:	00000013          	nop
+    6e6c:	00000013          	nop
+    6e70:	00000013          	nop
+    6e74:	00000013          	nop
+    6e78:	00000013          	nop
+    6e7c:	00000013          	nop
+    6e80:	00000013          	nop
+    6e84:	00000013          	nop
+    6e88:	00000013          	nop
+    6e8c:	00000013          	nop
+    6e90:	00000013          	nop
+    6e94:	00000013          	nop
+    6e98:	00000013          	nop
+    6e9c:	00000013          	nop
+    6ea0:	00000013          	nop
+    6ea4:	00000013          	nop
+    6ea8:	00000013          	nop
+    6eac:	00000013          	nop
+    6eb0:	00000013          	nop
+    6eb4:	00000013          	nop
+    6eb8:	00000013          	nop
+    6ebc:	00000013          	nop
+    6ec0:	00000013          	nop
+    6ec4:	00000013          	nop
+    6ec8:	00000013          	nop
+    6ecc:	00000013          	nop
+    6ed0:	00000013          	nop
+    6ed4:	00000013          	nop
+    6ed8:	00000013          	nop
+    6edc:	00000013          	nop
+    6ee0:	00000013          	nop
+    6ee4:	00000013          	nop
+    6ee8:	00000013          	nop
+    6eec:	00000013          	nop
+    6ef0:	00000013          	nop
+    6ef4:	00000013          	nop
+    6ef8:	00000013          	nop
+    6efc:	00000013          	nop
+    6f00:	00000013          	nop
+    6f04:	00000013          	nop
+    6f08:	00000013          	nop
+    6f0c:	00000013          	nop
+    6f10:	00000013          	nop
+    6f14:	00000013          	nop
+    6f18:	00000013          	nop
+    6f1c:	00000013          	nop
+    6f20:	00000013          	nop
+    6f24:	00000013          	nop
+    6f28:	00000013          	nop
+    6f2c:	00000013          	nop
+    6f30:	00000013          	nop
+    6f34:	00000013          	nop
+    6f38:	00000013          	nop
+    6f3c:	00000013          	nop
+    6f40:	00000013          	nop
+    6f44:	00000013          	nop
+    6f48:	00000013          	nop
+    6f4c:	00000013          	nop
+    6f50:	00000013          	nop
+    6f54:	00000013          	nop
+    6f58:	00000013          	nop
+    6f5c:	00000013          	nop
+    6f60:	00000013          	nop
+    6f64:	00000013          	nop
+    6f68:	00000013          	nop
+    6f6c:	00000013          	nop
+    6f70:	00000013          	nop
+    6f74:	00000013          	nop
+    6f78:	00000013          	nop
+    6f7c:	00000013          	nop
+    6f80:	00000013          	nop
+    6f84:	00000013          	nop
+    6f88:	00000013          	nop
+    6f8c:	00000013          	nop
+    6f90:	00000013          	nop
+    6f94:	00000013          	nop
+    6f98:	00000013          	nop
+    6f9c:	00000013          	nop
+    6fa0:	00000013          	nop
+    6fa4:	00000013          	nop
+    6fa8:	00000013          	nop
+    6fac:	00000013          	nop
+    6fb0:	00000013          	nop
+    6fb4:	00000013          	nop
+    6fb8:	00000013          	nop
+    6fbc:	00000013          	nop
+    6fc0:	00000013          	nop
+    6fc4:	00000013          	nop
+    6fc8:	00000013          	nop
+    6fcc:	00000013          	nop
+    6fd0:	00000013          	nop
+    6fd4:	00000013          	nop
+    6fd8:	00000013          	nop
+    6fdc:	00000013          	nop
+    6fe0:	00000013          	nop
+    6fe4:	00000013          	nop
+    6fe8:	00000013          	nop
+    6fec:	00000013          	nop
+    6ff0:	00000013          	nop
+    6ff4:	00000013          	nop
+    6ff8:	00000013          	nop
+    6ffc:	00000013          	nop
+    7000:	00000013          	nop
+    7004:	00000013          	nop
+    7008:	00000013          	nop
+    700c:	00000013          	nop
+    7010:	00000013          	nop
+    7014:	00000013          	nop
+    7018:	00000013          	nop
+    701c:	00000013          	nop
+    7020:	00000013          	nop
+    7024:	00000013          	nop
+    7028:	00000013          	nop
+    702c:	00000013          	nop
+    7030:	00000013          	nop
+    7034:	00000013          	nop
+    7038:	00000013          	nop
+    703c:	00000013          	nop
+    7040:	00000013          	nop
+    7044:	00000013          	nop
+    7048:	00000013          	nop
+    704c:	00000013          	nop
+    7050:	00000013          	nop
+    7054:	00000013          	nop
+    7058:	00000013          	nop
+    705c:	00000013          	nop
+    7060:	00000013          	nop
+    7064:	00000013          	nop
+    7068:	00000013          	nop
+    706c:	00000013          	nop
+    7070:	00000013          	nop
+    7074:	00000013          	nop
+    7078:	00000013          	nop
+    707c:	00000013          	nop
+    7080:	00000013          	nop
+    7084:	00000013          	nop
+    7088:	00000013          	nop
+    708c:	00000013          	nop
+    7090:	00000013          	nop
+    7094:	00000013          	nop
+    7098:	00000013          	nop
+    709c:	00000013          	nop
+    70a0:	00000013          	nop
+    70a4:	00000013          	nop
+    70a8:	00000013          	nop
+    70ac:	00000013          	nop
+    70b0:	00000013          	nop
+    70b4:	00000013          	nop
+    70b8:	00000013          	nop
+    70bc:	00000013          	nop
+    70c0:	00000013          	nop
+    70c4:	00000013          	nop
+    70c8:	00000013          	nop
+    70cc:	00000013          	nop
+    70d0:	00000013          	nop
+    70d4:	00000013          	nop
+    70d8:	00000013          	nop
+    70dc:	00000013          	nop
+    70e0:	00000013          	nop
+    70e4:	00000013          	nop
+    70e8:	00000013          	nop
+    70ec:	00000013          	nop
+    70f0:	00000013          	nop
+    70f4:	00000013          	nop
+    70f8:	00000013          	nop
+    70fc:	00000013          	nop
+    7100:	00000013          	nop
+    7104:	00000013          	nop
+    7108:	00000013          	nop
+    710c:	00000013          	nop
+    7110:	00000013          	nop
+    7114:	00000013          	nop
+    7118:	00000013          	nop
+    711c:	00000013          	nop
+    7120:	00000013          	nop
+    7124:	00000013          	nop
+    7128:	00000013          	nop
+    712c:	00000013          	nop
+    7130:	00000013          	nop
+    7134:	00000013          	nop
+    7138:	00000013          	nop
+    713c:	00000013          	nop
+    7140:	00000013          	nop
+    7144:	00000013          	nop
+    7148:	00000013          	nop
+    714c:	00000013          	nop
+    7150:	00000013          	nop
+    7154:	00000013          	nop
+    7158:	00000013          	nop
+    715c:	00000013          	nop
+    7160:	00000013          	nop
+    7164:	00000013          	nop
+    7168:	00000013          	nop
+    716c:	00000013          	nop
+    7170:	00000013          	nop
+    7174:	00000013          	nop
+    7178:	00000013          	nop
+    717c:	00000013          	nop
+    7180:	00000013          	nop
+    7184:	00000013          	nop
+    7188:	00000013          	nop
+    718c:	00000013          	nop
+    7190:	00000013          	nop
+    7194:	00000013          	nop
+    7198:	00000013          	nop
+    719c:	00000013          	nop
+    71a0:	00000013          	nop
+    71a4:	00000013          	nop
+    71a8:	00000013          	nop
+    71ac:	00000013          	nop
+    71b0:	00000013          	nop
+    71b4:	00000013          	nop
+    71b8:	00000013          	nop
+    71bc:	00000013          	nop
+    71c0:	00000013          	nop
+    71c4:	00000013          	nop
+    71c8:	00000013          	nop
+    71cc:	00000013          	nop
+    71d0:	00000013          	nop
+    71d4:	00000013          	nop
+    71d8:	00000013          	nop
+    71dc:	00000013          	nop
+    71e0:	00000013          	nop
+    71e4:	00000013          	nop
+    71e8:	00000013          	nop
+    71ec:	00000013          	nop
+    71f0:	00000013          	nop
+    71f4:	00000013          	nop
+    71f8:	00000013          	nop
+    71fc:	00000013          	nop
+    7200:	00000013          	nop
+    7204:	00000013          	nop
+    7208:	00000013          	nop
+    720c:	00000013          	nop
+    7210:	00000013          	nop
+    7214:	00000013          	nop
+    7218:	00000013          	nop
+    721c:	00000013          	nop
+    7220:	00000013          	nop
+    7224:	00000013          	nop
+    7228:	00000013          	nop
+    722c:	00000013          	nop
+    7230:	00000013          	nop
+    7234:	00000013          	nop
+    7238:	00000013          	nop
+    723c:	00000013          	nop
+    7240:	00000013          	nop
+    7244:	00000013          	nop
+    7248:	00000013          	nop
+    724c:	00000013          	nop
+    7250:	00000013          	nop
+    7254:	00000013          	nop
+    7258:	00000013          	nop
+    725c:	00000013          	nop
+    7260:	00000013          	nop
+    7264:	00000013          	nop
+    7268:	00000013          	nop
+    726c:	00000013          	nop
+    7270:	00000013          	nop
+    7274:	00000013          	nop
+    7278:	00000013          	nop
+    727c:	00000013          	nop
+    7280:	00000013          	nop
+    7284:	00000013          	nop
+    7288:	00000013          	nop
+    728c:	00000013          	nop
+    7290:	00000013          	nop
+    7294:	00000013          	nop
+    7298:	00000013          	nop
+    729c:	00000013          	nop
+    72a0:	00000013          	nop
+    72a4:	00000013          	nop
+    72a8:	00000013          	nop
+    72ac:	00000013          	nop
+    72b0:	00000013          	nop
+    72b4:	00000013          	nop
+    72b8:	00000013          	nop
+    72bc:	00000013          	nop
+    72c0:	00000013          	nop
+    72c4:	00000013          	nop
+    72c8:	00000013          	nop
+    72cc:	00000013          	nop
+    72d0:	00000013          	nop
+    72d4:	00000013          	nop
+    72d8:	00000013          	nop
+    72dc:	00000013          	nop
+    72e0:	00000013          	nop
+    72e4:	00000013          	nop
+    72e8:	00000013          	nop
+    72ec:	00000013          	nop
+    72f0:	00000013          	nop
+    72f4:	00000013          	nop
+    72f8:	00000013          	nop
+    72fc:	00000013          	nop
+    7300:	00000013          	nop
+    7304:	00000013          	nop
+    7308:	00000013          	nop
+    730c:	00000013          	nop
+    7310:	00000013          	nop
+    7314:	00000013          	nop
+    7318:	00000013          	nop
+    731c:	00000013          	nop
+    7320:	00000013          	nop
+    7324:	00000013          	nop
+    7328:	00000013          	nop
+    732c:	00000013          	nop
+    7330:	00000013          	nop
+    7334:	00000013          	nop
+    7338:	00000013          	nop
+    733c:	10c02783          	lw	a5,268(zero) # 10c <_start-0x3224>
+    7340:	09000593          	li	a1,144
+    7344:	02b787b3          	mul	a5,a5,a1
+    7348:	1107a603          	lw	a2,272(a5)
+    734c:	1207d703          	lhu	a4,288(a5)
+    7350:	10078793          	addi	a5,a5,256
+    7354:	00c70733          	add	a4,a4,a2
+    7358:	52e42823          	sw	a4,1328(s0)
+    735c:	0147a703          	lw	a4,20(a5)
+    7360:	0227d603          	lhu	a2,34(a5)
+    7364:	0187a503          	lw	a0,24(a5)
+    7368:	00e60633          	add	a2,a2,a4
+    736c:	52c42a23          	sw	a2,1332(s0)
+    7370:	0247d603          	lhu	a2,36(a5)
+    7374:	00a60633          	add	a2,a2,a0
+    7378:	52c42c23          	sw	a2,1336(s0)
+    737c:	01c7a503          	lw	a0,28(a5)
+    7380:	0267d603          	lhu	a2,38(a5)
+    7384:	00a60633          	add	a2,a2,a0
+    7388:	52c42e23          	sw	a2,1340(s0)
+    738c:	02c7d603          	lhu	a2,44(a5)
+    7390:	02e7d783          	lhu	a5,46(a5)
+    7394:	ffb00537          	lui	a0,0xffb00
+    7398:	00e60633          	add	a2,a2,a4
+    739c:	00e787b3          	add	a5,a5,a4
+    73a0:	70c52623          	sw	a2,1804(a0) # ffb0070c <rta_l1_base>
+    73a4:	ffb00637          	lui	a2,0xffb00
+    73a8:	70f62423          	sw	a5,1800(a2) # ffb00708 <crta_l1_base>
+    73ac:	10c02783          	lw	a5,268(zero) # 10c <_start-0x3224>
+    73b0:	02b787b3          	mul	a5,a5,a1
+    73b4:	10078793          	addi	a5,a5,256
+    73b8:	0447a783          	lw	a5,68(a5)
+    73bc:	00f70733          	add	a4,a4,a5
+    73c0:	000700e7          	jalr	a4
+    73c4:	98cfc0ef          	jal	3550 <_Z23wait_subordinate_eriscsv>
+    73c8:	580009a3          	sb	zero,1427(zero) # 593 <_start-0x2d9d>
+    73cc:	ffb12637          	lui	a2,0xffb12
+    73d0:	1f462783          	lw	a5,500(a2) # ffb121f4 <__fw_export_ldm_end+0x10d44>
+    73d4:	fffb0713          	addi	a4,s6,-1
+    73d8:	000c8c13          	mv	s8,s9
+    73dc:	00e7f7b3          	and	a5,a5,a4
+    73e0:	9d032737          	lui	a4,0x9d032
+    73e4:	00e7e7b3          	or	a5,a5,a4
+    73e8:	b2fb2423          	sw	a5,-1240(s6)
+    73ec:	1f062783          	lw	a5,496(a2)
+    73f0:	b2fb2623          	sw	a5,-1236(s6)
+    73f4:	b48fc0ef          	jal	373c <_ZN15kernel_profiler15finish_profilerEb.constprop.0>
+    73f8:	d39fc06f          	j	4130 <main.isra.0+0x438>
+    73fc:	00400713          	li	a4,4
+    7400:	c8dfc06f          	j	408c <main.isra.0+0x394>
+    7404:	0ff0000f          	fence
+    7408:	a08b2683          	lw	a3,-1528(s6)
+    740c:	05768e63          	beq	a3,s7,7468 <active_erisc.cc.ac414a56+0x235b>
+    7410:	ffb997b7          	lui	a5,0xffb99
+    7414:	8507a703          	lw	a4,-1968(a5) # ffb98850 <__fw_export_ldm_end+0x973a0>
+    7418:	8547a683          	lw	a3,-1964(a5)
+    741c:	0007d7b7          	lui	a5,0x7d
+    7420:	bcd7aa23          	sw	a3,-1068(a5) # 7cbd4 <active_erisc_crt0.cc.69d37944+0x6d6e9>
+    7424:	04c12083          	lw	ra,76(sp)
+    7428:	04812403          	lw	s0,72(sp)
+    742c:	bce7a823          	sw	a4,-1072(a5)
+    7430:	bd77ac23          	sw	s7,-1064(a5)
+    7434:	04412483          	lw	s1,68(sp)
+    7438:	04012903          	lw	s2,64(sp)
+    743c:	03c12983          	lw	s3,60(sp)
+    7440:	03812a03          	lw	s4,56(sp)
+    7444:	03412a83          	lw	s5,52(sp)
+    7448:	03012b03          	lw	s6,48(sp)
+    744c:	02c12b83          	lw	s7,44(sp)
+    7450:	02812c03          	lw	s8,40(sp)
+    7454:	02412c83          	lw	s9,36(sp)
+    7458:	02012d03          	lw	s10,32(sp)
+    745c:	01c12d83          	lw	s11,28(sp)
+    7460:	05010113          	addi	sp,sp,80
+    7464:	00008067          	ret
+    7468:	0e000793          	li	a5,224
+    746c:	0af58a63          	beq	a1,a5,7520 <active_erisc.cc.ac414a56+0x2413>
+    7470:	0004a683          	lw	a3,0(s1)
+    7474:	208ca583          	lw	a1,520(s9) # ffb20208 <__fw_export_ldm_end+0x1ed58>
+    7478:	fed59ee3          	bne	a1,a3,7474 <active_erisc.cc.ac414a56+0x2367>
+    747c:	00092683          	lw	a3,0(s2)
+    7480:	228ca583          	lw	a1,552(s9)
+    7484:	fed59ee3          	bne	a1,a3,7480 <active_erisc.cc.ac414a56+0x2373>
+    7488:	0009a683          	lw	a3,0(s3)
+    748c:	204ca583          	lw	a1,516(s9)
+    7490:	fed59ee3          	bne	a1,a3,748c <active_erisc.cc.ac414a56+0x237f>
+    7494:	000a2683          	lw	a3,0(s4)
+    7498:	200ca583          	lw	a1,512(s9)
+    749c:	fed59ee3          	bne	a1,a3,7498 <active_erisc.cc.ac414a56+0x238b>
+    74a0:	000aa683          	lw	a3,0(s5)
+    74a4:	22cca583          	lw	a1,556(s9)
+    74a8:	fed59ee3          	bne	a1,a3,74a4 <active_erisc.cc.ac414a56+0x2397>
+    74ac:	c7062683          	lw	a3,-912(a2)
+    74b0:	0806c6b3          	zext.h	a3,a3
+    74b4:	00d12623          	sw	a3,12(sp)
+    74b8:	00c12683          	lw	a3,12(sp)
+    74bc:	00168693          	addi	a3,a3,1 # 8d032001 <__tt_zone_meta_end+0x86932001>
+    74c0:	00d12623          	sw	a3,12(sp)
+    74c4:	00c12683          	lw	a3,12(sp)
+    74c8:	0806c6b3          	zext.h	a3,a3
+    74cc:	00d12623          	sw	a3,12(sp)
+    74d0:	00c12683          	lw	a3,12(sp)
+    74d4:	00a6e6b3          	or	a3,a3,a0
+    74d8:	c6d62a23          	sw	a3,-908(a2)
+    74dc:	0ff0000f          	fence
+    74e0:	f0462683          	lw	a3,-252(a2)
+    74e4:	000680e7          	jalr	a3
+    74e8:	ef9fb0ef          	jal	33e0 <_ZL41update_boot_results_eth_link_status_checkv>
+    74ec:	208ca303          	lw	t1,520(s9)
+    74f0:	228ca883          	lw	a7,552(s9)
+    74f4:	204ca803          	lw	a6,516(s9)
+    74f8:	200ca583          	lw	a1,512(s9)
+    74fc:	22cca683          	lw	a3,556(s9)
+    7500:	dcba0537          	lui	a0,0xdcba0
+    7504:	0064a023          	sw	t1,0(s1)
+    7508:	01192023          	sw	a7,0(s2)
+    750c:	0109a023          	sw	a6,0(s3)
+    7510:	00ba2023          	sw	a1,0(s4)
+    7514:	00daa023          	sw	a3,0(s5)
+    7518:	0007d637          	lui	a2,0x7d
+    751c:	c21fc06f          	j	413c <main.isra.0+0x444>
+    7520:	10002623          	sw	zero,268(zero) # 10c <_start-0x3224>
+    7524:	c19fc06f          	j	413c <main.isra.0+0x444>
+    7528:	0b8c8c63          	beq	s9,s8,75e0 <active_erisc.cc.ac414a56+0x24d3>
+    752c:	1487a583          	lw	a1,328(a5)
+    7530:	00478793          	addi	a5,a5,4
+    7534:	0065d713          	srli	a4,a1,0x6
+    7538:	03f77713          	andi	a4,a4,63
+    753c:	03f5f593          	andi	a1,a1,63
+    7540:	00459593          	slli	a1,a1,0x4
+    7544:	00a71713          	slli	a4,a4,0xa
+    7548:	00b76733          	or	a4,a4,a1
+    754c:	ffb225b7          	lui	a1,0xffb22
+    7550:	00458513          	addi	a0,a1,4 # ffb22004 <__fw_export_ldm_end+0x20b54>
+    7554:	0007a023          	sw	zero,0(a5)
+    7558:	0007a623          	sw	zero,12(a5)
+    755c:	7ff78793          	addi	a5,a5,2047
+    7560:	00178793          	addi	a5,a5,1
+    7564:	fea798e3          	bne	a5,a0,7554 <active_erisc.cc.ac414a56+0x2447>
+    7568:	00475793          	srli	a5,a4,0x4
+    756c:	ffb21737          	lui	a4,0xffb21
+    7570:	80f72a23          	sw	a5,-2028(a4) # ffb20814 <__fw_export_ldm_end+0x1f364>
+    7574:	ffb20537          	lui	a0,0xffb20
+    7578:	00f52423          	sw	a5,8(a0) # ffb20008 <__fw_export_ldm_end+0x1eb58>
+    757c:	80f5aa23          	sw	a5,-2028(a1)
+    7580:	00f72423          	sw	a5,8(a4)
+    7584:	ffb30737          	lui	a4,0xffb30
+    7588:	14872583          	lw	a1,328(a4) # ffb30148 <__fw_export_ldm_end+0x2ec98>
+    758c:	00470713          	addi	a4,a4,4
+    7590:	0065d793          	srli	a5,a1,0x6
+    7594:	03f7f793          	andi	a5,a5,63
+    7598:	03f5f593          	andi	a1,a1,63
+    759c:	00459593          	slli	a1,a1,0x4
+    75a0:	00a79793          	slli	a5,a5,0xa
+    75a4:	00b7e7b3          	or	a5,a5,a1
+    75a8:	ffb325b7          	lui	a1,0xffb32
+    75ac:	00458513          	addi	a0,a1,4 # ffb32004 <__fw_export_ldm_end+0x30b54>
+    75b0:	00072023          	sw	zero,0(a4)
+    75b4:	00072623          	sw	zero,12(a4)
+    75b8:	7ff70713          	addi	a4,a4,2047
+    75bc:	00170713          	addi	a4,a4,1
+    75c0:	fea718e3          	bne	a4,a0,75b0 <active_erisc.cc.ac414a56+0x24a3>
+    75c4:	0047d793          	srli	a5,a5,0x4
+    75c8:	ffb31737          	lui	a4,0xffb31
+    75cc:	80f72a23          	sw	a5,-2028(a4) # ffb30814 <__fw_export_ldm_end+0x2f364>
+    75d0:	ffb30537          	lui	a0,0xffb30
+    75d4:	00f52423          	sw	a5,8(a0) # ffb30008 <__fw_export_ldm_end+0x2eb58>
+    75d8:	80f5aa23          	sw	a5,-2028(a1)
+    75dc:	00f72423          	sw	a5,8(a4)
+    75e0:	ffb20737          	lui	a4,0xffb20
+    75e4:	20872f83          	lw	t6,520(a4) # ffb20208 <__fw_export_ldm_end+0x1ed58>
+    75e8:	ffb307b7          	lui	a5,0xffb30
+    75ec:	2087af03          	lw	t5,520(a5) # ffb30208 <__fw_export_ldm_end+0x2ed58>
+    75f0:	22872e83          	lw	t4,552(a4)
+    75f4:	2287ae03          	lw	t3,552(a5)
+    75f8:	20472303          	lw	t1,516(a4)
+    75fc:	2047a883          	lw	a7,516(a5)
+    7600:	20072803          	lw	a6,512(a4)
+    7604:	2007a503          	lw	a0,512(a5)
+    7608:	22c72583          	lw	a1,556(a4)
+    760c:	22c7a703          	lw	a4,556(a5)
+    7610:	0007d7b7          	lui	a5,0x7d
+    7614:	05f7a023          	sw	t6,64(a5) # 7d040 <active_erisc_crt0.cc.69d37944+0x6db55>
+    7618:	0607a423          	sw	zero,104(a5)
+    761c:	0407aa23          	sw	zero,84(a5)
+    7620:	07e7ae23          	sw	t5,124(a5)
+    7624:	05d7a223          	sw	t4,68(a5)
+    7628:	0607a623          	sw	zero,108(a5)
+    762c:	0407ac23          	sw	zero,88(a5)
+    7630:	09c7a023          	sw	t3,128(a5)
+    7634:	0467a423          	sw	t1,72(a5)
+    7638:	0607a823          	sw	zero,112(a5)
+    763c:	0407ae23          	sw	zero,92(a5)
+    7640:	0917a223          	sw	a7,132(a5)
+    7644:	0507a623          	sw	a6,76(a5)
+    7648:	0607aa23          	sw	zero,116(a5)
+    764c:	0607a023          	sw	zero,96(a5)
+    7650:	08a7a423          	sw	a0,136(a5)
+    7654:	04b7a823          	sw	a1,80(a5)
+    7658:	0607ac23          	sw	zero,120(a5)
+    765c:	0607a223          	sw	zero,100(a5)
+    7660:	08e7a623          	sw	a4,140(a5)
+    7664:	cb1fc06f          	j	4314 <main.isra.0+0x61c>
+
+00007668 <setjmp>:
+    7668:	00152023          	sw	ra,0(a0)
+    766c:	00852223          	sw	s0,4(a0)
+    7670:	00952423          	sw	s1,8(a0)
+    7674:	01252623          	sw	s2,12(a0)
+    7678:	01352823          	sw	s3,16(a0)
+    767c:	01452a23          	sw	s4,20(a0)
+    7680:	01552c23          	sw	s5,24(a0)
+    7684:	01652e23          	sw	s6,28(a0)
+    7688:	03752023          	sw	s7,32(a0)
+    768c:	03852223          	sw	s8,36(a0)
+    7690:	03952423          	sw	s9,40(a0)
+    7694:	03a52623          	sw	s10,44(a0)
+    7698:	03b52823          	sw	s11,48(a0)
+    769c:	02252a23          	sw	sp,52(a0)
+    76a0:	00000513          	li	a0,0
+    76a4:	00008067          	ret
+
+000076a8 <longjmp>:
+    76a8:	00052083          	lw	ra,0(a0)
+    76ac:	00452403          	lw	s0,4(a0)
+    76b0:	00852483          	lw	s1,8(a0)
+    76b4:	00c52903          	lw	s2,12(a0)
+    76b8:	01052983          	lw	s3,16(a0)
+    76bc:	01452a03          	lw	s4,20(a0)
+    76c0:	01852a83          	lw	s5,24(a0)
+    76c4:	01c52b03          	lw	s6,28(a0)
+    76c8:	02052b83          	lw	s7,32(a0)
+    76cc:	02452c03          	lw	s8,36(a0)
+    76d0:	02852c83          	lw	s9,40(a0)
+    76d4:	02c52d03          	lw	s10,44(a0)
+    76d8:	03052d83          	lw	s11,48(a0)
+    76dc:	03452103          	lw	sp,52(a0)
+    76e0:	0015b513          	seqz	a0,a1
+    76e4:	00b50533          	add	a0,a0,a1
+    76e8:	00008067          	ret

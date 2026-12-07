@@ -1,0 +1,24 @@
+{
+"program_id": 64,
+"device_id": 0,
+"tensix_index": 0,
+"devices": [0,4,12,8,1,5,13,9,2,6,14,10,3,7,15,11,27,31,23,19,26,30,22,18,25,29,21,17,24,28,20,16],
+"build": {"build_id": 0, "build_key": 8235741089462852754, "kernel_root": "<kernel_cache>/kernels/", "firmware_root": "<kernel_cache>/firmware/"},
+"hal_l1": {"BASE": [0, 1572864], "BARRIER": [12, 4], "MAILBOX": [96, 13696], "LAUNCH": [112, 144], "WATCHER": [1584, 416], "DPRINT_BUFFERS": [2000, 1020], "PROFILER": [3296, 10496], "KERNEL_CONFIG": [41344, 95232], "DEFAULT_UNRESERVED": [112000, 1460864], "CORE_INFO": [3024, 0], "GO_MSG": [1264, 288], "LAUNCH_MSG_BUFFER_RD_PTR": [108, 4], "GO_MSG_INDEX": [1568, 4], "LOCAL": [4289724416, 4096], "BANK_TO_NOC_SCRATCH": [78208, 2048], "LOGICAL_TO_VIRTUAL_SCRATCH": [80256, 32]},
+"target": "silicon",
+"l1": {"noc_offset": 0, "unreserved_base": 136576, "tensix_harvesting_mask": 1024},
+"l1_lowest": 1539840,
+"program_config": {"rta_offset": 0, "sem_offset": 64, "sem_size": 0, "cb_offset": 64, "cb_size": 0, "dfb_offset": 64, "dfb_size": 32, "local_cb_size": 0, "kernel_text_offset": 96, "kernel_text_size": 5936},
+"kernel_groups": [
+{"cores": "{[0-0 - 0-0]}", "kernel_ids": [1,0,2], "rta_sizes": [8,20,0], "crta_offsets": [32,48,64], "crta_sizes": [4,4,0], "total_rta_size": 28, "kernel_text_offsets": [96,1088,2016,3584,4416], "launch_msg": "0000000000000000000000000000000040000000000000004000400000002000080030000000000000000000000000000000ff006000000040040000e0070000000e000040110000d40300009803000020060000400300004406000000000000030000000000000001004000010000001f000000000000008202810283028302830200000000ff000000000000000080"}],
+"kernels": [
+{"id": 2, "name": "tilize_metal2", "full_name": "tilize_metal2/9019813472340192356/", "processor_class": 1, "binaries": [{"processor_type": 0, "processor_index": 2, "elf": "<kernel_cache>/kernels/tilize_metal2/9019813472340192356//trisc0/trisc0.elf", "bin": "bin_64_2_0.bin", "packed_size": 1568, "text_addr": 0, "text_size": 1568}, {"processor_type": 1, "processor_index": 3, "elf": "<kernel_cache>/kernels/tilize_metal2/9019813472340192356//trisc1/trisc1.elf", "bin": "bin_64_2_1.bin", "packed_size": 832, "text_addr": 0, "text_size": 820}, {"processor_type": 2, "processor_index": 4, "elf": "<kernel_cache>/kernels/tilize_metal2/9019813472340192356//trisc2/trisc2.elf", "bin": "bin_64_2_2.bin", "packed_size": 1604, "text_addr": 0, "text_size": 1604}], "compile_time_args": [], "common_runtime_args": [], "runtime_args": {"0,0": []}},
+{"id": 1, "name": "writer_unary_interleaved_start_id_metal2", "full_name": "writer_unary_interleaved_start_id_metal2/6715914689064236908/", "processor_class": 0, "binaries": [{"processor_type": 0, "processor_index": 0, "elf": "<kernel_cache>/kernels/writer_unary_interleaved_start_id_metal2/6715914689064236908//brisc/brisc.elf", "bin": "bin_64_1_0.bin", "packed_size": 980, "text_addr": 0, "text_size": 980}], "compile_time_args": [2,4096], "common_runtime_args": [5849216], "runtime_args": {"0,0": [1,0]}},
+{"id": 0, "name": "reader_unary_stick_layout_split_rows_multicore", "full_name": "reader_unary_stick_layout_split_rows_multicore/7637621410701865138/", "processor_class": 0, "binaries": [{"processor_type": 1, "processor_index": 1, "elf": "<kernel_cache>/kernels/reader_unary_stick_layout_split_rows_multicore/7637621410701865138//ncrisc/ncrisc.elf", "bin": "bin_64_0_0.bin", "packed_size": 920, "text_addr": 0, "text_size": 920}], "compile_time_args": [2,128], "common_runtime_args": [5848704], "runtime_args": {"0,0": [32,1,128,1,0]}}],
+"circular_buffers": {
+"0,0": []},
+"semaphores": [],
+"virtual_cores": {"0,0": [1, 2]},
+"l1_static": {"file": "l1_static_0.bin", "core": [0, 0], "virtual": [1, 2], "size": 41344},
+"errors": []
+}

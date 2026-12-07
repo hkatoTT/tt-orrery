@@ -1,0 +1,1 @@
+{"tokens": 256, "shape": [256, 32], "memory_config": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0,per_core_allocation=0,range_lockstep_allocation=0)", "layout": "Layout.TILE", "dtype": "DataType.FLOAT32", "address": 35939072}

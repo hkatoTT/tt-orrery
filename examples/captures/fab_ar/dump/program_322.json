@@ -1,0 +1,21 @@
+{
+"program_id": 322,
+"device_id": 16,
+"tensix_index": 0,
+"devices": [16],
+"build": {"build_id": 16, "build_key": 8235741089462852754, "kernel_root": "<kernel_cache>/kernels/", "firmware_root": "<kernel_cache>/firmware/"},
+"hal_l1": {"BASE": [0, 1572864], "BARRIER": [12, 4], "MAILBOX": [96, 13696], "LAUNCH": [112, 144], "WATCHER": [1584, 416], "DPRINT_BUFFERS": [2000, 1020], "PROFILER": [3296, 10496], "KERNEL_CONFIG": [41344, 95232], "DEFAULT_UNRESERVED": [112000, 1460864], "CORE_INFO": [3024, 0], "GO_MSG": [1264, 288], "LAUNCH_MSG_BUFFER_RD_PTR": [108, 4], "GO_MSG_INDEX": [1568, 4], "LOCAL": [4289724416, 4096], "BANK_TO_NOC_SCRATCH": [78208, 2048], "LOGICAL_TO_VIRTUAL_SCRATCH": [80256, 32]},
+"target": "silicon",
+"l1": {"noc_offset": 0, "unreserved_base": 136576, "tensix_harvesting_mask": 512},
+"l1_lowest": 1539840,
+"program_config": {"rta_offset": 0, "sem_offset": 96, "sem_size": 64, "cb_offset": 160, "cb_size": 32, "dfb_offset": 0, "dfb_size": 0, "local_cb_size": 32, "kernel_text_offset": 192, "kernel_text_size": 9104},
+"kernel_groups": [
+{"cores": "{[0-9 - 0-9]}", "kernel_ids": [524288], "rta_sizes": [88], "crta_offsets": [96], "crta_sizes": [0], "total_rta_size": 88, "kernel_text_offsets": [192,0,0,0,0], "launch_msg": "000000000000000000000000000000006000000000000000a000c00000000000000000000000000000000000000000000000ff00c0000000000000000000000000000000000000008c23000000000000000000000000000000000000000000000300000000000000010040001700000001000000000000000603000000000000000000000000ff000000000000000080"}],
+"kernels": [
+{"id": 0, "name": "fab_ar_bench", "full_name": "fab_ar_bench/10446139778114031345/", "processor_class": 0, "binaries": [{"processor_type": 0, "processor_index": 0, "elf": "<kernel_cache>/kernels/fab_ar_bench/10446139778114031345//brisc/brisc.elf", "bin": "bin_322_0_0.bin", "packed_size": 9100, "text_addr": 0, "text_size": 9040}], "compile_time_args": [1,1,1,0,0,0,8,0], "common_runtime_args": [], "runtime_args": {"0,9": [16,8192,0,28,30,1,11,3,1540032,1539968,1539904,1539840,16,16,16,0,0,0,1,6,2,3]}}],
+"circular_buffers": {
+"0,9": [{"index": 0, "address": 136576, "size": 8192, "num_pages": 1, "page_size": 8192, "data_format": 5, "dynamic": false}, {"index": 1, "address": 144768, "size": 8192, "num_pages": 1, "page_size": 8192, "data_format": 5, "dynamic": false}]},
+"semaphores": [{"id": 0, "offset": 0, "initial_value": 0, "cores": "{[0-9 - 0-9]}", "core_type": 12}, {"id": 1, "offset": 16, "initial_value": 0, "cores": "{[0-9 - 0-9]}", "core_type": 12}, {"id": 2, "offset": 32, "initial_value": 0, "cores": "{[0-9 - 0-9]}", "core_type": 12}, {"id": 3, "offset": 48, "initial_value": 0, "cores": "{[0-9 - 0-9]}", "core_type": 12}],
+"virtual_cores": {"0,9": [1, 11]},
+"errors": []
+}

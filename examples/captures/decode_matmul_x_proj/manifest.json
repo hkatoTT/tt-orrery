@@ -1,0 +1,22 @@
+{
+ "programs": [
+  {
+   "file": "program_128.json",
+   "kernels": [
+    "decode_matmul_compute/6410907460681210698/",
+    "decode_matmul_ctrl/12341984892047164687/",
+    "decode_matmul_weights/9866066167089339685/"
+   ],
+   "errors": []
+  },
+  {
+   "file": "program_192.json",
+   "kernels": [
+    "decode_matmul_compute/6410907460681210698/",
+    "decode_matmul_ctrl/18399565247103661220/",
+    "decode_matmul_weights/9866066167089339685/"
+   ],
+   "errors": []
+  }
+ ]
+}
