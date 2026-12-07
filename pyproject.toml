@@ -1,0 +1,18 @@
+[project]
+name = "orrery"
+version = "0.1.0"
+description = "A timing-only simulator of Tenstorrent Blackhole chips and meshes, driven from captures of tt-metal runs"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["orrery", "orrery.calib"]
