@@ -56,6 +56,9 @@ import sys
 import tarfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from orrery import basefw  # noqa: E402
+
 REC = struct.Struct("<BBHHHQI")
 
 
@@ -162,6 +165,9 @@ def main() -> int:
     ap.add_argument("--snaps")
     ap.add_argument("--out", required=True)
     ap.add_argument("--own", choices=("fill", "win", "off"), default="fill")
+    ap.add_argument("--keep-base-fw", action="store_true",
+                    help="link the device capture's Ethernet images as they are (default: write them with the Ethernet "
+                         "base firmware replaced by the stub, orrery.basefw, docs/capture.md section 7)")
     args = ap.parse_args()
     pm, ps = Path(args.programs), Path(args.system)
     dm, ds = pm / "dump", ps / "dump"
@@ -234,6 +240,9 @@ def main() -> int:
             rep["hostlog_filtered"] = {"kept": n_kept, "dropped_tensix_workers_not_in_programs": n_drop}
             print(f"ASSEMBLE host log: {n_kept} records kept, {n_drop} Tensix records to the system part's workers that "
                   f"the program capture's chip has not dropped")
+            n_sys += 1
+        elif p.name.startswith("l1_init_eth_") and p.suffix == ".bin" and not args.keep_base_fw:
+            (od / p.name).write_bytes(basefw.strip(p.read_bytes()))  # (the base firmware -> the stub)
             n_sys += 1
         elif p.name.startswith("l1_init_eth_") or p.name in ("hostlog.bin", "hostlog.bin.gz"):
             link(p, od / p.name)

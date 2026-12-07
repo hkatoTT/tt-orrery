@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """orrery: gather what the timing simulator needs from one capture run, next to its program dump.
 
-    python3 capture/orrery_collect.py OUT TREE
+    python3 capture/orrery_collect.py OUT TREE [--keep-base-fw]
 
 OUT is the capture's directory, TREE the tt-metal tree the run used (its kernel and firmware builds, its SFPI
 toolchain, its SoC descriptors).  OUT/dump/program_<id>.json (+ bin_*.bin, l1_static_*.bin, seq.jsonl, rta_<n>.json,
@@ -17,6 +17,8 @@ This copies, under OUT/:
   prof/cpp_device_perf_report_<i>.csv.gz    the per-op report, only the dumped device's rows
   soc/                                      the Blackhole SoC descriptor(s)
   manifest.json                             what was copied, sizes, the tree's HEAD, the objdump used
+The active Ethernet cores' images (dump/l1_init_eth_*.bin) are rewritten with the Ethernet base firmware replaced by
+the stub (orrery.basefw, docs/capture.md section 7) unless --keep-base-fw.
 Many chips: every device's profile rows when the dump has every device's programs (system.json);
 the fabric routers' kernel ELFs (the kernel root's newest fabric_erisc_router builds: the routers are launched by the
 host, so no program JSON names them); a summary of dump/hostlog.bin (records by kind), which is then gzipped.
@@ -30,10 +32,15 @@ import os
 import shutil
 import subprocess
 import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from orrery import basefw  # noqa: E402
 
 
 def main():
-    out, tree = sys.argv[1], sys.argv[2]
+    keep_base_fw = "--keep-base-fw" in sys.argv
+    out, tree = [a for a in sys.argv[1:] if a != "--keep-base-fw"][:2]
     man = {"programs": [], "copied": [], "missing": [], "problems": []}
     try:
         man["tree_head"] = subprocess.run(["git", "-C", tree, "log", "--oneline", "-1"], capture_output=True,
@@ -203,6 +210,10 @@ def main():
                           "by_kind": counts}
         subprocess.run(["gzip", "-f", hl])
         print(f"orrery_collect: hostlog {man['hostlog']}")
+    if not keep_base_fw:  # (the Ethernet base firmware -> the stub)
+        n_eth, n_held = basefw.strip_capture(out)
+        man["eth_base_fw"] = {"images": n_eth, "replaced": n_held}
+        print(f"orrery_collect: the Ethernet base firmware replaced by the stub in {n_held} of {n_eth} images")
     json.dump(man, open(os.path.join(out, "manifest.json"), "w"), indent=1)
     print(f"orrery_collect: {len(man['programs'])} programs, {len(elfs)} kernel ELFs "
           f"({len(man['missing'])} missing), firmware roots {len(fw_roots)}, profiles {len(prof)} "

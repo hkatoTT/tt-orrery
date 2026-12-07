@@ -26,9 +26,11 @@ import struct
 import sys
 import threading
 import time
+import warnings
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from . import basefw
 from .bundle import DISPATCH_MODE_HOST, RUN_MSG_GO, Bundle, LaunchMsg, Program
 from .cache import default_timing
 from .launch import Unsupported
@@ -177,9 +179,20 @@ class Capture:
         system = json.loads((dump / "system.json").read_text())
         spec = SystemSpec.from_capture(dump / "system.json")
         eth = {}
+        keep = os.environ.get("ORRERY_ETH_BASE_FW", "stub") == "keep"
+        held = 0
         for p in dump.glob("l1_init_eth_*.bin"):
             dev = int(p.stem.split("_")[-1])
-            eth[dev] = (p.read_bytes(), json.loads(p.with_suffix(".json").read_text()))
+            img = p.read_bytes()
+            if not keep:  # (the Ethernet base firmware's parts -> the stub: orrery.basefw, docs/capture.md section 7)
+                s = basefw.strip(img)
+                held += s != img
+                img = s
+            eth[dev] = (img, json.loads(p.with_suffix(".json").read_text()))
+        if held:
+            warnings.warn(f"{root}: the Ethernet base firmware in {held} of the capture's images replaced by the stub "
+                          f"(docs/capture.md, section 7; python3 -m orrery.basefw rewrites the capture, "
+                          f"ORRERY_ETH_BASE_FW=keep runs the captured base firmware)", stacklevel=2)
         hl = dump / "hostlog.bin.gz"
         if not hl.exists():
             hl = dump / "hostlog.bin"

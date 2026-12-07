@@ -329,6 +329,8 @@ See [docs/capture.md](docs/capture.md) for the details. In short:
    On a machine without the device, run under tt-metal's mock cluster (`TT_METAL_MOCK_CLUSTER_DESC_PATH`, with
    `capture/mock_plugin.py` for pytest) or under ttsim, then assemble with a device capture of the same system
    (`capture/orrery_assemble.py`).
+   Both tools replace the Ethernet base firmware in the capture's Ethernet images by a stub, as in the examples
+   ([docs/capture.md](docs/capture.md#7-the-ethernet-base-firmware-is-not-shipped)), so a capture can be shared.
 3. Simulate: `tools/orrery_step.py $OUT` (multi-chip, the enqueues in order) or `orrery.launch.run_program` for one
    program on one chip (as `examples/run_program.py` does).
 

@@ -146,6 +146,11 @@ interleave differently (each chip's span -0.45 to +0.42 %, the median span 3.91 
 benchmark's periods stay as close to the device's (mean |ln(orrery / device)| 0.0577 -> 0.0574 over 13 cases).
 `checks/step_fab_ar.json` is the record with the stub.
 
-A capture of your own carries the base firmware in its Ethernet images: replace it as above before you share the
-capture.
+A capture of your own carries the base firmware in its Ethernet images until it is replaced in the same way, which
+orrery does by default: `capture/orrery_collect.py` rewrites the capture's Ethernet images with the stub, and
+`capture/orrery_assemble.py` writes the assembled bundle's images with it (both take `--keep-base-fw` to keep the
+images as read); `python3 -m orrery.basefw CAPTURE` rewrites a capture's images in place (`--check` only reports, and
+exits 1 when an image still holds it); and the loader (`orrery.capture.Capture.load`) replaces it in memory when a
+capture still has it, with a warning (`ORRERY_ETH_BASE_FW=keep` runs the captured base firmware instead). Replace it
+before you share a capture.
 
