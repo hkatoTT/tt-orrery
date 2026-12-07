@@ -1,0 +1,1896 @@
+diff --git a/tt_metal/distributed/fd_mesh_command_queue.cpp b/tt_metal/distributed/fd_mesh_command_queue.cpp
+index 73bb609..dfe05f3 100644
+--- a/tt_metal/distributed/fd_mesh_command_queue.cpp
++++ b/tt_metal/distributed/fd_mesh_command_queue.cpp
+@@ -55,6 +55,8 @@
+ #include "tt_metal/impl/program/dispatch.hpp"
+ #include "tt_metal/impl/trace/dispatch.hpp"
+ #include "tt_metal/impl/program/program_command_sequence.hpp"
++#include "tt_metal/impl/program/program_dump.hpp"
++#include "llrt/host_setup_log.hpp"
+ #include "tt_metal/impl/allocator/allocator.hpp"
+ #include "tt_metal/tools/profiler/tt_metal_tracy.hpp"
+ #include "tt_metal/impl/device/dispatch.hpp"
+@@ -408,6 +410,26 @@ void FDMeshCommandQueue::clear_expected_num_workers_completed() {
+ 
+ void FDMeshCommandQueue::enqueue_mesh_workload(MeshWorkload& mesh_workload, bool blocking) {
+     ZoneScopedN("EnqueueProgram");
++    // Program dump: the program as it is about to be sent, for offline tools (off unless TT_METAL_PROGRAM_DUMP is set)
++    // (every device range, the enqueue sequence, the system once; the host setup log stops here. With
++    // TT_METAL_PROGRAM_DUMP_SNAP=1, outside a trace capture, the queue finished and the small buffers the args point at read
++    // first; before the API lock, which finish() takes)
++    if (std::getenv("TT_METAL_PROGRAM_DUMP") != nullptr) {
++        tt::host_setup_log::stop();
++        const uint64_t dump_n = program_dump::next_enqueue_index();
++        const char* dump_on = std::getenv("TT_METAL_PROGRAM_DUMP_ON");
++        if (std::getenv("TT_METAL_PROGRAM_DUMP_SNAP") != nullptr && std::getenv("TT_METAL_PROGRAM_DUMP_SEQ") != nullptr &&
++            !trace_id_.has_value() && (dump_on == nullptr || std::string(dump_on) != "0")) {
++            this->finish({});
++            program_dump::snapshot(mesh_workload, mesh_device_, dump_n);
++        }
++        program_dump::on_enqueue(
++            mesh_workload,
++            mesh_device_,
++            mesh_device_->allocator_impl()->get_config().l1_unreserved_base,
++            trace_id_.has_value(),
++            dump_n);
++    }
+     auto lock = lock_api_function_();
+     in_use_ = true;
+     // The active sub-device manager id doubles as the key for per-program cached command sequences.
+@@ -792,6 +814,10 @@ bool FDMeshCommandQueue::write_shard_to_device(
+     ttsl::Span<const SubDeviceId> sub_device_ids,
+     std::shared_ptr<experimental::PinnedMemory> pinned_memory,
+     const tt::tt_metal::CoreRangeSet* logical_core_filter) {
++    if (this->get_target_device_type() == tt::TargetDevice::Mock && std::getenv("TT_METAL_PROGRAM_DUMP") != nullptr) {
++        // Program dump: the host's data of a small buffer into the mock's shadow, for the snapshots (program_dump.hpp)
++        program_dump::mock_write(*buffer.get_device_buffer(device_coord), region, src);
++    }
+     if (this->get_target_device_type() == tt::TargetDevice::Mock ||
+         this->get_target_device_type() == tt::TargetDevice::Emule) {
+         return false;
+diff --git a/tt_metal/distributed/sd_mesh_command_queue.cpp b/tt_metal/distributed/sd_mesh_command_queue.cpp
+index 73df914..7a55104 100644
+--- a/tt_metal/distributed/sd_mesh_command_queue.cpp
++++ b/tt_metal/distributed/sd_mesh_command_queue.cpp
+@@ -13,6 +13,8 @@
+ #include "tt_metal/impl/threading/thread_pool.hpp"
+ #include "tt_metal/impl/program/program_impl.hpp"
+ #include "tt_metal/impl/program/slow_dispatch.hpp"
++#include "tt_metal/impl/program/program_dump.hpp"
++#include "llrt/host_setup_log.hpp"
+ #include <mesh_device.hpp>
+ #include <mesh_event.hpp>
+ #include <tt-metalium/experimental/core_subset_write/buffer_write.hpp>
+@@ -25,6 +27,7 @@
+ #include "emulated_program_runner.hpp"  // emule mesh register/run split
+ #endif
+ #include <utility>
++#include <optional>
+ #include <unordered_set>
+ #include <llrt/tt_cluster.hpp>
+ #include <llrt/llrt.hpp>
+@@ -259,8 +262,12 @@ void SDMeshCommandQueue::dispatch_program(const MeshCoordinateRange& coord_range
+     // generation. LaunchProgram / DispatchCompiledProgramToDevice below only register (defer flag set
+     // by the outer begin_mesh_dispatch).
+ 
+-    if (configure_only_) {
+-        log_warning(tt::LogMetal, "DISPATCH_PROGRAM cfg_only={}", configure_only_);
++    // Program dump: TT_METAL_PROGRAM_DUMP_NOLAUNCH=1 is configure-only for every workload (each program is written to
++    // its cores, nothing runs): a capture that does not wait for the kernels (on a simulator they take seconds to minutes)
++    if (configure_only_ || program_dump::no_launch()) {
++        if (configure_only_) {
++            log_warning(tt::LogMetal, "DISPATCH_PROGRAM cfg_only={}", configure_only_);
++        }
+         // Configure every device and stop: no go signal, nothing runs, nothing to wait for. These
+         // cores are not registered as busy, so a later dispatch does not wait on them.
+         for (auto* device : local_devices) {
+@@ -321,6 +328,21 @@ void SDMeshCommandQueue::enqueue_mesh_workload(MeshWorkload& mesh_workload, bool
+     if (!asynchronous_slow_dispatch_enabled_) {
+         wait_for_cores_idle();
+     }
++    // Program dump (off unless TT_METAL_PROGRAM_DUMP is set): the slow dispatch's side of the capture (the fast dispatch's is
++    // at the top of FDMeshCommandQueue::enqueue_mesh_workload). The host setup log stops; with TT_METAL_PROGRAM_DUMP_SNAP=1 the
++    // small buffers the args point at are read now, the earlier workloads done; the programs are written out after
++    // they are configured (compiled, offsets final, circular buffers placed, runtime args set), below.
++    std::optional<uint64_t> dump_n;
++    if (std::getenv("TT_METAL_PROGRAM_DUMP") != nullptr) {
++        tt::host_setup_log::stop();
++        dump_n = program_dump::next_enqueue_index();
++        const char* dump_on = std::getenv("TT_METAL_PROGRAM_DUMP_ON");
++        if (std::getenv("TT_METAL_PROGRAM_DUMP_SNAP") != nullptr && std::getenv("TT_METAL_PROGRAM_DUMP_SEQ") != nullptr &&
++            (dump_on == nullptr || std::string(dump_on) != "0")) {
++            wait_for_cores_idle();
++            program_dump::snapshot(mesh_workload, mesh_device_, *dump_n);
++        }
++    }
+     num_workloads_enqueued_++;
+ 
+     auto& range_program_map = mesh_workload.get_programs();
+@@ -392,6 +414,11 @@ void SDMeshCommandQueue::enqueue_mesh_workload(MeshWorkload& mesh_workload, bool
+             dispatch_program(coord_range, program, blocking);
+         }
+     }
++    if (dump_n.has_value()) {
++        program_dump::on_enqueue(
++            mesh_workload, mesh_device_, mesh_device_->allocator_impl()->get_config().l1_unreserved_base, false,
++            *dump_n);
++    }
+ }
+ 
+ MeshEvent SDMeshCommandQueue::enqueue_record_event(
+diff --git a/tt_metal/impl/device/firmware/risc_firmware_initializer.cpp b/tt_metal/impl/device/firmware/risc_firmware_initializer.cpp
+index 7d65252..1889324 100644
+--- a/tt_metal/impl/device/firmware/risc_firmware_initializer.cpp
++++ b/tt_metal/impl/device/firmware/risc_firmware_initializer.cpp
+@@ -6,7 +6,12 @@
+ 
+ #include <algorithm>
+ #include <cstdint>
++#include <cstdlib>
+ #include <chrono>
++#include <filesystem>
++#include <fstream>
++#include "llrt/host_setup_log.hpp"
++#include "llrt/mock_shadow.hpp"
+ #include <future>
+ #include <set>
+ #include <thread>
+@@ -240,6 +245,45 @@ void RiscFirmwareInitializer::run_launch_phase(const std::set<tt::ChipId>& devic
+             initialize_and_launch_firmware(device_id);
+         }
+     }
++    // Program dump (off unless TT_METAL_PROGRAM_DUMP is set): on a mock cluster nothing above runs, so the capture writes the
++    // Tensix init image here: the host's writes of initialize_and_launch_firmware's Tensix part for logical core (0, 0)
++    // (its core_info, the bank and logical-to-virtual tables, the firmware, the launch and go messages; no reset, no
++    // wait), kept by the shadow (mock_shadow.hpp: the mock chips keep nothing) and written out as l1_init_<device>.bin
++    // as on a device. The active ethernet cores' image is not made (their init reads back and waits on the base
++    // firmware). The host log starts here as it would after the image.
++    if (const char* dump_dir = std::getenv("TT_METAL_PROGRAM_DUMP");
++        dump_dir != nullptr && cluster_.get_target_device_type() == tt::TargetDevice::Mock) {
++        for (tt::ChipId device_id : device_ids) {
++            const CoreCoord grid = cluster_.get_soc_desc(device_id).get_grid_size(CoreType::TENSIX);
++            const CoreCoord start_core =
++                cluster_.get_virtual_coordinate_from_logical_coordinates(device_id, CoreCoord(0, 0), CoreType::WORKER);
++            const CoreCoord end_core = cluster_.get_virtual_coordinate_from_logical_coordinates(
++                device_id, CoreCoord(grid.x - 1, grid.y - 1), CoreType::WORKER);
++            tt::mock_shadow::watch(static_cast<int>(device_id), start_core.x, start_core.y);
++            auto factory = hal_.get_dev_msgs_factory(HalProgrammableCoreType::TENSIX);
++            auto core_info = populate_core_info_msg(device_id, HalProgrammableCoreType::TENSIX);
++            auto launch_msg = factory.create<dev_msgs::launch_msg_t>();
++            auto go_msg = factory.create<dev_msgs::go_msg_t>();
++            go_msg.view().signal() = dev_msgs::RUN_MSG_INIT;
++            core_info.view().absolute_logical_x() = 0;
++            core_info.view().absolute_logical_y() = 0;
++            cluster_.write_core_immediate(
++                core_info.data(),
++                core_info.size(),
++                {static_cast<size_t>(device_id), start_core},
++                hal_.get_dev_addr(HalProgrammableCoreType::TENSIX, HalL1MemAddrType::CORE_INFO));
++            initialize_firmware(
++                device_id, HalProgrammableCoreType::TENSIX, start_core, launch_msg.view(), go_msg.view(), end_core);
++            std::vector<uint8_t> dump_l1(worker_l1_unreserved_start_);
++            tt::mock_shadow::read(static_cast<int>(device_id), start_core.x, start_core.y, 0, dump_l1.data(), dump_l1.size());
++            std::error_code dump_ec;
++            std::filesystem::create_directories(dump_dir, dump_ec);
++            std::ofstream dump_f(
++                std::string(dump_dir) + "/l1_init_" + std::to_string(device_id) + ".bin", std::ios::binary);
++            dump_f.write(reinterpret_cast<const char*>(dump_l1.data()), static_cast<std::streamsize>(dump_l1.size()));
++            tt::host_setup_log::start(device_id);
++        }
++    }
+     initialized_ = true;
+ }
+ 
+@@ -605,6 +649,13 @@ void RiscFirmwareInitializer::generate_device_bank_to_noc_tables(
+     dram_bank_to_noc_xy.reserve(hal_.get_num_nocs() * num_dram_banks);
+     bool noc_translation_enabled =
+         !cluster_.is_mock_or_emulated() && cluster_.get_cluster_desc()->get_noc_translation_table_en().at(device_id);
++    // Program dump: a mock cluster's capture (TT_METAL_PROGRAM_DUMP) keeps the descriptor's NoC translation, so the init
++    // image's DRAM bank table holds the NoC 1 coordinates the chips use (without it they come out as -1 on Blackhole)
++    if (cluster_.get_target_device_type() == tt::TargetDevice::Mock && std::getenv("TT_METAL_PROGRAM_DUMP") != nullptr) {
++        const auto& dump_en = cluster_.get_cluster_desc()->get_noc_translation_table_en();
++        const auto dump_it = dump_en.find(device_id);
++        noc_translation_enabled = dump_it != dump_en.end() && dump_it->second;
++    }
+     bool dram_is_virtualized =
+         noc_translation_enabled && (hal_.get_virtualized_core_types().contains(dev_msgs::AddressableCoreType::DRAM));
+     for (unsigned int noc = 0; noc < hal_.get_num_nocs(); noc++) {
+@@ -1434,6 +1485,19 @@ void RiscFirmwareInitializer::initialize_and_launch_firmware(tt::ChipId device_i
+         device_id, CoreCoord(logical_grid_size.x - 1, logical_grid_size.y - 1), CoreType::WORKER);
+     initialize_firmware(
+         device_id, HalProgrammableCoreType::TENSIX, start_core, launch_msg.view(), go_msg.view(), end_core);
++    // Program dump (off unless TT_METAL_PROGRAM_DUMP is set): logical core (0, 0)'s L1 below the unreserved base as the host
++    // left it, the cores still in reset: firmware, its local memory init images, the bank and logical-to-virtual
++    // tables, mailboxes. Programs later overwrite the scratch part, so an offline replay boots from this one.
++    if (const char* dump_dir = std::getenv("TT_METAL_PROGRAM_DUMP")) {
++        std::vector<uint8_t> dump_l1(worker_l1_unreserved_start_);
++        cluster_.read_core(
++            dump_l1.data(), static_cast<uint32_t>(dump_l1.size()), tt_cxy_pair(device_id, start_core), 0);
++        std::error_code dump_ec;
++        std::filesystem::create_directories(dump_dir, dump_ec);
++        std::ofstream dump_f(
++            std::string(dump_dir) + "/l1_init_" + std::to_string(device_id) + ".bin", std::ios::binary);
++        dump_f.write(reinterpret_cast<const char*>(dump_l1.data()), static_cast<std::streamsize>(dump_l1.size()));
++    }
+ 
+     std::unordered_set<CoreCoord> dispatch_not_done_cores;
+     if (hal_.has_programmable_core_type(HalProgrammableCoreType::DISPATCH) &&
+@@ -1508,6 +1572,35 @@ void RiscFirmwareInitializer::initialize_and_launch_firmware(tt::ChipId device_i
+             not_done_cores.insert(virtual_core);
+         }
+     }
++    // Program dump (off unless TT_METAL_PROGRAM_DUMP is set): one active ethernet core's whole L1 as the host left it (the
++    // firmware launched: its images, the local memory init image, mailboxes, the base firmware's region), next to the
++    // Tensix image above; then the host's accesses to this chip are logged until the first program (host_setup_log.hpp,
++    // with TT_METAL_PROGRAM_DUMP_HOSTLOG=1), so an offline tool can replay them after booting from the images.
++    if (const char* dump_dir = std::getenv("TT_METAL_PROGRAM_DUMP")) {
++        const auto& dump_eth = this->get_control_plane_().get_active_ethernet_cores(device_id);
++        if (!dump_eth.empty()) {
++            const CoreCoord dump_logical = *dump_eth.begin();
++            const CoreCoord dump_virtual =
++                cluster_.get_virtual_coordinate_from_logical_coordinates(device_id, dump_logical, CoreType::ETH);
++            const uint32_t dump_n =
++                static_cast<uint32_t>(hal_.get_dev_size(HalProgrammableCoreType::ACTIVE_ETH, HalL1MemAddrType::BASE));
++            std::vector<uint8_t> dump_l1(dump_n);
++            cluster_.read_core(dump_l1.data(), dump_n, tt_cxy_pair(device_id, dump_virtual), 0);
++            std::error_code dump_ec;
++            std::filesystem::create_directories(dump_dir, dump_ec);
++            const std::string dump_base = std::string(dump_dir) + "/l1_init_eth_" + std::to_string(device_id);
++            std::ofstream dump_f(dump_base + ".bin", std::ios::binary);
++            dump_f.write(reinterpret_cast<const char*>(dump_l1.data()), static_cast<std::streamsize>(dump_l1.size()));
++            std::ofstream dump_j(dump_base + ".json");
++            dump_j << "{\"logical\": [" << dump_logical.x << ", " << dump_logical.y << "], \"virtual\": ["
++                   << dump_virtual.x << ", " << dump_virtual.y << "], \"size\": " << dump_n
++                   << ", \"core_info\": " << hal_.get_dev_addr(HalProgrammableCoreType::ACTIVE_ETH, HalL1MemAddrType::CORE_INFO)
++                   << ", \"fw_launch\": " << hal_.get_jit_build_config(
++                          hal_.get_programmable_core_type_index(HalProgrammableCoreType::ACTIVE_ETH), 0, 0).fw_launch_addr_value
++                   << "}\n";
++        }
++        tt::host_setup_log::start(device_id);
++    }
+ 
+     log_debug(tt::LogMetal, "Initializing idle ethernet cores");
+     dev_msgs_factory = hal_.get_dev_msgs_factory(HalProgrammableCoreType::IDLE_ETH);
+diff --git a/tt_metal/impl/program/program_dump.hpp b/tt_metal/impl/program/program_dump.hpp
+new file mode 100644
+index 0000000..da415bc
+--- /dev/null
++++ b/tt_metal/impl/program/program_dump.hpp
+@@ -0,0 +1,1188 @@
++// SPDX-FileCopyrightText: © 2026 Tenstorrent USA, Inc.
++//
++// SPDX-License-Identifier: Apache-2.0
++
++#pragma once
++
++// Program dump: one program as the fast dispatch is about to send it, written out for offline tools (replay, checks).
++// Off unless TT_METAL_PROGRAM_DUMP=<dir> is set.  Then the first TT_METAL_PROGRAM_DUMP_MAX (default 4) programs whose kernels'
++// full names contain TT_METAL_PROGRAM_DUMP_MATCH (default: any) are written once each, for the first device of the first
++// device range of their mesh workload:
++//   <dir>/program_<id>.json     kernel groups (cores, launch message bytes, kernel text offsets, RTA layout), the
++//                               program config offsets, kernels (processor, cores, ELF paths, compile-time args, the
++//                               runtime args of every core, common runtime args), circular buffers of every core,
++//                               semaphores, the HAL's L1 map of a Tensix core, the virtual coordinates of every core
++//                               used, the kernel / firmware output roots
++//   <dir>/bin_<id>_<kernel>_<binary>.bin   each kernel binary as the loader packed it (what is written at the kernel
++//                               config base + the kernel text offset; XIP-transformed: not the ELF on disk)
++//   <dir>/l1_static_<device>.bin   one Tensix core's L1 below the kernel config region (firmware, mailboxes, the bank
++//                               and coordinate tables), read once a device (static after the device's init)
++// Nothing else changes: the dump only reads the program and, once a device, one core's L1.
++// Static resource checks: each CB record says whether it is "dynamic" (globally allocated
++// at an L1 buffer's address) or static (placed from the L1 unreserved base up); the program and each seq.jsonl enqueue
++// carry "l1_lowest", the lowest occupied L1 address of the workload's sub-device at the enqueue (what tt-metal's
++// validate_circular_buffer_region checks the static CBs against; null: no L1 buffer).  Values the host already holds:
++// nothing is read from a device for them.
++
++#include <cstdint>
++#include <cstdlib>
++#include <filesystem>
++#include <fstream>
++#include <atomic>
++#include <mutex>
++#include <optional>
++#include <unordered_map>
++#include <map>
++#include <set>
++#include <sstream>
++#include <string>
++#include <vector>
++#include <algorithm>
++#include <sys/statvfs.h>
++#include <unistd.h>  // (environ: dump/env.json)
++
++#include "impl/context/metal_context.hpp"
++#include "llrt/tt_cluster.hpp"
++#include "tt_memory.h"
++#include "tt_metal/impl/buffers/circular_buffer.hpp"
++#include "circular_buffer_constants.h"
++#include "hostdev/remote_dfb_constants.h"
++#include "impl/dataflow_buffer/dataflow_buffer_impl.hpp"
++#include "tt_metal/impl/buffers/semaphore.hpp"
++#include "tt_metal/impl/kernels/kernel.hpp"
++#include "tt_metal/impl/program/program_impl.hpp"
++#include "tt_metal/impl/allocator/allocator.hpp"
++#include "tt_metal/jit_build/build_env_manager.hpp"
++#include "tt_metal/impl/dispatch/host_device_transfer.hpp"
++#include "llrt/mock_shadow.hpp"
++#include <tt-metalium/mesh_coord.hpp>
++#include <tt-metalium/experimental/fabric/control_plane.hpp>
++
++namespace tt::tt_metal::program_dump {
++
++inline std::string json_str(const std::string& s) {
++    std::string o = "\"";
++    for (char c : s) {
++        if (c == '"' || c == '\\') {
++            o += '\\';
++            o += c;
++        } else if (static_cast<unsigned char>(c) < 0x20) {
++            o += ' ';
++        } else {
++            o += c;
++        }
++    }
++    return o + "\"";
++}
++
++template <typename T>
++inline std::string json_arr(const std::vector<T>& v) {
++    std::ostringstream o;
++    o << "[";
++    for (size_t i = 0; i < v.size(); i++) {
++        o << (i ? "," : "") << static_cast<uint64_t>(v[i]);
++    }
++    o << "]";
++    return o.str();
++}
++
++inline std::string hex_bytes(const uint8_t* p, size_t n) {
++    static const char* d = "0123456789abcdef";
++    std::string s;
++    s.reserve(2 * n + 2);
++    s += '"';
++    for (size_t i = 0; i < n; i++) {
++        s += d[p[i] >> 4];
++        s += d[p[i] & 15];
++    }
++    s += '"';
++    return s;
++}
++
++// what a capture ran on: "silicon", "simulator" (a simulated device), "mock" (a mock cluster: no chip at all), "emule"
++inline const char* target_name(IDevice* device) {
++    switch (MetalContext::instance(extract_context_id(device)).get_cluster().get_target_device_type()) {
++        case tt::TargetDevice::Silicon: return "silicon";
++        case tt::TargetDevice::Simulator: return "simulator";
++        case tt::TargetDevice::Mock: return "mock";
++        case tt::TargetDevice::Emule: return "emule";
++        default: return "other";
++    }
++}
++
++// TT_METAL_PROGRAM_DUMP_NOLAUNCH=1: the slow dispatch configures every program (binaries, config, runtime args, launch
++// message) and sends no go, as its configure-only mode: the capture does not wait for the kernels (on a simulator a
++// program's kernels take seconds to minutes). Later programs then read what the earlier ones did not write. Read once a
++// process (a function-local static), so the slow dispatch's off path is a flag read, not a getenv a program.
++inline bool no_launch() {
++    static const bool on = [] {
++        const char* e = std::getenv("TT_METAL_PROGRAM_DUMP_NOLAUNCH");
++        return e != nullptr && std::string(e) == "1";
++    }();
++    return on;
++}
++
++// devices: every device of the program's device range (TT_METAL_PROGRAM_DUMP_ALLDEV / TT_METAL_PROGRAM_DUMP_SEQ), or empty
++// the runtime args a dispatch sends. After a program's first dispatch its kernels' RuntimeArgsData point
++// into the program's command stream (dispatch.cpp, repoint_rta_data_into_command_stream), and a program cache hit's
++// patching (apply_resolved_bindings, override_runtime_arguments) writes there; the kernel's own vector keeps the first
++// dispatch's values. Reading the vector would record a cached program whose buffers had moved with the old
++// addresses (a buffer the warm-up had elsewhere), in rta_<n>.json and in the snapshot's choice of buffers.
++// (the dispatched words whatever their count; a count that differs from the vector's, or a vector's word that
++// differs, logged with TT_METAL_PROGRAM_DUMP_RTA_LOG=<file>: the vector is the first dispatch's)
++inline void rta_log(const char* what, const std::string& kname, const CoreCoord& core, size_t nv, size_t nd, size_t ndiff) {
++    static const char* f = std::getenv("TT_METAL_PROGRAM_DUMP_RTA_LOG");
++    if (f == nullptr) {
++        return;
++    }
++    std::ofstream(f, std::ios::app) << what << " " << kname << " core " << core.x << "," << core.y << " vector " << nv
++                                    << " dispatched " << nd << " words differ " << ndiff << "\n";
++}
++template <typename K>
++inline std::vector<uint32_t> live_rta(K& k, const CoreCoord& core) {
++    const auto& v = k->runtime_args(core);
++    const auto& d = k->runtime_args_data(core);
++    if (d.data() == nullptr) {
++        rta_log("null", k->name(), core, v.size(), 0, 0);
++        return v;
++    }
++    std::vector<uint32_t> out(d.data(), d.data() + d.size());
++    if (d.size() != v.size()) {
++        rta_log("count", k->name(), core, v.size(), d.size(), 0);
++    }
++    static const char* tr = std::getenv("TT_METAL_PROGRAM_DUMP_RTA_TRACE");  // (a kernel name's substring: its words, both)
++    if (tr != nullptr && k->name().find(tr) != std::string::npos) {
++        static const char* f = std::getenv("TT_METAL_PROGRAM_DUMP_RTA_LOG");
++        if (f != nullptr) {
++            std::ofstream o(f, std::ios::app);
++            o << "trace " << k->name() << " core " << core.x << "," << core.y << " data " << static_cast<const void*>(d.data())
++              << " vec " << static_cast<const void*>(v.data()) << " vector";
++            for (size_t i = 0; i < std::min<size_t>(v.size(), 3); i++) o << " " << v[i];
++            o << " dispatched";
++            for (size_t i = 0; i < std::min<size_t>(out.size(), 3); i++) o << " " << out[i];
++            o << "\n";
++        }
++    }
++    return out;
++}
++template <typename K>
++inline std::vector<uint32_t> live_crta(K& k) {
++    const auto& v = k->common_runtime_args();
++    const auto& d = k->common_runtime_args_data();
++    if (d.data() == nullptr) {
++        return v;
++    }
++    if (d.size() != v.size()) {
++        rta_log("crta-count", k->name(), CoreCoord(0, 0), v.size(), d.size(), 0);
++    }
++    return std::vector<uint32_t>(d.data(), d.data() + d.size());
++}
++
++inline void maybe_dump(
++    Program& program,
++    IDevice* device,
++    uint64_t l1_unreserved_base,
++    const std::vector<int>& devices = {},
++    std::optional<uint64_t> l1_lowest = std::nullopt) {
++    static const char* dir_env = std::getenv("TT_METAL_PROGRAM_DUMP");
++    if (dir_env == nullptr || device == nullptr) {
++        return;
++    }
++    static std::mutex mu;
++    static std::set<uint64_t> done;
++    static std::set<int> l1_done;
++    static int count = 0;
++    std::lock_guard<std::mutex> lock(mu);
++    const char* max_env = std::getenv("TT_METAL_PROGRAM_DUMP_MAX");
++    const int max_n = max_env ? std::atoi(max_env) : (std::getenv("TT_METAL_PROGRAM_DUMP_SEQ") != nullptr ? 1 << 30 : 4);
++    if (count >= max_n) {
++        return;
++    }
++    auto& impl = program.impl();
++    const uint64_t pid = static_cast<uint64_t>(impl.get_id());
++    if (done.count(pid)) {
++        return;
++    }
++    const char* match_env = std::getenv("TT_METAL_PROGRAM_DUMP_MATCH");
++    const std::string match = match_env ? match_env : "";
++    auto& ctx = MetalContext::instance(extract_context_id(device));
++    const auto& hal = ctx.hal();
++    const uint32_t tix = hal.get_programmable_core_type_index(HalProgrammableCoreType::TENSIX);
++    bool hit = match.empty();
++    for (auto& [kid, k] : impl.get_kernels(tix)) {
++        if (k->get_full_kernel_name().find(match) != std::string::npos) {
++            hit = true;
++        }
++    }
++    if (!hit) {
++        return;
++    }
++    done.insert(pid);
++    count++;
++    const std::string dir = dir_env;
++    std::error_code ec;
++    std::filesystem::create_directories(dir, ec);
++    // Each part is written to its own string and added only when complete, so a part that fails (a refusal by the
++    // HAL, a missing binary) leaves valid JSON: the failure goes to "errors" and the other parts are kept.
++    std::vector<std::string> errors;
++    std::vector<std::pair<std::string, std::string>> parts;
++    auto part = [&](const char* name, const auto& fill) {
++        std::ostringstream o;
++        try {
++            fill(o);
++            parts.emplace_back(name, o.str());
++        } catch (const std::exception& e) {
++            errors.push_back(std::string(name) + ": " + e.what());
++        }
++    };
++    uint64_t build_key = 0;
++    std::string kroot;
++    BuildEnvManager* bem = nullptr;
++    part("build", [&](std::ostringstream& o) {
++        bem = &BuildEnvManager::get_instance(extract_context_id(device));
++        const auto& benv = bem->get_device_build_env(device->build_id());
++        build_key = benv.build_key();
++        kroot = benv.build_env.get_out_kernel_root_path();
++        o << "{\"build_id\": " << device->build_id() << ", \"build_key\": " << build_key
++          << ", \"kernel_root\": " << json_str(kroot)
++          << ", \"firmware_root\": " << json_str(benv.build_env.get_out_firmware_root_path()) << "}";
++    });
++    // the HAL's L1 map of a Tensix core (the types up to the coordinate tables), one entry at a time
++    part("hal_l1", [&](std::ostringstream& o) {
++        static const char* names[] = {"BASE", "BARRIER", "MAILBOX", "LAUNCH", "WATCHER", "DPRINT_BUFFERS", "PROFILER",
++                                      "KERNEL_CONFIG", "UNRESERVED", "DEFAULT_UNRESERVED", "CORE_INFO", "GO_MSG",
++                                      "LAUNCH_MSG_BUFFER_RD_PTR", "GO_MSG_INDEX", "LOCAL", "BANK_TO_NOC_SCRATCH",
++                                      "LOGICAL_TO_VIRTUAL_SCRATCH"};
++        o << "{";
++        bool first = true;
++        for (uint32_t t = 0; t < sizeof(names) / sizeof(names[0]); t++) {
++            const auto at = static_cast<HalL1MemAddrType>(t);
++            if (at == HalL1MemAddrType::UNRESERVED) {
++                continue;  // the HAL refuses it for TENSIX (TT_FATAL)
++            }
++            try {
++                const uint64_t addr = hal.get_dev_addr(HalProgrammableCoreType::TENSIX, at);
++                // the HAL refuses the size of TENSIX's KERNEL_CONFIG: dispatch sizes its ring as
++                // l1_unreserved_base - start (initialize_worker_config_buf_mgr), so the same here
++                const uint64_t size = at == HalL1MemAddrType::KERNEL_CONFIG
++                                          ? l1_unreserved_base - addr
++                                          : hal.get_dev_size(HalProgrammableCoreType::TENSIX, at);
++                o << (first ? "" : ", ") << json_str(names[t]) << ": [" << addr << ", " << size << "]";
++                first = false;
++            } catch (const std::exception& e) {
++                errors.push_back(std::string("hal_l1 ") + names[t] + ": " + e.what());
++            }
++        }
++        o << "}";
++    });
++    // what the capture ran on ("silicon", "simulator" = a simulated device, "mock" = no chip: no data, no images but the
++    // Tensix one; see target_name)
++    part("target", [&](std::ostringstream& o) { o << json_str(target_name(device)); });
++    part("l1", [&](std::ostringstream& o) {
++        o << "{\"noc_offset\": " << hal.get_l1_noc_offset(HalProgrammableCoreType::TENSIX)
++          << ", \"unreserved_base\": " << l1_unreserved_base << ", \"tensix_harvesting_mask\": "
++          << ctx.get_cluster().get_harvesting_mask(device->id()) << "}";
++    });
++    // the lowest occupied L1 address at this (the program's first) enqueue (on_enqueue's; null: none / unknown)
++    part("l1_lowest", [&](std::ostringstream& o) {
++        if (l1_lowest.has_value()) {
++            o << *l1_lowest;
++        } else {
++            o << "null";
++        }
++    });
++    // the program config of the Tensix cores
++    part("program_config", [&](std::ostringstream& o) {
++        const auto& pc = impl.get_program_config(tix);
++        o << "{\"rta_offset\": " << pc.rta_offset << ", \"sem_offset\": " << pc.sem_offset
++          << ", \"sem_size\": " << pc.sem_size << ", \"cb_offset\": " << pc.cb_offset << ", \"cb_size\": " << pc.cb_size
++          << ", \"dfb_offset\": " << pc.dfb_offset << ", \"dfb_size\": " << pc.dfb_size
++          << ", \"local_cb_size\": " << pc.local_cb_size << ", \"kernel_text_offset\": " << pc.kernel_text_offset
++          << ", \"kernel_text_size\": " << pc.kernel_text_size << "}";
++    });
++    // kernel groups (the launch message as the program holds it; dispatch fills kernel_config_base per enqueue)
++    CoreCoord probe_core{0, 0};
++    bool have_probe = false;
++    part("kernel_groups", [&](std::ostringstream& o) {
++        o << "[";
++        bool first = true;
++        for (auto& kg : impl.get_kernel_groups(tix)) {
++            const auto* lm = reinterpret_cast<const uint8_t*>(static_cast<const void*>(kg->launch_msg.data()));
++            o << (first ? "\n" : ",\n") << "{\"cores\": " << json_str(kg->core_ranges.str())
++              << ", \"kernel_ids\": " << json_arr(kg->kernel_ids) << ", \"rta_sizes\": " << json_arr(kg->rta_sizes)
++              << ", \"crta_offsets\": " << json_arr(kg->crta_offsets) << ", \"crta_sizes\": "
++              << json_arr(kg->crta_sizes) << ", \"total_rta_size\": " << kg->total_rta_size
++              << ", \"kernel_text_offsets\": " << json_arr(kg->kernel_text_offsets)
++              << ", \"launch_msg\": " << hex_bytes(lm, kg->launch_msg.size()) << "}";
++            first = false;
++            if (!have_probe && !kg->core_ranges.ranges().empty()) {
++                probe_core = kg->core_ranges.ranges()[0].start_coord;
++                have_probe = true;
++            }
++        }
++        o << "]";
++    });
++    // kernels: ELF paths, packed binaries, compile-time args, every core's runtime args
++    std::set<CoreCoord> used;
++    part("kernels", [&](std::ostringstream& o) {
++        o << "[";
++        bool first = true;
++        for (auto& [kid, k] : impl.get_kernels(tix)) {
++            const auto pct = k->get_kernel_programmable_core_type();
++            const auto pclass = k->get_kernel_processor_class();
++            o << (first ? "\n" : ",\n") << "{\"id\": " << kid << ", \"name\": " << json_str(k->name())
++              << ", \"full_name\": " << json_str(k->get_full_kernel_name())
++              << ", \"processor_class\": " << static_cast<uint32_t>(pclass) << ", \"binaries\": [";
++            first = false;
++            const auto& bins = k->binaries(build_key);
++            for (int b = 0; b < k->expected_num_binaries(); b++) {
++                const uint32_t ptype = k->get_kernel_processor_type(b);
++                const uint32_t pidx = hal.get_processor_index(pct, pclass, ptype);
++                std::string elf;
++                if (bem != nullptr) {
++                    elf = bem->get_kernel_binary_path(
++                        device->build_id(), tix, static_cast<uint32_t>(pclass), static_cast<int>(ptype), kroot,
++                        k->get_full_kernel_name());
++                }
++                const std::string bin_name =
++                    "bin_" + std::to_string(pid) + "_" + std::to_string(kid) + "_" + std::to_string(b) + ".bin";
++                uint32_t packed = 0, text_addr = 0, text_size = 0;
++                if (b < static_cast<int>(bins.size()) && bins[b] != nullptr) {
++                    const auto& mem = *bins[b];
++                    const auto& words = mem.data();
++                    std::ofstream bf(dir + "/" + bin_name, std::ios::binary);
++                    bf.write(
++                        reinterpret_cast<const char*>(words.data()),
++                        static_cast<std::streamsize>(words.size() * sizeof(uint32_t)));
++                    packed = mem.get_packed_size();
++                    text_addr = mem.get_text_addr();
++                    text_size = mem.get_text_size();
++                }
++                o << (b ? ", " : "") << "{\"processor_type\": " << ptype << ", \"processor_index\": " << pidx
++                  << ", \"elf\": " << json_str(elf) << ", \"bin\": " << json_str(bin_name)
++                  << ", \"packed_size\": " << packed << ", \"text_addr\": " << text_addr
++                  << ", \"text_size\": " << text_size << "}";
++            }
++            o << "], \"compile_time_args\": " << json_arr(k->compile_time_args()) << ", \"defines\": {";
++            // the kernel's defines (a data movement kernel's -D reach no defines_generated.h: offline tools that read
++            // the kernel's source need them to tell its #if branches)
++            bool fd = true;
++            for (const auto& [name, value] : k->defines()) {
++                o << (fd ? "" : ", ") << json_str(name) << ": " << json_str(value);
++                fd = false;
++            }
++            o << "}, \"common_runtime_args\": " << json_arr(live_crta(k)) << ", \"runtime_args\": {";
++            bool f2 = true;
++            for (const auto& core : k->logical_cores()) {
++                used.insert(core);
++                const auto ra = live_rta(k, core);
++                o << (f2 ? "" : ", ") << json_str(std::to_string(core.x) + "," + std::to_string(core.y)) << ": "
++                  << json_arr(ra);
++                f2 = false;
++            }
++            o << "}}";
++        }
++        o << "]";
++    });
++    // circular buffers of every core used
++    part("circular_buffers", [&](std::ostringstream& o) {
++        o << "{";
++        bool f3 = true;
++        for (const auto& core : used) {
++            o << (f3 ? "\n" : ",\n") << json_str(std::to_string(core.x) + "," + std::to_string(core.y)) << ": [";
++            f3 = false;
++            bool f4 = true;
++            for (const auto& cb : impl.circular_buffers_on_core(core)) {
++                for (uint8_t idx : cb->local_buffer_indices()) {
++                    o << (f4 ? "" : ", ") << "{\"index\": " << static_cast<uint32_t>(idx)
++                      << ", \"address\": " << cb->address() << ", \"size\": " << cb->size()
++                      << ", \"num_pages\": " << cb->num_pages(idx) << ", \"page_size\": " << cb->page_size(idx)
++                      << ", \"data_format\": " << static_cast<uint32_t>(cb->data_format(idx))
++                      << ", \"dynamic\": " << (cb->globally_allocated() ? "true" : "false") << "}";
++                    f4 = false;
++                }
++            }
++            o << "]";
++        }
++        o << "}";
++    });
++    // the CB objects in the program's order (buffer indices, core ranges as given) and the core ranges the dispatcher
++    // sends the CB configs to, one multicast a range, in its order: ProgramImpl::circular_buffers_unique_coreranges()
++    // (every CB's ranges, overlapping ones split until none overlap), then the cores of kernel groups with remote CBs
++    // that no CB covers (as dispatch.cpp's CircularBufferCommandGenerator). "x0,y0,x1,y1" in logical cores. For offline
++    // tools: the dispatcher's CB config writes cost ~0.4 us a range before the program starts.
++    auto rect_str = [](const CoreRange& r) {
++        return json_str(
++            std::to_string(r.start_coord.x) + "," + std::to_string(r.start_coord.y) + "," +
++            std::to_string(r.end_coord.x) + "," + std::to_string(r.end_coord.y));
++    };
++    part("cb_objects", [&](std::ostringstream& o) {
++        o << "[";
++        bool f6 = true;
++        for (const auto& cb : impl.circular_buffers()) {
++            o << (f6 ? "" : ", ") << "{\"indices\": [";
++            bool f7 = true;
++            for (uint8_t idx : cb->local_buffer_indices()) {
++                o << (f7 ? "" : ", ") << static_cast<uint32_t>(idx);
++                f7 = false;
++            }
++            o << "], \"remote_indices\": [";
++            f7 = true;
++            for (uint8_t idx : cb->remote_buffer_indices()) {
++                o << (f7 ? "" : ", ") << static_cast<uint32_t>(idx);
++                f7 = false;
++            }
++            o << "], \"address\": " << cb->address() << ", \"size\": " << cb->size()
++              << ", \"dynamic\": " << (cb->globally_allocated() ? "true" : "false") << ", \"ranges\": [";
++            f7 = true;
++            for (const CoreRange& r : cb->core_ranges().ranges()) {
++                o << (f7 ? "" : ", ") << rect_str(r);
++                f7 = false;
++            }
++            o << "]}";
++            f6 = false;
++        }
++        o << "]";
++    });
++    size_t cb_unique_count = 0;
++    part("cb_config_ranges", [&](std::ostringstream& o) {
++        auto ranges = impl.circular_buffers_unique_coreranges();
++        const size_t n_unique = ranges.size();
++        CoreRangeSet covered(ranges);
++        const uint32_t max_dfbs_cb = hal.get_num_dataflow_buffers();
++        for (const auto& kg : impl.get_kernel_groups(tix)) {
++            if (kg->launch_msg.view().kernel_config().min_remote_cb_start_index() >= max_dfbs_cb) {
++                continue;
++            }
++            const auto uncovered = kg->core_ranges.subtract(covered);
++            ranges.insert(ranges.end(), uncovered.ranges().begin(), uncovered.ranges().end());
++            covered = covered.merge(uncovered);
++        }
++        o << "[";
++        bool f8 = true;
++        for (const auto& r : ranges) {
++            o << (f8 ? "" : ", ") << rect_str(r);
++            f8 = false;
++        }
++        o << "]";
++        cb_unique_count = n_unique;
++    });
++    part("cb_config_unique", [&](std::ostringstream& o) { o << cb_unique_count; });
++    part("semaphores", [&](std::ostringstream& o) {
++        o << "[";
++        bool f5 = true;
++        for (const auto& s : impl.semaphores()) {
++            o << (f5 ? "" : ", ") << "{\"id\": " << s.id() << ", \"offset\": " << s.offset()
++              << ", \"initial_value\": " << s.initial_value() << ", \"cores\": " << json_str(s.core_range_set().str())
++              << ", \"core_type\": " << static_cast<uint32_t>(s.core_type()) << "}";
++            f5 = false;
++        }
++        o << "]";
++    });
++    // the virtual (NoC) coordinates of the cores used
++    part("virtual_cores", [&](std::ostringstream& o) {
++        o << "{";
++        bool f6 = true;
++        for (const auto& core : used) {
++            const CoreCoord v = device->worker_core_from_logical_core(core);
++            o << (f6 ? "" : ", ") << json_str(std::to_string(core.x) + "," + std::to_string(core.y)) << ": [" << v.x
++              << ", " << v.y << "]";
++            f6 = false;
++        }
++        o << "}";
++    });
++    // one core's static L1 (firmware, mailboxes, bank and coordinate tables), once a device
++    if (have_probe && !l1_done.count(device->id())) {
++        l1_done.insert(device->id());
++        part("l1_static", [&](std::ostringstream& o) {
++            const uint64_t kc = hal.get_dev_addr(HalProgrammableCoreType::TENSIX, HalL1MemAddrType::KERNEL_CONFIG);
++            const uint64_t noc_off = hal.get_l1_noc_offset(HalProgrammableCoreType::TENSIX);
++            std::vector<uint8_t> l1(static_cast<size_t>(kc));
++            const CoreCoord v = device->worker_core_from_logical_core(probe_core);
++            ctx.get_cluster().read_core(l1.data(), static_cast<uint32_t>(kc), tt_cxy_pair(device->id(), v), noc_off);
++            const std::string name = "l1_static_" + std::to_string(device->id()) + ".bin";
++            std::ofstream lf(dir + "/" + name, std::ios::binary);
++            lf.write(reinterpret_cast<const char*>(l1.data()), static_cast<std::streamsize>(l1.size()));
++            o << "{\"file\": " << json_str(name) << ", \"core\": [" << probe_core.x << ", " << probe_core.y
++              << "], \"virtual\": [" << v.x << ", " << v.y << "], \"size\": " << kc << "}";
++        });
++    }
++    std::ofstream f(dir + "/program_" + std::to_string(pid) + ".json");
++    f << "{\n\"program_id\": " << pid << ",\n\"device_id\": " << device->id() << ",\n\"tensix_index\": " << tix
++      << ",\n\"devices\": " << json_arr(devices);
++    for (const auto& [name, text] : parts) {
++        f << ",\n" << json_str(name) << ": " << text;
++    }
++    f << ",\n\"errors\": [";
++    for (size_t i = 0; i < errors.size(); i++) {
++        f << (i ? ", " : "") << json_str(errors[i]);
++    }
++    f << "]\n}\n";
++}
++
++
++// ---------------------------------------------------------------- many chips
++
++// Every core's runtime args of a program's Tensix kernels as they are now (they change between enqueues of a cached
++// program: buffer addresses, per-call counts), as JSON: {"<kernel id>": {"rt": {"x,y": [...]}, "crt": [...]}}
++inline std::string runtime_args_json(Program& program, IDevice* device) {
++    auto& impl = program.impl();
++    auto& ctx = MetalContext::instance(extract_context_id(device));
++    const uint32_t tix = ctx.hal().get_programmable_core_type_index(HalProgrammableCoreType::TENSIX);
++    std::ostringstream o;
++    o << "{";
++    bool first = true;
++    for (auto& [kid, k] : impl.get_kernels(tix)) {
++        o << (first ? "" : ", ") << json_str(std::to_string(kid)) << ": {\"rt\": {";
++        first = false;
++        bool f2 = true;
++        for (const auto& core : k->logical_cores()) {
++            o << (f2 ? "" : ", ") << json_str(std::to_string(core.x) + "," + std::to_string(core.y)) << ": "
++              << json_arr(live_rta(k, core));
++            f2 = false;
++        }
++        o << "}, \"crt\": " << json_arr(live_crta(k)) << "}";
++    }
++    o << "}";
++    return o.str();
++}
++
++// every core's config words of a program's Tensix cores as dispatch writes them for this enqueue (the circular
++// buffers' table with the remote entries, from the buffers' addresses now: a globally allocated one follows its tensor;
++// the dataflow buffers' table, serialize_dfb_config_for_core), as hex, and what is not taken (cross-node DFBs,
++// prefetcher pipes): {"cores": {"x,y": {"cb": "..", "dfb": ".."}}, "not_taken": [..]}. As slow_dispatch.cpp.
++inline std::string config_json(Program& program, IDevice* device) {
++    auto& impl = program.impl();
++    auto& ctx = MetalContext::instance(extract_context_id(device));
++    const auto& hal = ctx.hal();
++    const uint32_t tix = hal.get_programmable_core_type_index(HalProgrammableCoreType::TENSIX);
++    const uint32_t max_dfbs = hal.get_num_dataflow_buffers();
++    const auto& pc = impl.get_program_config(tix);
++    std::set<CoreCoord> used;
++    for (auto& [kid, k] : impl.get_kernels(tix)) {
++        for (const auto& c : k->logical_cores()) {
++            used.insert(c);
++        }
++    }
++    auto hex = [](const uint8_t* p, size_t n) {
++        static const char* d = "0123456789abcdef";
++        std::string h(2 * n, '0');
++        for (size_t i = 0; i < n; i++) {
++            h[2 * i] = d[p[i] >> 4];
++            h[2 * i + 1] = d[p[i] & 15];
++        }
++        return h;
++    };
++    std::ostringstream o;
++    std::set<std::string> not_taken;
++    o << "{\"cores\": {";
++    bool first = true;
++    for (const auto& core : used) {
++        KernelGroup* kg = impl.kernels_on_core(core, tix);
++        const auto& cbs = impl.circular_buffers_on_core(core);
++        const auto& dfbs = impl.dataflow_buffers_on_core(core);
++        const bool remote = kg != nullptr && kg->launch_msg.view().kernel_config().min_remote_cb_start_index() < max_dfbs;
++        std::string cb_hex, dfb_hex;
++        if (!cbs.empty() || remote) {
++            std::vector<uint32_t> v(pc.cb_size / sizeof(uint32_t), 0);
++            const uint32_t remote_at = pc.local_cb_size / sizeof(uint32_t);
++            for (const auto& cb : cbs) {
++                for (uint32_t i : cb->local_buffer_indices()) {
++                    const uint32_t b = i * UINT32_WORDS_PER_LOCAL_CIRCULAR_BUFFER_CONFIG;
++                    const uint32_t size = cb->size(), pages = cb->num_pages(i);
++                    if (b + 3 < v.size()) {
++                        v[b] = cb->address();
++                        v[b + 1] = size;
++                        v[b + 2] = pages;
++                        v[b + 3] = size / pages;
++                    }
++                }
++                for (uint32_t i : cb->remote_buffer_indices()) {
++                    const uint32_t b = remote_at + (max_dfbs - 1 - i) * UINT32_WORDS_PER_REMOTE_CIRCULAR_BUFFER_CONFIG;
++                    if (b + 1 < v.size()) {
++                        v[b] = static_cast<uint32_t>(cb->config_address());
++                        v[b + 1] = cb->page_size(i);
++                    }
++                }
++            }
++            cb_hex = hex(reinterpret_cast<const uint8_t*>(v.data()), v.size() * sizeof(uint32_t));
++        }
++        if (!dfbs.empty()) {
++            std::vector<uint8_t> v(pc.dfb_size, 0);
++            const size_t n = tt::tt_metal::experimental::dfb::detail::serialize_dfb_config_for_core(core, dfbs, v);
++            dfb_hex = hex(v.data(), n);
++        }
++        const auto& xn = impl.get_per_core_cross_node_dfbs();
++        if (auto it = xn.find(core); it != xn.end() && !it->second.empty()) {
++            not_taken.insert("cross_node_dfb");
++        }
++        const auto& pp = impl.get_per_core_prefetcher_pipes();
++        if (auto it = pp.find(core); it != pp.end() && !it->second.empty()) {
++            not_taken.insert("prefetcher_pipe");
++        }
++        if (cb_hex.empty() && dfb_hex.empty()) {
++            continue;
++        }
++        o << (first ? "" : ", ") << json_str(std::to_string(core.x) + "," + std::to_string(core.y)) << ": {\"cb\": "
++          << json_str(cb_hex) << ", \"dfb\": " << json_str(dfb_hex) << "}";
++        first = false;
++    }
++    o << "}, \"not_taken\": [";
++    bool f2 = true;
++    for (const auto& t : not_taken) {
++        o << (f2 ? "" : ", ") << json_str(t);
++        f2 = false;
++    }
++    o << "]}";
++    return o.str();
++}
++
++// The system once: each device's mesh coordinate, harvesting, worker grid (logical -> virtual), its ethernet
++// channels (virtual core, the peer chip and channel), the active ethernet cores (the fabric routers' cores), the
++// fabric node id.
++template <typename MeshDeviceT>
++inline void dump_system_once(MeshDeviceT* mesh_device, uint64_t l1_unreserved_base) {
++    static std::once_flag once;
++    std::call_once(once, [&] {
++        const std::string dir = std::getenv("TT_METAL_PROGRAM_DUMP");
++        std::ostringstream o;
++        o << "{\n\"mesh_shape\": [";
++        const auto& shape = mesh_device->shape();
++        for (size_t d = 0; d < shape.dims(); d++) {
++            o << (d ? ", " : "") << shape[static_cast<int32_t>(d)];
++        }
++        o << "],\n\"l1_unreserved_base\": " << l1_unreserved_base;
++        if (IDevice* d0 = mesh_device->get_device(distributed::MeshCoordinate::zero_coordinate(shape.dims()))) {
++            o << ",\n\"target\": " << json_str(target_name(d0));
++        }
++        o << ",\n\"devices\": [";
++        bool first = true;
++        for (const auto& coord : distributed::MeshCoordinateRange(shape)) {
++            IDevice* dev = mesh_device->get_device(coord);
++            if (dev == nullptr) {
++                continue;
++            }
++            auto& ctx = MetalContext::instance(extract_context_id(dev));
++            auto& cluster = ctx.get_cluster();
++            const int id = static_cast<int>(dev->id());
++            o << (first ? "\n" : ",\n") << "{\"id\": " << id << ", \"coord\": [";
++            first = false;
++            const auto c = coord.coords();
++            for (size_t d = 0; d < c.size(); d++) {
++                o << (d ? ", " : "") << c[d];
++            }
++            o << "], \"harvesting_mask\": " << cluster.get_harvesting_mask(id);
++            try {
++                const auto fid = ctx.get_control_plane().get_fabric_node_id_from_physical_chip_id(id);
++                o << ", \"fabric_node\": [" << *fid.mesh_id << ", " << fid.chip_id << "]";
++            } catch (const std::exception&) {
++            }
++            const CoreCoord g = dev->compute_with_storage_grid_size();
++            o << ", \"worker_grid\": [" << g.x << ", " << g.y << "], \"workers\": {";
++            bool f2 = true;
++            for (uint32_t y = 0; y < g.y; y++) {
++                for (uint32_t x = 0; x < g.x; x++) {
++                    const CoreCoord v = dev->worker_core_from_logical_core(CoreCoord(x, y));
++                    o << (f2 ? "" : ", ") << json_str(std::to_string(x) + "," + std::to_string(y)) << ": [" << v.x
++                      << ", " << v.y << "]";
++                    f2 = false;
++                }
++            }
++            o << "}, \"eth\": [";
++            bool f3 = true;
++            const auto& conns = cluster.get_ethernet_connections();
++            auto it = conns.find(id);
++            if (it != conns.end()) {
++                for (const auto& [chan, peer] : it->second) {
++                    const CoreCoord v = cluster.get_virtual_eth_core_from_channel(id, chan);
++                    o << (f3 ? "" : ", ") << "{\"chan\": " << chan << ", \"virtual\": [" << v.x << ", " << v.y
++                      << "], \"peer\": [" << std::get<0>(peer) << ", " << std::get<1>(peer) << "]}";
++                    f3 = false;
++                }
++            }
++            o << "], \"active_eth\": [";
++            bool f4 = true;
++            try {
++                for (const auto& lc : ctx.get_control_plane().get_active_ethernet_cores(id)) {
++                    const CoreCoord v = cluster.get_virtual_coordinate_from_logical_coordinates(id, lc, CoreType::ETH);
++                    o << (f4 ? "" : ", ") << "{\"logical\": [" << lc.x << ", " << lc.y << "], \"virtual\": [" << v.x
++                      << ", " << v.y << "]}";
++                    f4 = false;
++                }
++            } catch (const std::exception&) {
++            }
++            o << "]}";
++        }
++        o << "\n]\n}\n";
++        std::error_code ec;
++        std::filesystem::create_directories(dir, ec);
++        std::ofstream f(dir + "/system.json");
++        f << o.str();
++        // (the environment the run took, <dir>/env.json: the TT_METAL_* / TTNN_* variables at the first enqueue, and
++        // those of the comma-separated prefixes in TT_METAL_PROGRAM_DUMP_ENV, e.g. TT_METAL_TRACE_ALLOC_BEAM: what the
++        // trace allocator did on the device)
++        std::vector<std::string> extra;  // (TT_METAL_PROGRAM_DUMP_ENV: more prefixes, comma-separated)
++        if (const char* x = std::getenv("TT_METAL_PROGRAM_DUMP_ENV")) {
++            std::stringstream ss(x);
++            for (std::string t; std::getline(ss, t, ',');) {
++                if (!t.empty()) {
++                    extra.push_back(t);
++                }
++            }
++        }
++        auto extra_prefix = [&extra](const std::string& k) {
++            return std::any_of(extra.begin(), extra.end(), [&k](const std::string& x) { return k.rfind(x, 0) == 0; });
++        };
++        std::ostringstream e;
++        e << "{";
++        bool env_first = true;
++        for (char** p = ::environ; p != nullptr && *p != nullptr; ++p) {
++            const std::string kv(*p);
++            const auto eq = kv.find('=');
++            if (eq == std::string::npos) {
++                continue;
++            }
++            const std::string k = kv.substr(0, eq);
++            if (k.rfind("TT_METAL_", 0) != 0 && k.rfind("TTNN_", 0) != 0 && !extra_prefix(k)) {
++                continue;
++            }
++            std::string q;
++            for (const char c : kv.substr(eq + 1)) {
++                if (c == '"' || c == '\\') {
++                    q += '\\';
++                }
++                if (static_cast<unsigned char>(c) >= 0x20) {
++                    q += c;
++                }
++            }
++            e << (env_first ? "" : ",") << "\n\"" << k << "\": \"" << q << "\"";
++            env_first = false;
++        }
++        e << "\n}\n";
++        std::ofstream ef(dir + "/env.json");
++        ef << e.str();
++    });
++}
++
++// Each mesh workload enqueue (the fast dispatch's): the host setup log stops (host_setup_log.hpp); the system is written
++// once; with TT_METAL_PROGRAM_DUMP_ALLDEV=1 or TT_METAL_PROGRAM_DUMP_SEQ=1 every device range's program is dumped (not only the
++// first device's); with TT_METAL_PROGRAM_DUMP_SEQ=1, while TT_METAL_PROGRAM_DUMP_ON is not "0", the enqueue goes to <dir>/seq.jsonl
++// (its index, whether a trace is being captured, each range's program and devices) with every core's runtime args of
++// this enqueue in <dir>/rta_<index>.json.
++inline uint64_t next_enqueue_index() {
++    static std::atomic<uint64_t> n_enqueue{0};
++    return n_enqueue++;
++}
++
++// the lowest occupied L1 address of a program's sub-device(s) on the mesh (as validate_circular_buffer_region
++// asks it); none: no L1 buffer, or the allocator would not say
++template <typename MeshDeviceT>
++inline std::optional<uint64_t> lowest_l1(Program& program, MeshDeviceT* mesh_device) {
++    try {
++        const auto& ids = program.impl().determine_sub_device_ids(mesh_device);
++        if (auto a = mesh_device->lowest_occupied_compute_l1_address(ids); a.has_value()) {
++            return static_cast<uint64_t>(*a);
++        }
++    } catch (const std::exception&) {
++    }
++    return std::nullopt;
++}
++
++template <typename MeshDeviceT, typename WorkloadT>
++inline void on_enqueue(
++    WorkloadT& mesh_workload, MeshDeviceT* mesh_device, uint64_t l1_unreserved_base, bool tracing, uint64_t n) {
++    dump_system_once(mesh_device, l1_unreserved_base);
++    const bool seq = std::getenv("TT_METAL_PROGRAM_DUMP_SEQ") != nullptr;
++    const bool alldev = seq || std::getenv("TT_METAL_PROGRAM_DUMP_ALLDEV") != nullptr;
++    const char* on_env = std::getenv("TT_METAL_PROGRAM_DUMP_ON");
++    const bool on = on_env == nullptr || std::string(on_env) != "0";
++    // the lowest occupied L1 address of the workload's sub-device(s) now, the lowest over its programs (the
++    // workload is compiled and its CBs placed and checked already; nothing is allocated between that check and this
++    // enqueue)
++    std::optional<uint64_t> l1_lowest;
++    for (auto& [device_range, program] : mesh_workload.get_programs()) {
++        if (auto a = lowest_l1(program, mesh_device); a.has_value()) {
++            l1_lowest = l1_lowest.has_value() ? std::min(*l1_lowest, *a) : a;
++        }
++    }
++    if (!alldev) {
++        for (auto& [device_range, program] : mesh_workload.get_programs()) {
++            maybe_dump(program, mesh_device->get_device(device_range.start_coord()), l1_unreserved_base, {}, l1_lowest);
++            break;
++        }
++        return;
++    }
++    if (!on) {
++        return;
++    }
++    std::ostringstream line, rta;
++    line << "{\"n\": " << n << ", \"trace\": " << (tracing ? "true" : "false") << ", \"l1_lowest\": ";
++    if (l1_lowest.has_value()) {
++        line << *l1_lowest;
++    } else {
++        line << "null";
++    }
++    line << ", \"ranges\": [";
++    rta << "{\"n\": " << n << ", \"ranges\": [";
++    bool first = true;
++    for (auto& [device_range, program] : mesh_workload.get_programs()) {
++        std::vector<int> devices;
++        IDevice* first_dev = nullptr;
++        for (const auto& coord : device_range) {
++            IDevice* d = mesh_device->get_device(coord);
++            if (d != nullptr) {
++                devices.push_back(static_cast<int>(d->id()));
++                if (first_dev == nullptr) {
++                    first_dev = d;
++                }
++            }
++        }
++        if (first_dev == nullptr) {
++            continue;
++        }
++        maybe_dump(program, first_dev, l1_unreserved_base, devices, l1_lowest);
++        const uint64_t pid = static_cast<uint64_t>(program.impl().get_id());
++        line << (first ? "" : ", ") << "{\"pid\": " << pid << ", \"devices\": " << json_arr(devices) << "}";
++        if (seq) {
++            rta << (first ? "\n" : ",\n") << "{\"pid\": " << pid << ", \"devices\": " << json_arr(devices)
++                << ", \"kernels\": " << runtime_args_json(program, first_dev)
++                << ", \"cfg\": " << config_json(program, first_dev) << "}";
++        }
++        first = false;
++    }
++    line << "]}\n";
++    rta << "\n]}\n";
++    if (!seq) {
++        return;
++    }
++    static std::mutex mu;
++    std::lock_guard<std::mutex> lock(mu);
++    const std::string dir = std::getenv("TT_METAL_PROGRAM_DUMP");
++    std::ofstream f(dir + "/seq.jsonl", std::ios::app);
++    f << line.str();
++    std::ofstream r(dir + "/rta_" + std::to_string(n) + ".json");
++    r << rta.str();
++}
++
++
++// ---------------------------------------------------------------- the data that steers the kernels' control
++
++// The values every core's runtime args (and common args) hold for a program's Tensix kernels.
++inline void arg_values(Program& program, IDevice* device, std::set<uint32_t>& out) {
++    auto& ctx = MetalContext::instance(extract_context_id(device));
++    const uint32_t tix = ctx.hal().get_programmable_core_type_index(HalProgrammableCoreType::TENSIX);
++    std::set<CoreCoord> used;
++    for (auto& [kid, k] : program.impl().get_kernels(tix)) {
++        for (uint32_t v : live_crta(k)) {
++            out.insert(v);
++        }
++        for (const auto& core : k->logical_cores()) {
++            used.insert(core);
++            for (uint32_t v : live_rta(k, core)) {
++                out.insert(v);
++            }
++        }
++    }
++    // the addresses the buffers' tables hold (a globally allocated circular buffer's tensor, a dataflow buffer's
++    // borrowed memory)
++    for (const auto& cb : program.impl().circular_buffers()) {
++        if (cb->globally_allocated()) {
++            out.insert(static_cast<uint32_t>(cb->address()));
++        }
++    }
++    for (const auto& core : used) {
++        for (const auto& dfb : program.impl().dataflow_buffers_on_core(core)) {
++            if (dfb->borrows_memory() && dfb->borrowed_addr_ != 0) {
++                out.insert(dfb->borrowed_addr_);
++            }
++        }
++    }
++}
++
++// TT_METAL_PROGRAM_DUMP_SNAP=1 (with TT_METAL_PROGRAM_DUMP_SEQ=1, while TT_METAL_PROGRAM_DUMP_ON is not "0", outside a trace capture): before
++// the enqueue, the queue finished, every allocated buffer of at most TT_METAL_PROGRAM_DUMP_SNAP_KB (default 64) KB whose
++// address one of the enqueue's runtime args holds, read raw from each of its banks on every chip of the program's
++// range, to <dir>/snap_<n>.bin: a replay that computes no tile values takes the data that steers a kernel's control
++// (routing, positions, indices) from here. A record: u8 kind ('D' a DRAM bank: x = the bank, the address bank-local as the kernels
++// address it before the bank's offset; 'L' an L1 bank: x, y = its logical core, the address on the core), u8 0, u16
++// device, u16 x, u16 y, u64 address, u32 length, then the bytes.
++// Bounded snapshots (a long capture at a 1 MB cap can write tens of GB):
++//   TT_METAL_PROGRAM_DUMP_SNAP_MATCH=<a,b,..> with TT_METAL_PROGRAM_DUMP_SNAP_MATCH_KB=<kb>: the larger cap only before the enqueues of a
++//     program with a kernel whose full name holds one of the strings (others keep TT_METAL_PROGRAM_DUMP_SNAP_KB);
++//   TT_METAL_PROGRAM_DUMP_SNAP_MIN_FREE_MB=<mb>: before each snapshot, the dump directory's file system's free space; below it,
++//     no more snapshots for the process (<dir>/snap_stopped.txt says where), the run itself goes on;
++//   TT_METAL_PROGRAM_DUMP_SNAP_LOG=1: nothing read, nothing written but <dir>/snap_log.txt, a line an enqueue: n, the bytes and
++//     the buffers the snapshot would take (the size estimate before a real capture).
++// live_rta reads the dispatched words whatever their count (TT_METAL_PROGRAM_DUMP_RTA_LOG: the cases logged).
++// runtime args as dispatched (live_rta / live_crta: the command stream, not the kernel's vector).
++// TT_METAL_PROGRAM_DUMP_SNAP_LOG_DETAIL=<n,..>: the buffers each listed enqueue would take, with their layout.
++// Interior pointers: TT_METAL_PROGRAM_DUMP_SNAP_INTERIOR=1: a runtime arg that falls inside an allocated buffer (at or
++//   past its address, before its address + its aligned size a bank), not only at its address, takes that buffer too, once
++//   an enqueue (e.g. tables a kernel reads at an offset into its producer's output).
++template <typename MeshDeviceT, typename WorkloadT>
++inline void snapshot(WorkloadT& mesh_workload, MeshDeviceT* mesh_device, uint64_t n) {
++    // on a mock cluster the reads come from the shadow (mock_shadow.hpp), and a record is kept only where the host
++    // wrote (mock_write: the host's writes of small buffers): what the kernels compute is not there, and zeros would
++    // pass for the data that steers them
++    bool mock = false;
++    for (const auto& coord : distributed::MeshCoordinateRange(mesh_device->shape())) {
++        if (IDevice* d = mesh_device->get_device(coord)) {
++            mock = MetalContext::instance(extract_context_id(d)).get_cluster().get_target_device_type() ==
++                   tt::TargetDevice::Mock;
++            break;
++        }
++    }
++    static std::atomic<bool> snap_stopped{false};
++    if (snap_stopped.load()) {
++        return;
++    }
++    const std::string dir = std::getenv("TT_METAL_PROGRAM_DUMP");
++    if (const char* mf = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_MIN_FREE_MB")) {
++        struct statvfs sv {};
++        if (statvfs(dir.c_str(), &sv) == 0) {
++            const uint64_t free_mb = (static_cast<uint64_t>(sv.f_bavail) * static_cast<uint64_t>(sv.f_frsize)) >> 20;
++            if (free_mb < static_cast<uint64_t>(std::atoll(mf))) {
++                snap_stopped.store(true);
++                std::ofstream(dir + "/snap_stopped.txt", std::ios::app)
++                    << "enqueue " << n << ": " << free_mb << " MB free < " << mf << " MB: no more snapshots\n";
++                return;
++            }
++        }
++    }
++    const char* log_env = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_LOG");
++    const bool log_only = log_env != nullptr && std::string(log_env) == "1";
++    std::optional<tt::mock_shadow::Reading> mock_reading;
++    if (mock && !log_only) {
++        mock_reading.emplace();
++    }
++    const char* kb_env = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_KB");
++    const uint64_t limit = static_cast<uint64_t>(kb_env ? std::atoll(kb_env) : 64) << 10;
++    const char* mkb_env = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_MATCH_KB");
++    const uint64_t match_limit = static_cast<uint64_t>(mkb_env ? std::atoll(mkb_env) : 0) << 10;
++    std::vector<std::string> matches;
++    if (const char* m = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_MATCH")) {
++        std::stringstream ss(m);
++        std::string item;
++        while (std::getline(ss, item, ',')) {
++            if (!item.empty()) {
++                matches.push_back(item);
++            }
++        }
++    }
++    const uint64_t any_limit = std::max(limit, matches.empty() ? 0 : match_limit);
++    auto& alloc = *mesh_device->allocator_impl();
++    std::unordered_map<uint32_t, Buffer*> by_addr;
++    // TT_METAL_PROGRAM_DUMP_SNAP_LOG_DETAIL=<n,n,..> with TT_METAL_PROGRAM_DUMP_SNAP_LOG=1: for those enqueues, a line a buffer
++    // taken (its address, size, page size, bytes a bank, pages, DRAM or L1, sharded) to <dir>/snap_log_detail.txt
++    auto log_detail = [](uint64_t at) {
++        const char* e = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_LOG_DETAIL");
++        if (e == nullptr) {
++            return false;
++        }
++        std::stringstream ss(e);
++        std::string item;
++        while (std::getline(ss, item, ',')) {
++            if (!item.empty() && std::strtoull(item.c_str(), nullptr, 10) == at) {
++                return true;
++            }
++        }
++        return false;
++    };
++    const char* interior_env = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_INTERIOR");
++    const bool interior = interior_env != nullptr && std::string(interior_env) == "1";
++    std::map<uint32_t, Buffer*> by_start;  // (the buffers by address, for an arg inside one)
++    std::multimap<uint32_t, Buffer*> all_at;  // (every allocated buffer by address, for the detail log)
++    const bool any_detail = log_only && log_detail(n);
++    for (Buffer* b : alloc.get_allocated_buffers()) {
++        if (any_detail && b != nullptr && b->is_allocated()) {
++            all_at.emplace(b->address(), b);
++        }
++        if (b != nullptr && b->is_allocated() && b->size() <= any_limit) {
++            by_addr[b->address()] = b;
++            if (interior) {
++                by_start[b->address()] = b;
++            }
++        }
++    }
++    // the buffer an arg names: at its address, or with TT_METAL_PROGRAM_DUMP_SNAP_INTERIOR=1 inside it (bank-local extent)
++    auto buffer_of = [&](uint32_t a) -> Buffer* {
++        if (auto it = by_addr.find(a); it != by_addr.end()) {
++            return it->second;
++        }
++        if (!interior || by_start.empty()) {
++            return nullptr;
++        }
++        auto it = by_start.upper_bound(a);
++        if (it == by_start.begin()) {
++            return nullptr;
++        }
++        --it;
++        Buffer* b = it->second;
++        return a < it->first + b->aligned_size_per_bank() ? b : nullptr;
++    };
++    uint64_t log_bytes = 0, log_buffers = 0;
++    std::string blob;
++    auto put = [&](char kind, int dev, uint32_t x, uint32_t y, uint64_t addr, const std::vector<uint8_t>& data) {
++        const uint8_t k = static_cast<uint8_t>(kind), z = 0;
++        const uint16_t d16 = static_cast<uint16_t>(dev), x16 = static_cast<uint16_t>(x), y16 = static_cast<uint16_t>(y);
++        const uint32_t len = static_cast<uint32_t>(data.size());
++        blob.append(reinterpret_cast<const char*>(&k), 1);
++        blob.append(reinterpret_cast<const char*>(&z), 1);
++        blob.append(reinterpret_cast<const char*>(&d16), 2);
++        blob.append(reinterpret_cast<const char*>(&x16), 2);
++        blob.append(reinterpret_cast<const char*>(&y16), 2);
++        blob.append(reinterpret_cast<const char*>(&addr), 8);
++        blob.append(reinterpret_cast<const char*>(&len), 4);
++        blob.append(reinterpret_cast<const char*>(data.data()), data.size());
++    };
++    for (auto& [device_range, program] : mesh_workload.get_programs()) {
++        IDevice* first_dev = nullptr;
++        std::vector<IDevice*> devs;
++        for (const auto& coord : device_range) {
++            IDevice* d = mesh_device->get_device(coord);
++            if (d != nullptr) {
++                devs.push_back(d);
++                if (first_dev == nullptr) {
++                    first_dev = d;
++                }
++            }
++        }
++        if (first_dev == nullptr) {
++            continue;
++        }
++        std::set<uint32_t> args;
++        arg_values(program, first_dev, args);
++        uint64_t plimit = limit;
++        if (!matches.empty() && match_limit > limit) {
++            const uint32_t tix = MetalContext::instance(extract_context_id(first_dev))
++                                     .hal()
++                                     .get_programmable_core_type_index(HalProgrammableCoreType::TENSIX);
++            for (auto& [kid, k] : program.impl().get_kernels(tix)) {
++                const std::string full = k->get_full_kernel_name();
++                if (std::any_of(matches.begin(), matches.end(), [&](const std::string& s) {
++                        return full.find(s) != std::string::npos;
++                    })) {
++                    plimit = match_limit;
++                    break;
++                }
++            }
++        }
++        std::set<Buffer*> taken;  // (an interior arg and the buffer's own address take it once)
++        for (uint32_t a : args) {
++            if (any_detail) {  // (every allocated buffer at the arg's address, whatever its size)
++                for (auto [it, end] = all_at.equal_range(a); it != end; ++it) {
++                    Buffer* o = it->second;
++                    std::ofstream(dir + "/snap_log_detail.txt", std::ios::app)
++                        << n << " allat " << a << " size " << o->size() << " page " << o->page_size() << " per_bank "
++                        << o->aligned_size_per_bank() << " pages " << o->num_pages() << " dram " << o->is_dram()
++                        << " sharded " << (o->has_shard_spec() || o->buffer_distribution_spec().has_value())
++                        << " ptr " << static_cast<const void*>(o) << "\n";
++                }
++            }
++            Buffer* b = buffer_of(a);
++            if (b == nullptr || !taken.insert(b).second) {
++                continue;
++            }
++            if (b->size() > plimit) {
++                continue;
++            }
++            const uint64_t per_bank = b->aligned_size_per_bank();
++            if (log_only) {  // (the bytes the reads below would take, nothing read)
++                if (log_detail(n)) {  // (which buffer an arg named, and its layout)
++                    std::ofstream(dir + "/snap_log_detail.txt", std::ios::app)
++                        << n << " arg " << a << " buf " << b->address() << " size " << b->size() << " page " << b->page_size()
++                        << " per_bank " << per_bank << " pages " << b->num_pages() << " dram " << b->is_dram()
++                        << " sharded " << (b->has_shard_spec() || b->buffer_distribution_spec().has_value()) << " devs "
++                        << devs.size() << "\n";
++                }
++                uint64_t places = 0;
++                if (b->has_shard_spec() || b->buffer_distribution_spec().has_value()) {
++                    places = b->is_l1() ? b->get_buffer_page_mapping()->all_cores.size() : 0;
++                } else if (b->is_dram()) {
++                    places = alloc.get_num_banks(BufferType::DRAM);
++                } else {
++                    places = alloc.get_num_banks(BufferType::L1);
++                }
++                log_bytes += places * (per_bank + 20) * devs.size();
++                log_buffers += 1;
++                continue;
++            }
++            for (IDevice* d : devs) {
++                auto& cluster = MetalContext::instance(extract_context_id(d)).get_cluster();
++                const int dev = static_cast<int>(d->id());
++                std::vector<uint8_t> data(per_bank);
++                if (b->has_shard_spec() || b->buffer_distribution_spec().has_value()) {
++                    if (!b->is_l1()) {
++                        continue;  // (DRAM-sharded: not taken)
++                    }
++                    for (const CoreCoord& c : b->get_buffer_page_mapping()->all_cores) {
++                        const CoreCoord v = d->worker_core_from_logical_core(c);
++                        cluster.read_core(data.data(), static_cast<uint32_t>(per_bank), tt_cxy_pair(dev, v), b->address());
++                        if (!mock || tt::mock_shadow::last_hit()) {
++                            put('L', dev, c.x, c.y, b->address(), data);
++                        }
++                    }
++                } else if (b->is_dram()) {
++                    // (as WriteToDeviceDRAMChannel: the bank as the DRAM view, its bank-local address; the cluster adds
++                    // the view's offset)
++                    for (uint32_t bank = 0; bank < alloc.get_num_banks(BufferType::DRAM); bank++) {
++                        cluster.read_dram_vec(
++                            data.data(), static_cast<uint32_t>(per_bank), dev, static_cast<int>(bank), b->address());
++                        if (!mock || tt::mock_shadow::last_hit()) {
++                            put('D', dev, bank, 0, b->address(), data);
++                        }
++                    }
++                } else {
++                    for (uint32_t bank = 0; bank < alloc.get_num_banks(BufferType::L1); bank++) {
++                        const CoreCoord c = alloc.get_logical_core_from_bank_id(bank);
++                        const CoreCoord v = d->worker_core_from_logical_core(c);
++                        const uint64_t at = b->address() + alloc.get_bank_offset(BufferType::L1, bank);
++                        cluster.read_core(data.data(), static_cast<uint32_t>(per_bank), tt_cxy_pair(dev, v), at);
++                        if (!mock || tt::mock_shadow::last_hit()) {
++                            put('L', dev, c.x, c.y, at, data);
++                        }
++                    }
++                }
++            }
++        }
++    }
++    if (log_only) {
++        std::ofstream(dir + "/snap_log.txt", std::ios::app) << n << " " << log_bytes << " " << log_buffers << "\n";
++        return;
++    }
++    std::ofstream f(dir + "/snap_" + std::to_string(n) + ".bin", std::ios::binary);
++    f.write(blob.data(), static_cast<std::streamsize>(blob.size()));
++}
++
++// a mock cluster's host write of a buffer shard (FDMeshCommandQueue::write_shard_to_device drops it): with
++// TT_METAL_PROGRAM_DUMP and TT_METAL_PROGRAM_DUMP_SNAP set, a buffer of at most TT_METAL_PROGRAM_DUMP_SNAP_KB (64) KB is written page by
++// page through the cluster, as the slow dispatch writes it, into the shadow (the mock's chips keep nothing), so that
++// the snapshots hold what the host wrote (positions, page tables, an op test's routing).
++// with TT_METAL_PROGRAM_DUMP_SNAP_MATCH set, the shadow's cap is the larger of TT_METAL_PROGRAM_DUMP_SNAP_KB and
++// TT_METAL_PROGRAM_DUMP_SNAP_MATCH_KB: a matched program's snapshot (the larger cap) then holds a large host write too,
++// e.g. a packed input that an unpack program spreads into the buffers its kernels read, while the other programs'
++// snapshots keep the smaller cap (the shadow is host memory only: the snapshot files do not grow)
++inline void mock_write(Buffer& device_buffer, const std::optional<BufferRegion>& region, const void* src) {
++    if (std::getenv("TT_METAL_PROGRAM_DUMP") == nullptr || std::getenv("TT_METAL_PROGRAM_DUMP_SNAP") == nullptr || src == nullptr) {
++        return;
++    }
++    const char* kb_env = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_KB");
++    uint64_t limit = static_cast<uint64_t>(kb_env ? std::atoll(kb_env) : 64) << 10;
++    if (const char* m = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_MATCH"); m != nullptr && *m != '\0') {
++        const char* mkb_env = std::getenv("TT_METAL_PROGRAM_DUMP_SNAP_MATCH_KB");
++        limit = std::max(limit, static_cast<uint64_t>(mkb_env ? std::atoll(mkb_env) : 0) << 10);
++    }
++    if (device_buffer.size() > limit) {
++        return;
++    }
++    const BufferRegion r = region.value_or(BufferRegion(0, device_buffer.size()));
++    try {
++        auto view = device_buffer.impl().view(device_buffer, r);
++        tt::mock_shadow::RecordAll scope;
++        slow_dispatch::WriteToBuffer(*view, ttsl::Span<const uint8_t>(static_cast<const uint8_t*>(src), r.size));
++    } catch (const std::exception&) {
++        // (a layout the slow path does not write: left out of the snapshots)
++    }
++}
++
++}  // namespace tt::tt_metal::program_dump
+diff --git a/tt_metal/impl/program/program_dump.md b/tt_metal/impl/program/program_dump.md
+new file mode 100644
+index 0000000..19e3c17
+--- /dev/null
++++ b/tt_metal/impl/program/program_dump.md
+@@ -0,0 +1,56 @@
++# Program dump
++
++A dump of what the host sends to the cores (programs as dispatch is about to send them, the firmware's initial L1, the
++host's setup accesses, small input buffers), for offline tools: replaying a run, static resource checks. Code:
++`program_dump.hpp` (this directory), `tt_metal/llrt/host_setup_log.hpp`, `tt_metal/llrt/mock_shadow.hpp`, and the
++calls in `fd_mesh_command_queue.cpp`, `sd_mesh_command_queue.cpp`, `risc_firmware_initializer.cpp` and
++`tt_cluster.cpp`.
++
++**Off unless `TT_METAL_PROGRAM_DUMP=<dir>` is set.** Unset, an enqueue costs one `getenv` (in
++`enqueue_mesh_workload`; a trace replay does not enqueue its programs one by one, so a replay costs nothing); the
++cluster's core reads / writes check a static flag; device open calls `getenv` a few times. Kernels, firmware and
++everything sent to a device are the same with the dump on or off: it only copies what the host holds or receives.
++
++## Switches (environment, read while the dump is on)
++
++| Variable | Meaning |
++|---|---|
++| `TT_METAL_PROGRAM_DUMP=<dir>` | turns the dump on; everything goes to `<dir>` |
++| `TT_METAL_PROGRAM_DUMP_SEQ=1` | every enqueue to `seq.jsonl` and `rta_<n>.json`, every device range's program (not only the first device's) |
++| `TT_METAL_PROGRAM_DUMP_ON=0` | pause the per-enqueue records (a process can turn it on around the part it wants) |
++| `TT_METAL_PROGRAM_DUMP_MAX`, `_MATCH` | without `_SEQ`: the first `MAX` (default 4) programs whose kernels' full names contain `MATCH` |
++| `TT_METAL_PROGRAM_DUMP_ALLDEV=1` | every device range's program without `_SEQ` |
++| `TT_METAL_PROGRAM_DUMP_SNAP=1` | with `_SEQ`, outside a trace capture: before each enqueue (the queue finished), the small buffers its runtime args point at, to `snap_<n>.bin` |
++| `TT_METAL_PROGRAM_DUMP_SNAP_KB` | the largest buffer a snapshot takes (default 64 KB) |
++| `TT_METAL_PROGRAM_DUMP_SNAP_MATCH`, `_SNAP_MATCH_KB` | a larger cap only before programs with a kernel whose full name holds one of the comma-separated strings; on a mock cluster the host-side shadow keeps host writes up to the larger of the two caps, so a matched program's snapshot holds a large input the host wrote (the other snapshots keep the smaller cap) |
++| `TT_METAL_PROGRAM_DUMP_SNAP_INTERIOR=1` | a runtime arg inside a buffer (not only at its address) takes that buffer too |
++| `TT_METAL_PROGRAM_DUMP_SNAP_MIN_FREE_MB` | stop the snapshots (not the run) when the dump's file system has less free space (`snap_stopped.txt`) |
++| `TT_METAL_PROGRAM_DUMP_SNAP_LOG=1` | write no snapshot, only `snap_log.txt` (a line an enqueue: index, bytes, buffers): a size estimate |
++| `TT_METAL_PROGRAM_DUMP_SNAP_LOG_DETAIL=<n,..>` | the buffers the listed enqueues would take, with their layout (`snap_log_detail.txt`) |
++| `TT_METAL_PROGRAM_DUMP_HOSTLOG=1` | the host setup log (`hostlog.bin`) |
++| `TT_METAL_PROGRAM_DUMP_HOSTLOG_MB`, `_HOSTLOG_MAX_KB` | its data cap (default 1024 MB) and the largest access logged with its data (default 1024 KB) |
++| `TT_METAL_PROGRAM_DUMP_NOLAUNCH=1` | slow dispatch only: configure every program, send no go (a capture that does not wait for kernels); read once a process |
++| `TT_METAL_PROGRAM_DUMP_RTA_LOG=<file>`, `_RTA_TRACE=<name>` | log the runtime-arg reads that differ from the kernel's vector / of one kernel |
++| `TT_METAL_PROGRAM_DUMP_ENV=<p1,p2,..>` | more environment-variable prefixes for `env.json` (besides `TT_METAL_`, `TTNN_`) |
++
++## Files
++
++| File | Written | Content |
++|---|---|---|
++| `system.json` | once, at the first enqueue | `target` (`silicon`, `simulator`, `mock`, `emule`), `mesh_shape`, `devices`: each device's `id`, mesh `coord`, `harvesting_mask`, `fabric_node`, `worker_grid`, `workers` (logical → virtual), `eth` (channel, virtual core, peer), `active_eth` |
++| `env.json` | once, at the first enqueue | the process's `TT_METAL_*` / `TTNN_*` variables (and those of `TT_METAL_PROGRAM_DUMP_ENV`'s prefixes) as a JSON object |
++| `program_<id>.json` | once a program id | kernel groups (cores, the launch message bytes, kernel text offsets, runtime-arg layout), the program config offsets (`rta_offset`, `sem_offset`, `cb_offset`, `dfb_offset`, `kernel_text_offset`, sizes), `kernels` (name, full name, processor, cores, binaries, ELF paths, `compile_time_args`, `defines` (the kernel's preprocessor defines, name to value), `runtime_args` of every core, `common_runtime_args`), `circular_buffers` of every core (index, address, size, page size, data format, `dynamic`: placed at an L1 buffer's address), semaphores, the HAL's L1 map of a Tensix core, `l1_lowest` (the lowest occupied L1 address at its first enqueue, or null) |
++| `bin_<id>_<kernel>_<binary>.bin` | with the program | each kernel binary as the loader packed it (the bytes written at the kernel config base + the kernel text offset) |
++| `l1_static_<device>.bin` | once a device | one Tensix core's L1 below the kernel config region after the device's init (firmware, mailboxes, bank and coordinate tables) |
++| `l1_init_<device>.bin` | at device init | logical core (0, 0)'s L1 below the unreserved base as the host left it, the cores still in reset (firmware, its local memory init images, bank and coordinate tables, mailboxes) |
++| `l1_init_eth_<device>.bin`, `.json` | at device init | one active Ethernet core's whole L1 as the host left it with the firmware launched; the JSON: its `logical` and `virtual` coordinates, `size`, the `core_info` and `fw_launch` addresses |
++| `seq.jsonl` | with `_SEQ`, a line an enqueue | `n` (the enqueue index), `trace` (enqueued while a trace is captured), `l1_lowest`, `ranges`: each device range's `pid` (program id) and `devices` |
++| `rta_<n>.json` | with `_SEQ`, an enqueue | the runtime args as this enqueue dispatches them: `{"<kernel id>": {"rt": {"x,y": [..]}, "crt": [..]}}`, and the config words dispatch writes for each Tensix core (`{"cores": {"x,y": {"cb": hex, "dfb": hex}}, "not_taken": [..]}`) |
++| `snap_<n>.bin` | with `_SNAP`, an enqueue | records: u8 kind (`D` a DRAM bank: x = the bank, the bank-local address; `L` an L1 bank: x, y = the logical core), u8 0, u16 device, u16 x, u16 y, u64 address, u32 length, then the bytes |
++| `hostlog.bin` | with `_HOSTLOG`, from a chip's init image to the first enqueue | records: u8 op (1 write, 2 read, 3 register write, 4 register read, 5 assert reset, 6 deassert reset; `\| 0x80`: data left out), u8 core type (`T` Tensix, `E` Ethernet, `D` DRAM, `P` PCIe, `A` ARC, `?`), u16 chip, u16 x, u16 y (the coordinates the host used), u64 address, u32 length, then the bytes (resets: the RISC mask as a u64) |
++| `snap_log.txt`, `snap_log_detail.txt`, `snap_stopped.txt` | with the snapshot switches | text, a line an enqueue / buffer |
++
++All integers are little-endian. On a mock cluster (`TT_METAL_MOCK_CLUSTER_DESC_PATH`), where the chips keep nothing,
++the host's writes to the watched cores and its small buffer writes are kept in a host-side shadow
++(`mock_shadow.hpp`) so the init images and snapshots hold what the host wrote; a mock's reads stay empty for
++everything else, so no wait in tt-metal changes.
+diff --git a/tt_metal/llrt/host_setup_log.hpp b/tt_metal/llrt/host_setup_log.hpp
+new file mode 100644
+index 0000000..e2aebed
+--- /dev/null
++++ b/tt_metal/llrt/host_setup_log.hpp
+@@ -0,0 +1,117 @@
++// SPDX-FileCopyrightText: © 2026 Tenstorrent USA, Inc.
++//
++// SPDX-License-Identifier: Apache-2.0
++
++#pragma once
++
++// Host setup log (part of the program dump, program_dump.md): a log of what the host writes to and reads from the
++// chips' cores, so an offline tool can replay the host's side of a run (the routing tables, the fabric routers' launch and their ready
++// signal, the go messages) in order, after booting the firmware from the init images (program_dump.hpp).
++// Off unless TT_METAL_PROGRAM_DUMP=<dir> and TT_METAL_PROGRAM_DUMP_HOSTLOG=1 are set. A chip's accesses are logged from the
++// moment its firmware init image is written (start(chip)) until the first program is enqueued (stop()), to
++// <dir>/hostlog.bin, one record per access:
++//   u8 op (1 write, 2 read, 3 register write, 4 register read, 5 assert reset, 6 deassert reset; | 0x80: data left
++//   out), u8 core type ('T' Tensix, 'E' ethernet, 'D' DRAM, 'P' PCIe, 'A' ARC, '?' other), u16 chip, u16 x, u16 y
++//   (the coordinates the host used: translated / virtual), u64 address, u32 length, then the bytes (writes: what
++//   was written; reads: what came back; resets: UMD's RiscType mask as a u64).
++// Nothing else changes: the log only copies what the host already sends or receives.
++
++#include <atomic>
++#include <cstdint>
++#include <cstdlib>
++#include <cstring>
++#include <fstream>
++#include <mutex>
++#include <set>
++#include <string>
++
++namespace tt::host_setup_log {
++
++struct State {
++    std::mutex mu;
++    std::ofstream f;
++    std::set<int> chips;      // chips whose accesses are logged
++    bool stopped = false;
++    uint64_t bytes = 0;
++    bool enabled = false;
++    uint64_t cap = 0;         // TT_METAL_PROGRAM_DUMP_HOSTLOG_MB (default 1024): stop past this many bytes of data
++    uint32_t max_data = 0;    // larger accesses are logged without their data (TT_METAL_PROGRAM_DUMP_HOSTLOG_MAX_KB, 1024)
++    State() {
++        const char* dir = std::getenv("TT_METAL_PROGRAM_DUMP");
++        const char* on = std::getenv("TT_METAL_PROGRAM_DUMP_HOSTLOG");
++        enabled = dir != nullptr && on != nullptr && std::string(on) == "1";
++        const char* mb = std::getenv("TT_METAL_PROGRAM_DUMP_HOSTLOG_MB");
++        cap = static_cast<uint64_t>(mb ? std::atoll(mb) : 1024) << 20;
++        const char* kb = std::getenv("TT_METAL_PROGRAM_DUMP_HOSTLOG_MAX_KB");
++        max_data = static_cast<uint32_t>(kb ? std::atoll(kb) : 1024) << 10;
++    }
++};
++
++inline State& state() {
++    static State s;
++    return s;
++}
++
++inline bool on() {
++    static const bool enabled = state().enabled;
++    return enabled;
++}
++
++// A chip's firmware init image has been written: log its accesses from now on.
++inline void start(int chip) {
++    if (!on()) {
++        return;
++    }
++    State& s = state();
++    std::lock_guard<std::mutex> lock(s.mu);
++    if (s.stopped) {
++        return;
++    }
++    if (!s.f.is_open()) {
++        s.f.open(std::string(std::getenv("TT_METAL_PROGRAM_DUMP")) + "/hostlog.bin", std::ios::binary);
++    }
++    s.chips.insert(chip);
++}
++
++// The first program is being enqueued: the host's setup is over (the command queues carry the rest).
++inline void stop() {
++    if (!on()) {
++        return;
++    }
++    State& s = state();
++    std::lock_guard<std::mutex> lock(s.mu);
++    if (!s.stopped && s.f.is_open()) {
++        s.f.flush();
++        s.f.close();
++    }
++    s.stopped = true;
++}
++
++inline void record(uint8_t op, char core_type, int chip, uint32_t x, uint32_t y, uint64_t addr, const void* data,
++                   uint32_t len) {
++    if (!on()) {
++        return;
++    }
++    State& s = state();
++    std::lock_guard<std::mutex> lock(s.mu);
++    if (s.stopped || !s.f.is_open() || !s.chips.count(chip)) {
++        return;
++    }
++    const bool with_data = data != nullptr && len <= s.max_data && s.bytes + len <= s.cap;
++    const uint8_t hdr_op = with_data ? op : static_cast<uint8_t>(op | 0x80);
++    const uint8_t ct = static_cast<uint8_t>(core_type);
++    const uint16_t c = static_cast<uint16_t>(chip), xx = static_cast<uint16_t>(x), yy = static_cast<uint16_t>(y);
++    s.f.write(reinterpret_cast<const char*>(&hdr_op), 1);
++    s.f.write(reinterpret_cast<const char*>(&ct), 1);
++    s.f.write(reinterpret_cast<const char*>(&c), 2);
++    s.f.write(reinterpret_cast<const char*>(&xx), 2);
++    s.f.write(reinterpret_cast<const char*>(&yy), 2);
++    s.f.write(reinterpret_cast<const char*>(&addr), 8);
++    s.f.write(reinterpret_cast<const char*>(&len), 4);
++    if (with_data) {
++        s.f.write(reinterpret_cast<const char*>(data), len);
++        s.bytes += len;
++    }
++}
++
++}  // namespace tt::host_setup_log
+diff --git a/tt_metal/llrt/mock_shadow.hpp b/tt_metal/llrt/mock_shadow.hpp
+new file mode 100644
+index 0000000..38d3805
+--- /dev/null
++++ b/tt_metal/llrt/mock_shadow.hpp
+@@ -0,0 +1,119 @@
++// SPDX-FileCopyrightText: © 2026 Tenstorrent USA, Inc.
++//
++// SPDX-License-Identifier: Apache-2.0
++
++#pragma once
++
++// Program dump: the capture without a device. A mock cluster's chips
++// (TT_METAL_MOCK_CLUSTER_DESC_PATH) keep nothing, so the capture's own reads of the firmware init image would come back
++// empty. With TT_METAL_PROGRAM_DUMP set, the host's writes to the cores the capture watches (each chip's Tensix image core)
++// are kept here, in 4 KB pages, and the capture reads them from here. Nothing else reads this: the mock's own reads stay
++// as they are (empty), so no wait in tt-metal changes. Off unless a core is watched (shadow_watch).
++
++#include <algorithm>
++#include <array>
++#include <atomic>
++#include <cstdint>
++#include <cstring>
++#include <memory>
++#include <mutex>
++#include <set>
++#include <unordered_map>
++
++namespace tt::mock_shadow {
++
++struct State {
++    std::mutex mu;
++    std::atomic<bool> any{false};
++    std::set<uint64_t> watched;
++    std::unordered_map<uint64_t, std::unordered_map<uint64_t, std::unique_ptr<std::array<uint8_t, 4096>>>> pages;
++};
++
++inline State& state() {
++    static State s;
++    return s;
++}
++
++// scopes of this thread. RecordAll: every write is kept (not only the watched cores'): a small buffer's
++// contents the host writes on a mock (program_dump's mock_write). Reading: the cluster's reads of a mock chip come
++// from the shadow (program_dump's snapshot); last_hit says whether the last such read found anything the host wrote.
++inline thread_local int t_record_all = 0;
++inline thread_local int t_reading = 0;
++inline thread_local bool t_last_hit = false;
++struct RecordAll {
++    RecordAll() { ++t_record_all; }
++    ~RecordAll() { --t_record_all; }
++};
++struct Reading {
++    Reading() { ++t_reading; }
++    ~Reading() { --t_reading; }
++};
++inline bool reading() { return t_reading > 0; }
++inline bool last_hit() { return t_last_hit; }
++
++inline uint64_t key(int chip, uint32_t x, uint32_t y) {
++    return (static_cast<uint64_t>(static_cast<uint32_t>(chip)) << 32) | (static_cast<uint64_t>(x & 0xffff) << 16) |
++           (y & 0xffff);
++}
++
++// Keep the host's writes to this core from now on.
++inline void watch(int chip, uint32_t x, uint32_t y) {
++    State& s = state();
++    std::lock_guard<std::mutex> lock(s.mu);
++    s.watched.insert(key(chip, x, y));
++    s.any.store(true, std::memory_order_release);
++}
++
++inline void write(int chip, uint32_t x, uint32_t y, uint64_t addr, const void* data, size_t len) {
++    State& s = state();
++    if ((t_record_all == 0 && !s.any.load(std::memory_order_acquire)) || data == nullptr) {
++        return;
++    }
++    std::lock_guard<std::mutex> lock(s.mu);
++    const uint64_t k = key(chip, x, y);
++    if (t_record_all == 0 && !s.watched.count(k)) {
++        return;
++    }
++    auto& core = s.pages[k];
++    const auto* src = static_cast<const uint8_t*>(data);
++    while (len > 0) {
++        const uint64_t page = addr >> 12, off = addr & 4095;
++        const size_t n = std::min<size_t>(len, 4096 - off);
++        auto& p = core[page];
++        if (!p) {
++            p = std::make_unique<std::array<uint8_t, 4096>>();
++            p->fill(0);
++        }
++        std::memcpy(p->data() + off, src, n);
++        src += n;
++        addr += n;
++        len -= n;
++    }
++}
++
++// What the host wrote to [addr, addr + len) of a watched core (zeros where it wrote nothing).
++inline void read(int chip, uint32_t x, uint32_t y, uint64_t addr, void* dst, size_t len) {
++    State& s = state();
++    std::lock_guard<std::mutex> lock(s.mu);
++    auto* out = static_cast<uint8_t*>(dst);
++    std::memset(out, 0, len);
++    t_last_hit = false;
++    auto it = s.pages.find(key(chip, x, y));
++    if (it == s.pages.end()) {
++        return;
++    }
++    while (len > 0) {
++        const uint64_t page = addr >> 12, off = addr & 4095;
++        const size_t n = std::min<size_t>(len, 4096 - off);
++        auto p = it->second.find(page);
++        if (p != it->second.end() && p->second) {
++            std::memcpy(out, p->second->data() + off, n);
++            t_last_hit = true;
++        }
++        out += n;
++        addr += n;
++        len -= n;
++    }
++}
++
++}  // namespace tt::mock_shadow
+diff --git a/tt_metal/llrt/tt_cluster.cpp b/tt_metal/llrt/tt_cluster.cpp
+index 317bae9..5abade1 100644
+--- a/tt_metal/llrt/tt_cluster.cpp
++++ b/tt_metal/llrt/tt_cluster.cpp
+@@ -35,6 +35,8 @@
+ #include "sanitize_noc_host.hpp"
+ #include "tracy/Tracy.hpp"
+ #include "tunnels_from_mmio_device.hpp"
++#include "llrt/host_setup_log.hpp"
++#include "llrt/mock_shadow.hpp"
+ #include <tt-umd/utils/semver.hpp>
+ #include <tt-umd/cluster.hpp>
+ #include <tt-umd/cluster_descriptor.hpp>
+@@ -103,6 +105,21 @@ bool is_in_core_memory(
+ }  // namespace
+ namespace tt {
+ 
++// The program dump's host setup log (host_setup_log.hpp): the kind of core an access went to
++static char host_log_core_kind(tt::CoreType t) {
++    switch (t) {
++        case tt::CoreType::TENSIX:
++        case tt::CoreType::WORKER: return 'T';
++        case tt::CoreType::ETH:
++        case tt::CoreType::ACTIVE_ETH:
++        case tt::CoreType::IDLE_ETH: return 'E';
++        case tt::CoreType::DRAM: return 'D';
++        case tt::CoreType::PCIE: return 'P';
++        case tt::CoreType::ARC: return 'A';
++        default: return '?';
++    }
++}
++
+ std::unordered_set<ChipId> Cluster::simulator_target_devices(const std::filesystem::path& simulator_dir, tt::ARCH arch) {
+     // Open every chip UMD discovery finds for wh/bh.
+     const bool umd_discovers_topology = simulator_dir.extension() == ".so" && arch != tt::ARCH::QUASAR;
+@@ -843,12 +860,20 @@ void Cluster::deassert_risc_reset_at_core(
+     const tt_cxy_pair& core, const tt::umd::RiscType& soft_resets, bool staggered_start) const {
+     const metal_SocDescriptor& soc_desc = this->get_soc_desc(core.chip);
+     tt::umd::CoreCoord core_coord = soc_desc.get_coord_at(core, CoordSystem::TRANSLATED);
++    if (host_setup_log::on()) {
++        const uint64_t mask = static_cast<uint64_t>(soft_resets);
++        host_setup_log::record(6, host_log_core_kind(core_coord.core_type), static_cast<int>(core.chip), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), 0, &mask, 8);
++    }
+     this->driver_->deassert_risc_reset(core.chip, core_coord, soft_resets, staggered_start);
+ }
+ 
+ void Cluster::assert_risc_reset_at_core(const tt_cxy_pair& core, const tt::umd::RiscType& soft_resets) const {
+     const metal_SocDescriptor& soc_desc = this->get_soc_desc(core.chip);
+     tt::umd::CoreCoord core_coord = soc_desc.get_coord_at(core, CoordSystem::TRANSLATED);
++    if (host_setup_log::on()) {
++        const uint64_t mask = static_cast<uint64_t>(soft_resets);
++        host_setup_log::record(5, host_log_core_kind(core_coord.core_type), static_cast<int>(core.chip), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), 0, &mask, 8);
++    }
+     this->driver_->assert_risc_reset(core.chip, core_coord, soft_resets);
+ }
+ 
+@@ -928,6 +953,10 @@ void Cluster::write_core(
+             sz_in_bytes);
+     }
+     tt::umd::CoreCoord core_coord = soc_desc.get_coord_at(core, CoordSystem::TRANSLATED);
++    host_setup_log::record(1, host_log_core_kind(core_coord.core_type), static_cast<int>(chip_id), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), addr, mem_ptr, sz_in_bytes);
++    if (this->target_type_ == tt::TargetDevice::Mock) {  // program dump: the shadow of a mock chip's watched cores
++        mock_shadow::write(static_cast<int>(chip_id), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), addr, mem_ptr, sz_in_bytes);
++    }
+ 
+     if (this->supports_dma_operations(chip_id, sz_in_bytes)) {
+         this->driver_->dma_write_to_device(mem_ptr, sz_in_bytes, core.chip, core_coord, addr);
+@@ -968,6 +997,11 @@ void Cluster::read_core(void* mem_ptr, uint32_t size_in_bytes, tt_cxy_pair core,
+     } else {
+         this->driver_->read_from_device(mem_ptr, core.chip, core_coord, addr, size_in_bytes);
+     }
++    host_setup_log::record(2, host_log_core_kind(core_coord.core_type), static_cast<int>(chip_id), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), addr,
++        this->target_type_ == tt::TargetDevice::Mock ? nullptr : mem_ptr, size_in_bytes);  // (a mock chip returns nothing)
++    if (this->target_type_ == tt::TargetDevice::Mock && mock_shadow::reading()) {  // program dump: a snapshot on a mock
++        mock_shadow::read(static_cast<int>(chip_id), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), addr, mem_ptr, size_in_bytes);
++    }
+ }
+ 
+ void Cluster::write_core_immediate(const void* mem_ptr, uint32_t sz_in_bytes, tt_cxy_pair core, uint64_t addr) const {
+@@ -991,6 +1025,10 @@ void Cluster::write_core_immediate(const void* mem_ptr, uint32_t sz_in_bytes, tt
+     }
+ 
+     tt::umd::CoreCoord core_coord = soc_desc.get_coord_at(core, CoordSystem::TRANSLATED);
++    host_setup_log::record(1, host_log_core_kind(core_coord.core_type), static_cast<int>(chip_id), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), addr, mem_ptr, sz_in_bytes);
++    if (this->target_type_ == tt::TargetDevice::Mock) {  // program dump: the shadow of a mock chip's watched cores
++        mock_shadow::write(static_cast<int>(chip_id), static_cast<uint32_t>(core.x), static_cast<uint32_t>(core.y), addr, mem_ptr, sz_in_bytes);
++    }
+     const bool is_remote = this->get_cluster_desc()->is_chip_remote(chip_id);
+     if (is_remote && is_in_core_memory(soc_desc, core_coord, addr, sz_in_bytes)) {
+         // Write combining only splits writes through a local chip's TLB window. A remote chip's writes go over
+@@ -1032,6 +1070,11 @@ void Cluster::write_reg(const std::uint32_t* mem_ptr, tt_cxy_pair target, uint64
+             size_in_bytes);
+     }
+     tt::umd::CoreCoord target_coord = soc_desc.get_coord_at(target, CoordSystem::TRANSLATED);
++    host_setup_log::record(
++        3, host_log_core_kind(target_coord.core_type), static_cast<int>(chip_id), static_cast<uint32_t>(target.x), static_cast<uint32_t>(target.y), addr, mem_ptr, size_in_bytes);
++    if (this->target_type_ == tt::TargetDevice::Mock) {  // program dump
++        mock_shadow::write(static_cast<int>(chip_id), static_cast<uint32_t>(target.x), static_cast<uint32_t>(target.y), addr, mem_ptr, size_in_bytes);
++    }
+     this->driver_->write_to_device_reg(mem_ptr, size_in_bytes, target.chip, target_coord, addr);
+     if (this->get_cluster_desc()->is_chip_remote(chip_id)) {
+         this->driver_->wait_for_non_mmio_flush(chip_id);
+@@ -1060,6 +1103,9 @@ void Cluster::read_reg(std::uint32_t* mem_ptr, tt_cxy_pair target, uint64_t addr
+     }
+     tt::umd::CoreCoord target_coord = soc_desc.get_coord_at(target, CoordSystem::TRANSLATED);
+     this->driver_->read_from_device_reg(mem_ptr, target.chip, target_coord, addr, size_in_bytes);
++    host_setup_log::record(
++        4, host_log_core_kind(target_coord.core_type), static_cast<int>(chip_id), static_cast<uint32_t>(target.x), static_cast<uint32_t>(target.y), addr,
++        this->target_type_ == tt::TargetDevice::Mock ? nullptr : mem_ptr, size_in_bytes);  // (a mock chip returns nothing)
+ }
+ 
+ void Cluster::noc_multicast_write(
+@@ -1108,6 +1154,25 @@ void Cluster::noc_multicast_write(
+     tt::umd::CoreCoord start_coord = soc_desc.get_coord_at(core_start, CoordSystem::TRANSLATED);
+     tt::umd::CoreCoord end_coord = soc_desc.get_coord_at(core_end, CoordSystem::TRANSLATED);
+ 
++    if (host_setup_log::on()) {
++        const auto& dump_workers = this->virtual_worker_cores_.at(chip_id);
++        for (auto x = std::min(core_start.x, core_end.x); x <= std::max(core_start.x, core_end.x); x++) {
++            for (auto y = std::min(core_start.y, core_end.y); y <= std::max(core_start.y, core_end.y); y++) {
++                if (dump_workers.contains(tt::tt_metal::CoreCoord(x, y))) {
++                    host_setup_log::record(
++                        1, 'T', static_cast<int>(chip_id), static_cast<uint32_t>(x), static_cast<uint32_t>(y), addr, mem_ptr,
++                        sz_in_bytes);
++                }
++            }
++        }
++    }
++    if (this->target_type_ == tt::TargetDevice::Mock) {  // program dump: the shadow of a mock chip's watched cores
++        for (auto x = std::min(core_start.x, core_end.x); x <= std::max(core_start.x, core_end.x); x++) {
++            for (auto y = std::min(core_start.y, core_end.y); y <= std::max(core_start.y, core_end.y); y++) {
++                mock_shadow::write(static_cast<int>(chip_id), static_cast<uint32_t>(x), static_cast<uint32_t>(y), addr, mem_ptr, sz_in_bytes);
++            }
++        }
++    }
+     this->driver_->noc_multicast_write(const_cast<void*>(mem_ptr), sz_in_bytes, chip_id, start_coord, end_coord, addr);
+ 
+     if (this->get_cluster_desc()->is_chip_remote(chip_id)) {
