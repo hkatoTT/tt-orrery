@@ -1,0 +1,544 @@
+{
+ "_comment": "The calibration benches' captures and device answers on one machine (a BH Galaxy, 32 Blackhole p150 chips): for each bench of orrery/calib/suite.py, its runs, each a capture (cap) and the device's answer (dev), plus a few comparator inputs. Paths use $D, the directory given by ORRERY_CALIB_CAPTURES (default calib/captures); calib/device/make_data.py writes such a file from the device side's outputs. The captures and answers themselves do not ship (several GB); calib/results/bh-galaxy.csv.gz holds every case's device value and the default timing set's value from them.",
+ "machine": "bh-galaxy",
+ "vars": {
+  "D": "${env:ORRERY_CALIB_CAPTURES:calib/captures}"
+ },
+ "benches": {
+  "cpidiv": {
+   "cap": "$D/cpidiv/1/cap",
+   "dev": "$D/cpidiv/1/device.json"
+  },
+  "cpidiv-stores": [
+   {
+    "cap": "$D/cpidiv-stores/1/cap",
+    "dev": "$D/cpidiv-stores/1/device.json"
+   },
+   {
+    "cap": "$D/cpidiv-stores/2/cap",
+    "dev": "$D/cpidiv-stores/2/device.json"
+   },
+   {
+    "cap": "$D/cpidiv-stores/3/cap",
+    "dev": "$D/cpidiv-stores/3/device.json"
+   },
+   {
+    "cap": "$D/cpidiv-stores/4/cap",
+    "dev": "$D/cpidiv-stores/4/device.json"
+   },
+   {
+    "cap": "$D/cpidiv-stores/5/cap",
+    "dev": "$D/cpidiv-stores/5/device.json"
+   }
+  ],
+  "rvloop": [
+   {
+    "cap": "$D/rvloop/1/cap",
+    "dev": "$D/rvloop/1/device.json"
+   },
+   {
+    "cap": "$D/rvloop/2/cap",
+    "dev": "$D/rvloop/2/device.json"
+   },
+   {
+    "cap": "$D/rvloop/3/cap",
+    "dev": "$D/rvloop/3/device.json"
+   },
+   {
+    "cap": "$D/rvloop/4/cap",
+    "dev": "$D/rvloop/4/device.json"
+   },
+   {
+    "cap": "$D/rvloop/5/cap",
+    "dev": "$D/rvloop/5/device.json"
+   },
+   {
+    "cap": "$D/rvloop/6/cap",
+    "dev": "$D/rvloop/6/device.json"
+   },
+   {
+    "cap": "$D/rvloop/7/cap",
+    "dev": "$D/rvloop/7/device.json"
+   }
+  ],
+  "rvlsq": [
+   {
+    "cap": "$D/rvlsq/1/cap",
+    "dev": "$D/rvlsq/1/device.json"
+   },
+   {
+    "cap": "$D/rvlsq/2/cap",
+    "dev": "$D/rvlsq/2/device.json"
+   }
+  ],
+  "brbench": {
+   "cap": "$D/brbench/1/cap",
+   "dev": "$D/brbench/1/device.json"
+  },
+  "icache": [
+   {
+    "cap": "$D/icache/1/cap",
+    "dev": "$D/icache/1/device.json"
+   },
+   {
+    "cap": "$D/icache/2/cap",
+    "dev": "$D/icache/2/device.json"
+   }
+  ],
+  "lsu": {
+   "cap": "$D/lsu/1/cap",
+   "dev": "$D/lsu/1/device.json"
+  },
+  "tensix": {
+   "cap": "$D/tensix/1/cap",
+   "dev": "$D/tensix/1/device.json"
+  },
+  "tensixseq": {
+   "cap": "$D/tensixseq/1/cap",
+   "dev": "$D/tensixseq/1/device.json"
+  },
+  "tensixpipe": {
+   "cap": "$D/tensixpipe/1/cap",
+   "dev": "$D/tensixpipe/1/device.json"
+  },
+  "guh": {
+   "cap": "$D/guh/1/cap",
+   "dev": "$D/guh/1/device.json"
+  },
+  "noclat": {
+   "cap": "$D/noclat/1/cap",
+   "dev": "$D/noclat/1/device.json"
+  },
+  "nocstream": {
+   "cap": "$D/nocstream/1/cap",
+   "dev": "$D/nocstream/1/device"
+  },
+  "nocself": {
+   "cap": "$D/nocself/1/cap",
+   "dev": "$D/nocself/1/device"
+  },
+  "nochold": {
+   "cap": "$D/nochold/1/cap",
+   "dev": "$D/nochold/1/device"
+  },
+  "nochold2": {
+   "cap": "$D/nochold2/1/cap",
+   "dev": "$D/nochold2/1/device"
+  },
+  "fabar": [
+   {
+    "cap": "$D/fabar/1/cap",
+    "dev": "$D/fabar/1/device.csv.gz",
+    "cases": "f1@1,f2@1,f1,f2,fm,bm,bm2,bml2,f1n,f2n,f1@64,f1@1:64,f2@1:64"
+   },
+   {
+    "cap": "$D/fabar/2/cap",
+    "dev": "$D/fabar/2/device.csv.gz",
+    "cases": "f1@64:2048,f1@64:4096,f1@64:512,f2@64:2048,bm@64:2048,bm2@64:2048,f1@64"
+   }
+  ],
+  "nocmc": [
+   {
+    "cap": "$D/nocmc/1/cap",
+    "dev": "$D/nocmc/1/device.json"
+   },
+   {
+    "cap": "$D/nocmc/2/cap",
+    "dev": "$D/nocmc/2/device.json"
+   }
+  ],
+  "nocmc5": [
+   {
+    "cap": "$D/nocmc5/1/cap",
+    "dev": "$D/nocmc5/1/device.json"
+   },
+   {
+    "cap": "$D/nocmc5/2/cap",
+    "dev": "$D/nocmc5/2/device.json"
+   }
+  ],
+  "nocmcx": [
+   {
+    "cap": "$D/nocmcx/1/cap",
+    "dev": "$D/nocmcx/1/device.json"
+   },
+   {
+    "cap": "$D/nocmcx/2/cap",
+    "dev": "$D/nocmcx/2/device.json"
+   },
+   {
+    "cap": "$D/nocmcx/3/cap",
+    "dev": "$D/nocmcx/3/device.json"
+   }
+  ],
+  "nochops": {
+   "cap": "$D/nochops/1/cap",
+   "dev": "$D/nochops/1/device.json"
+  },
+  "mcwrap": {
+   "cap": "$D/mcwrap/1/cap",
+   "dev": "$D/mcwrap/1/device.json"
+  },
+  "xchg": [
+   {
+    "cap": "$D/xchg/1/cap",
+    "dev": "$D/xchg/1/device.json"
+   },
+   {
+    "cap": "$D/xchg/2/cap",
+    "dev": "$D/xchg/2/device.json",
+    "note": "the device JSON's arms row_s / grid_s renamed row / grid for orrery_xchg.py"
+   }
+  ],
+  "chan": {
+   "cap": "$D/chan/1/cap",
+   "dev": "$D/chan/1/device.csv.gz"
+  },
+  "dramrw": {
+   "cap": "$D/dramrw/1/cap",
+   "dev": "$D/dramrw/1/device.json.gz"
+  },
+  "gsplit": {
+   "cap": "$D/gsplit/1/cap",
+   "dev": "$D/gsplit/1/device.json.gz"
+  },
+  "dramstride3": {
+   "cap": "$D/dramstride3/1/cap",
+   "dev": "$D/dramstride3/1/device.json"
+  },
+  "dramstride4": {
+   "cap": "$D/dramstride4/1/cap",
+   "dev": "$D/dramstride4/1/device.json"
+  },
+  "dramwall": {
+   "cap": "$D/dramwall/1/cap",
+   "dev": "$D/dramwall/1/device.json.gz",
+   "clock": "calib/data/bh-galaxy-clock.json"
+  },
+  "dramrows2": {
+   "cap": "$D/dramrows2/1/cap",
+   "dev": "$D/dramrows2/1/device.json.gz",
+   "clock": "calib/data/bh-galaxy-clock.json"
+  },
+  "dramws": {
+   "cap": "$D/dramws/1/cap",
+   "dev": "$D/dramws/1/device.json.gz",
+   "clock": "calib/data/bh-galaxy-clock.json"
+  },
+  "nreq": [
+   {
+    "cap": "$D/nreq/1/cap",
+    "dev": "$D/nreq/1/device.json.gz"
+   }
+  ],
+  "nreq2": [
+   {
+    "cap": "$D/nreq2/1/cap",
+    "dev": "$D/nreq2/1/device.json.gz"
+   }
+  ],
+  "nvc": [
+   {
+    "cap": "$D/nvc/1/cap",
+    "dev": "$D/nvc/1/device.json.gz"
+   }
+  ],
+  "nport": [
+   {
+    "cap": "$D/nport/1/cap",
+    "dev": "$D/nport/1/device.json.gz"
+   }
+  ],
+  "nload": [
+   {
+    "cap": "$D/nload/1/cap",
+    "dev": "$D/nload/1/device.json.gz"
+   }
+  ],
+  "nthru": [
+   {
+    "cap": "$D/nthru/1/cap",
+    "dev": "$D/nthru/1/device.json.gz"
+   }
+  ],
+  "rwov": [
+   {
+    "cap": "$D/rwov/1/cap",
+    "dev": "$D/rwov/1/device.json.gz"
+   }
+  ],
+  "rawr": [
+   {
+    "cap": "$D/rawr/1/cap",
+    "dev": "$D/rawr/1/device.json.gz"
+   }
+  ],
+  "rthru": [
+   {
+    "cap": "$D/rthru/1/cap",
+    "dev": "$D/rthru/1/device.json.gz"
+   }
+  ],
+  "rback": [
+   {
+    "cap": "$D/rback/1/cap",
+    "dev": "$D/rback/1/device.json.gz"
+   }
+  ],
+  "rbk2": [
+   {
+    "cap": "$D/rbk2/1/cap",
+    "dev": "$D/rbk2/1/device.json.gz"
+   }
+  ],
+  "mwr": [
+   {
+    "cap": "$D/mwr/1/cap",
+    "dev": "$D/mwr/1/device.json.gz"
+   }
+  ],
+  "dprobe": [
+   {
+    "cap": "$D/dprobe/1/cap",
+    "dev": "$D/dprobe/1/device.json.gz"
+   },
+   {
+    "cap": "$D/dprobe/2/cap",
+    "dev": "$D/dprobe/2/device.json.gz"
+   }
+  ],
+  "icl1": [
+   {
+    "cap": "$D/icl1/1/cap",
+    "dev": "$D/icl1/1/device.json.gz"
+   }
+  ],
+  "mread": [
+   {
+    "cap": "$D/mread/1/cap",
+    "dev": "$D/mread/1/device.json.gz",
+    "clock": "calib/data/bh-galaxy-clock.json"
+   },
+   {
+    "cap": "$D/mread/2/cap",
+    "dev": "$D/mread/2/device.json.gz",
+    "clock": "calib/data/bh-galaxy-clock.json"
+   }
+  ],
+  "mwr2": [
+   {
+    "cap": "$D/mwr2/1/cap",
+    "dev": "$D/mwr2/1/device.json.gz"
+   }
+  ],
+  "rpk": [
+   {
+    "cap": "$D/rpk/1/cap",
+    "dev": "$D/rpk/1/device.json.gz"
+   }
+  ],
+  "l1df": [
+   {
+    "cap": "$D/l1df/1/cap",
+    "dev": "$D/l1df/1/device.json.gz"
+   }
+  ],
+  "l1sr": [
+   {
+    "cap": "$D/l1sr/1/cap",
+    "dev": "$D/l1sr/1/device.json.gz"
+   },
+   {
+    "cap": "$D/l1sr/2/cap",
+    "dev": "$D/l1sr/2/device.json.gz"
+   }
+  ],
+  "dramchain": [
+   {
+    "cap": "$D/dramchain/1/cap",
+    "dev": "$D/dramchain/1/device.json.gz",
+    "args": "--set-name c --cells"
+   },
+   {
+    "cap": "$D/dramchain/2/cap",
+    "dev": "$D/dramchain/2/device.json.gz",
+    "args": "--set-name w --cells"
+   }
+  ],
+  "launchfloor": [
+   {
+    "cap": "$D/launchfloor/1/cap",
+    "dev": "$D/launchfloor/1/device.raw"
+   },
+   {
+    "cap": "$D/launchfloor/2/cap",
+    "dev": "$D/launchfloor/2/device.raw",
+    "args": "--name lfk71a"
+   }
+  ],
+  "dmform": [
+   {
+    "cap": "$D/dmform/1/cap",
+    "dev": "$D/dmform/1/device.json.gz",
+    "clock": "calib/data/bh-galaxy-clock.json"
+   },
+   {
+    "cap": "$D/dmform/2/cap",
+    "dev": "$D/dmform/2/device.json.gz",
+    "clock": "calib/data/bh-galaxy-clock.json"
+   }
+  ],
+  "dramloc": [
+   {
+    "cap": "$D/dramloc/1/cap",
+    "dev": "$D/dramloc/1/device.json.gz",
+    "kernel": "dram_many_bench",
+    "system": "$D/dramloc/1/cap/dump/system.json"
+   },
+   {
+    "cap": "$D/dramloc/2/cap",
+    "dev": "$D/dramloc/2/device.json.gz",
+    "kernel": "dram_dp_bench",
+    "system": "$D/dramloc/2/cap/dump/system.json"
+   },
+   {
+    "cap": "$D/dramloc/3/cap",
+    "dev": "$D/dramloc/3/device.json.gz",
+    "kernel": "dram_dp_bench",
+    "system": "$D/dramloc/3/cap/dump/system.json"
+   }
+  ],
+  "dramsize": [
+   {
+    "cap": "$D/dramsize/1/cap",
+    "dev": "$D/dramsize/1/device.json.gz"
+   },
+   {
+    "cap": "$D/dramsize/2/cap",
+    "dev": "$D/dramsize/2/device.json.gz"
+   },
+   {
+    "cap": "$D/dramsize/3/cap",
+    "dev": "$D/dramsize/3/device.json.gz"
+   }
+  ],
+  "intake": [
+   {
+    "cap": "$D/intake/1/cap",
+    "dev": "$D/intake/1/device.json.gz"
+   },
+   {
+    "cap": "$D/intake/2/cap",
+    "dev": "$D/intake/2/device.json.gz",
+    "args": "--arms d1:-,-:w8:n0:row,c8:-,r8:-,r8:w8:n0:row,r8:w8:n1:row,c8:w8:n0:col,c8:w8:n1:col,-:w8:n0:col,c8:w2:n0:col"
+   }
+  ],
+  "drisc": [
+   {
+    "cap": "$D/drisc/1/cap",
+    "img": "$D/drisc/1/img",
+    "dev": "$D/drisc/1/device.json.gz",
+    "layouts": "all,b0"
+   },
+   {
+    "cap": "$D/drisc/2/cap",
+    "img": "$D/drisc/2/img",
+    "dev": "$D/drisc/2/device.json.gz",
+    "layouts": "b0r1,b0r2"
+   },
+   {
+    "cap": "$D/drisc/3/cap",
+    "img": "$D/drisc/3/img",
+    "dev": "$D/drisc/3/device.json.gz",
+    "layouts": "lt8,lt16,lt32,lt64"
+   },
+   {
+    "cap": "$D/drisc/4/cap",
+    "img": "$D/drisc/4/img",
+    "dev": "$D/drisc/4/device.json.gz",
+    "layouts": "rc1,rc8",
+    "args": "--dst-cols 8-11 --landing 0x100000"
+   }
+  ],
+  "dramaddr": [
+   {
+    "cap": "$D/dramaddr/1/cap",
+    "dev": "$D/dramaddr/1/device.json.gz"
+   },
+   {
+    "cap": "$D/dramaddr/2/cap",
+    "dev": "$D/dramaddr/2/device.json.gz"
+   },
+   {
+    "cap": "$D/dramaddr/3/cap",
+    "dev": "$D/dramaddr/3/device.json.gz"
+   },
+   {
+    "cap": "$D/dramaddr/4/cap",
+    "dev": "$D/dramaddr/4/device.json.gz"
+   },
+   {
+    "cap": "$D/dramaddr/5/cap",
+    "dev": "$D/dramaddr/5/device.json.gz"
+   }
+  ],
+  "drammany": [
+   {
+    "cap": "$D/drammany/1/cap",
+    "dev": "$D/drammany/1/device.json.gz"
+   },
+   {
+    "cap": "$D/drammany/2/cap",
+    "dev": "$D/drammany/2/device.json.gz"
+   }
+  ],
+  "tensixfmt": {
+   "cap": "$D/tensixfmt/1/cap",
+   "dev": "$D/tensixfmt/1/device.json"
+  },
+  "tdest": {
+   "cap": "$D/tdest/1/cap",
+   "dev": "$D/tdest/1/device.json"
+  },
+  "tensixdest": {
+   "cap": "$D/tensixdest/1/cap",
+   "dev": "$D/tensixdest/1/device.json"
+  },
+  "ttpush": [
+   {
+    "cap": "$D/ttpush/1/cap",
+    "dev": "$D/ttpush/1/device.json",
+    "only": ""
+   },
+   {
+    "cap": "$D/ttpush/2/cap",
+    "dev": "$D/ttpush/2/device.json",
+    "only": ""
+   },
+   {
+    "cap": "$D/ttpush/3/cap",
+    "dev": "$D/ttpush/3/device.json",
+    "only": ""
+   },
+   {
+    "cap": "$D/ttpush/4/cap",
+    "dev": "$D/ttpush/4/device.json",
+    "only": ""
+   },
+   {
+    "cap": "$D/ttpush/5/cap",
+    "dev": "$D/ttpush/5/device.json",
+    "only": "tile_setc16_f32,tile4_t0_f32,tile_llk1_f32,tile_llk2_f32,tile_llk3_f32,tile2_llk01_f32"
+   }
+  ],
+  "dramrows": {
+   "env_ORRERY_BUNDLES": "$D/dramrows/1/bundles"
+  },
+  "ring": {
+   "env_ORRERY_BUNDLES": "$D/ring/1/bundles"
+  },
+  "ops": {
+   "env_ORRERY_BUNDLES": "$D/ops/1/bundles"
+  }
+ }
+}

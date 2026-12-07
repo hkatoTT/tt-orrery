@@ -1,0 +1,292 @@
+{
+  "_comment": "How each calibration bench runs on a device (calib/device/run_bench.sh; calib/device/README.md). files: under calib/device/files (calib_common.py, _trace.py and __init__.py always go too). node: the pytest node under the install dir. watcher: the env of the watcher arm (few iterations: a machine's first run of a kernel goes through the watcher first). timed: one or more runs, each its env ({out} = the bench's output dir); outs: the files they leave there. capture: the kernel name to match and the most programs to dump for the orrery capture of the timed run (TT_METAL_PROGRAM_DUMP_MATCH / _MAX; a tt-metal tree with capture/tt-metal/program-dump.patch), and the env of that run (the timed arm's binaries: no watcher). profiler: the timed arm runs with the device profiler and its *-KERNEL rows are kept as {out}/kernel-all.csv.gz. minutes: the estimated device minutes (both arms, the mesh opened twice). _note: remarks, read by no script. The settings do not depend on the machine (the mesh settings are in files/calib_common.py).",
+  "benches": {
+    "cpidiv": {
+      "files": ["test_cpidiv_bench.py", "kernels/cpidiv_bench.cpp"],
+      "node": "test_cpidiv_bench.py::test_cpidiv_bench",
+      "watcher": {"CPIDIV_ITERS": "2"},
+      "timed": [{"CPIDIV_ITERS": "64", "CPIDIV_JSON": "{out}/cpidiv.json"}],
+      "outs": ["cpidiv.json"],
+      "capture": {"match": "cpidiv_bench", "max": 4, "env": {"CPIDIV_ITERS": "64"}},
+      "minutes": 5, "_note": "CPIDIV_SET=mem / walk / gap / gap2 / walk2..5 / wq picks one of the later case sets"
+    },
+    "brbench": {
+      "files": ["test_brbench.py", "kernels/brbench_dm.cpp", "kernels/brbench_cmp.cpp", "kernels/brbench_cases.h",
+                "kernels/brbench_gen.py"],
+      "node": "test_brbench.py::test_brbench",
+      "watcher": {"BRB_ITERS": "2"},
+      "timed": [{"BRB_ITERS": "64", "BRB_JSON": "{out}/brbench.json"}],
+      "outs": ["brbench.json"],
+      "capture": {"match": "brbench", "max": 12, "env": {"BRB_ITERS": "64"}},
+      "minutes": 5, "_note": "the branch predictor and the instruction cache (the suite's benches brbench and icache)"
+    },
+    "tensix": {
+      "files": ["test_tensix_bench.py", "test_llk_cost.py", "kernels/llk_cost.cpp"],
+      "node": "test_tensix_bench.py::test_tensix_bench",
+      "watcher": {"ORRERY_CALIB_LLK_B": "1,2", "ORRERY_CALIB_LLK_R": "2", "ORRERY_CALIB_LLK_REPLAYS": "1"},
+      "timed": [{}],
+      "outs": ["tensix-*.json"],
+      "capture": {"match": "llk_cost", "max": 120, "env": {}},
+      "minutes": 6
+    },
+    "tensixseq": {
+      "files": ["test_tensix_seq.py", "test_llk_cost.py", "kernels/tensix_seq.cpp", "kernels/llk_cost.cpp"],
+      "node": "test_tensix_seq.py::test_tensix_seq",
+      "watcher": {"ORRERY_CALIB_TSQ_B": "1,2", "ORRERY_CALIB_LLK_R": "2", "ORRERY_CALIB_LLK_REPLAYS": "1"},
+      "timed": [{}],
+      "outs": ["tensixseq-*.json"],
+      "capture": {"match": "tensix_seq", "max": 120, "env": {}},
+      "minutes": 5
+    },
+    "tensixpipe": {
+      "files": ["test_tensix_pipe.py", "test_llk_cost.py", "kernels/tensix_pipe.cpp", "kernels/tensix_pipe_writer.cpp",
+                "kernels/llk_cost.cpp"],
+      "node": "test_tensix_pipe.py::test_tensix_pipe",
+      "watcher": {"ORRERY_CALIB_LLK_B": "1,2", "ORRERY_CALIB_LLK_R": "2", "ORRERY_CALIB_LLK_REPLAYS": "1"},
+      "timed": [{}],
+      "outs": ["tensixpipe-*.json"],
+      "capture": {"match": "tensix_pipe", "max": 120, "env": {}},
+      "minutes": 7, "_note": "one run has every form (the suite's benches tensixpipe and guh)"
+    },
+    "noclat": {
+      "files": ["test_noclat_bench.py", "kernels/noclat_bench.cpp"],
+      "node": "test_noclat_bench.py::test_noclat_bench",
+      "watcher": {"NOCLAT_REPS": "4"},
+      "timed": [{"NOCLAT_REPS": "64", "NOCLAT_JSON": "{out}/noclat.json"}],
+      "outs": ["noclat.json"],
+      "capture": {"match": "noclat_bench", "max": 4, "env": {"NOCLAT_REPS": "64"}},
+      "minutes": 5
+    },
+    "nocstream": {
+      "files": ["test_nocstream_bench.py", "kernels/nocstream_bench.cpp"],
+      "node": "test_nocstream_bench.py",
+      "watcher": {"NOCSTREAM_REPS": "2"},
+      "timed": [{"NOCSTREAM_REPS": "16", "NOCSTREAM_JSON": "{out}/nocstream"}],
+      "outs": ["nocstream-one.json", "nocstream-many.json"],
+      "capture": {"match": "nocstream_bench", "max": 16, "env": {"NOCSTREAM_REPS": "16"}},
+      "minutes": 6
+    },
+    "nocself": {
+      "files": ["test_nocstream_bench.py", "kernels/nocstream_bench.cpp"],
+      "node": "test_nocstream_bench.py::test_nocstream_self",
+      "watcher": {"NOCSTREAM_REPS": "2"},
+      "timed": [{"NOCSTREAM_REPS": "16", "NOCSTREAM_JSON": "{out}/ns"}],
+      "outs": ["ns-self.json"],
+      "capture": {"match": "nocstream_bench", "max": 2, "env": {"NOCSTREAM_REPS": "16"}},
+      "minutes": 3, "_note": "one chip (its capture can also be taken on a 1 x 1 ttsim)"
+    },
+    "nocmc": {
+      "files": ["test_nocmc_bench.py", "kernels/nocmc_bench.cpp", "kernels/nocmc_bg.cpp"],
+      "node": "test_nocmc_bench.py::test_nocmc_bench",
+      "watcher": {},
+      "timed": [{"NOCMC_JSON": "{out}/nocmc.json"}],
+      "outs": ["nocmc.json"],
+      "capture": {"match": "nocmc_bench", "max": 32, "env": {}},
+      "minutes": 8, "_note": "every arm when NOCMC_ARMS is unset (the suite's benches nocmc and nocmc5)"
+    },
+    "nochops": {
+      "files": ["test_nocmc_hops_bench.py", "kernels/nocmc_bench.cpp"],
+      "node": "test_nocmc_hops_bench.py::test_nocmc_hops_bench",
+      "watcher": {},
+      "timed": [{"NOCHOPS_JSON": "{out}/nochops.json"}],
+      "outs": ["nochops.json"],
+      "capture": {"match": "nocmc_bench", "max": 8, "env": {}},
+      "minutes": 4
+    },
+    "xchg": {
+      "files": ["test_xchg_bench.py", "kernels/xchg_bench.cpp"],
+      "node": "test_xchg_bench.py::test_xchg_bench",
+      "watcher": {},
+      "timed": [{"XCHG_JSON": "{out}/xchg.json"}, {"XCHG_JSON": "{out}/xchg-small.json", "XCHG_SMALL": "1"}],
+      "outs": ["xchg.json", "xchg-small.json"],
+      "capture": {"match": "xchg_bench", "max": 6, "env": {}},
+      "minutes": 6, "_note": "XCHG_SMALL=1 names its arms row_s / grid_s; make_data.py writes a copy with them renamed row / grid for orrery_xchg.py"
+    },
+    "intake": {
+      "files": ["test_intake_bench.py", "kernels/dram_wq_bench.cpp"],
+      "node": "test_intake_bench.py::test_intake_bench",
+      "watcher": {"IB_REPS": "1"},
+      "timed": [{"IB_REPS": "3", "IB_JSON": "{out}/ib.json.gz"}],
+      "outs": ["ib.json.gz"],
+      "capture": {"match": "dram_wq_bench", "max": 64, "env": {}},
+      "minutes": 3, "_note": "the tests take about 13 s each; IB_ARMS (in both arms) picks the readers' arms, e.g. d1:-,-:w8:n0:row,c8:-,r8:-,r8:w8:n0:row,r8:w8:n1:row,c8:w8:n0:col,c8:w8:n1:col,-:w8:n0:col,c8:w2:n0:col (the r8 / c8 readers)"
+    },
+    "chan": {
+      "files": ["test_dram_chan_bench.py", "kernels/dram_read_bench.cpp"],
+      "node": "test_dram_chan_bench.py::test_dram_chan_bench",
+      "watcher": {"DRAM_CHAN_RUNS": "1"},
+      "timed": [{"DRAM_CHAN_RUNS": "3"}],
+      "profiler": true,
+      "outs": ["kernel-all.csv.gz"],
+      "capture": {"match": "dram_read_bench", "max": 16, "env": {"DRAM_CHAN_RUNS": "3"}},
+      "minutes": 7, "_note": "the device profile's BRISC / NCRISC -KERNEL rows"
+    },
+    "dramrw": {
+      "files": ["test_dram_rw_bench.py", "kernels/dram_rw_bench.cpp"],
+      "node": "test_dram_rw_bench.py::test_dram_rw_bench",
+      "watcher": {"DRAM_RW_RUNS": "1"},
+      "timed": [{"DRAM_RW_RUNS": "3", "DRAM_RW_JSON": "{out}/dramrw.json.gz"}],
+      "outs": ["dramrw.json.gz"],
+      "capture": {"match": "dram_rw_bench", "max": 8, "env": {"DRAM_RW_RUNS": "1"}},
+      "minutes": 6
+    },
+    "dramwall": {
+      "files": ["test_dram_wall2_bench.py", "kernels/dram_wq_bench.cpp"],
+      "node": "test_dram_wall2_bench.py::test_dram_wall2_bench",
+      "watcher": {},
+      "timed": [{"DRAM_WALL2_JSON": "{out}/dramwall.json.gz"}],
+      "outs": ["dramwall.json.gz"],
+      "capture": {"match": "dram_wq_bench", "max": 32, "env": {}},
+      "minutes": 1
+    },
+    "dramrows2": {
+      "files": ["test_dram_rows_bench.py", "kernels/dram_wq_bench.cpp"],
+      "node": "test_dram_rows_bench.py::test_dram_rows_bench",
+      "watcher": {},
+      "timed": [{"DRAM_ROWS_JSON": "{out}/dramrows2.json.gz"}],
+      "outs": ["dramrows2.json.gz"],
+      "capture": {"match": "dram_wq_bench", "max": 16, "env": {}},
+      "minutes": 1
+    },
+    "dramws": {
+      "files": ["test_dram_wsmall_bench.py", "kernels/dram_wq_bench.cpp"],
+      "node": "test_dram_wsmall_bench.py::test_dram_wsmall_bench",
+      "watcher": {},
+      "timed": [{"DRAM_WSMALL_JSON": "{out}/dramws.json.gz"}],
+      "outs": ["dramws.json.gz"],
+      "capture": {"match": "dram_wq_bench", "max": 22, "env": {}},
+      "minutes": 1
+    },
+    "tensixdest": {
+      "files": ["test_tensix_dest_bench.py", "test_llk_cost.py", "kernels/llk_cost.cpp"],
+      "node": "test_tensix_dest_bench.py::test_tensix_dest_bench",
+      "watcher": {"ORRERY_CALIB_LLK_B": "1,2", "ORRERY_CALIB_LLK_R": "2", "ORRERY_CALIB_LLK_REPLAYS": "1"},
+      "timed": [{}],
+      "outs": ["tensixdest-*.json"],
+      "capture": {"match": "llk_cost", "max": 40, "env": {}},
+      "minutes": 3
+    },
+    "tensixfmt": {
+      "files": ["test_tensix_fmt_bench.py", "test_llk_cost.py", "kernels/llk_cost.cpp"],
+      "node": "test_tensix_fmt_bench.py::test_tensix_fmt_bench",
+      "watcher": {"ORRERY_CALIB_LLK_B": "1,2", "ORRERY_CALIB_LLK_R": "2", "ORRERY_CALIB_LLK_REPLAYS": "1"},
+      "timed": [{}],
+      "outs": ["tensixfmt-*.json"],
+      "capture": {"match": "llk_cost", "max": 80, "env": {}},
+      "minutes": 4, "_note": "the 28 format forms; ORRERY_CALIB_LLK_ONLY='mmk_*' ORRERY_CALIB_LLK_REPEAT=2 runs the forms that accumulate K tiles into one Dest tile"
+    },
+    "agbench": {
+      "files": ["test_ag_bench.py"],
+      "node": "test_ag_bench.py::test_ag_bench",
+      "watcher": {"ORRERY_CALIB_AG_REPS": "1"},
+      "timed": [{"ORRERY_CALIB_AG_REPS": "8"}],
+      "outs": [],
+      "minutes": 6, "_note": "ttnn's all_gather alone, 6 forms on the 8 x 4 mesh: compare with the device profiler's kernel spans"
+    },
+    "ttpush": {
+      "files": ["test_tt_push_bench.py", "test_llk_cost.py", "kernels/tt_push_bench.cpp"],
+      "node": "test_tt_push_bench.py::test_tt_push_bench",
+      "watcher": {"ORRERY_CALIB_TPB_B": "1,2", "ORRERY_CALIB_TPB_U": "8", "ORRERY_CALIB_LLK_R": "2", "ORRERY_CALIB_LLK_REPLAYS": "1"},
+      "timed": [{}],
+      "outs": ["ttpush-*.json"],
+      "capture": {"match": "tt_push_bench", "max": 44, "env": {}},
+      "minutes": 8, "_note": "22 forms; ORRERY_CALIB_TPB_ONLY (comma-separated form names) picks some, e.g. the INCRWC and fp32-Dest forms"
+    },
+    "gsplit": {
+      "files": ["test_dram_gsplit_bench.py", "kernels/dram_wq_bench.cpp"],
+      "node": "test_dram_gsplit_bench.py::test_dram_gsplit_bench",
+      "watcher": {"DRAM_GS_RUNS": "1"},
+      "timed": [{"DRAM_GS_RUNS": "3", "DRAM_GS_JSON": "{out}/gsplit.json.gz"}],
+      "outs": ["gsplit.json.gz"],
+      "capture": {"match": "dram_wq_bench", "max": 8, "env": {"DRAM_GS_RUNS": "1"}},
+      "minutes": 5
+    },
+    "dispatch": {
+      "files": ["test_dispatch_bench.py", "kernels/dispatch_bench_dm.cpp", "kernels/dispatch_bench_cmp.cpp"],
+      "node": "test_dispatch_bench.py::test_dispatch_bench",
+      "watcher": {"ORRERY_CALIB_DSB_CASES": "A_c1,F_c1_all", "ORRERY_CALIB_DSB_REPLAYS": "1"},
+      "timed": [{"ORRERY_CALIB_DSB_CASES": "A_c1,A_all,C_all,F_c1_all,F_c8_all,F_c32_all,F_c64_all,F_all_all,F_all_c1,F_c64_c1,F_allk1_all,F_allk5_all"},
+                {"ORRERY_CALIB_DSB_PERCORE": "1", "ORRERY_CALIB_DSB_CASES": "A_all,A_c64,F_all_all,F_c64_all,F_allk5_all,B_all_p8"}],
+      "outs": ["dispatch-*.json"],
+      "minutes": 5, "_note": "the allocator's log needs a tt-metal tree with TT_METAL_TRACE_ALLOC_LOG; go_offsets_wallclock.json comes from the per-core run"
+    },
+    "clockskew": {
+      "files": ["test_clock_skew_bench.py", "kernels/clock_skew_bench.cpp"],
+      "node": "test_clock_skew_bench.py::test_clock_skew_bench",
+      "watcher": {},
+      "timed": [{"CLOCK_SKEW_JSON": "{out}/clockskew.json"}],
+      "outs": ["clockskew.json"],
+      "minutes": 5, "_note": "each core's clock offset: for comparing device zones, not a timing value"
+    },
+    "lsu": {
+      "files": ["test_lsu_bench.py", "kernels/lsu_bench_dm.cpp", "kernels/lsu_bench_cmp.cpp", "kernels/lsu_cases.h"],
+      "node": "test_lsu_bench.py::test_lsu_bench",
+      "watcher": {},
+      "timed": [{"LSU_JSON": "{out}/lsu.json"}],
+      "outs": ["lsu.json"],
+      "capture": {"match": "lsu_bench", "max": 8, "env": {}},
+      "minutes": 4
+    },
+    "mbox": {
+      "files": ["test_mbox_bench.py", "kernels/mbox_bench_cmp.cpp"],
+      "node": "test_mbox_bench.py::test_mbox_bench",
+      "watcher": {},
+      "timed": [{"MBOX_JSON": "{out}/mbox.json"}],
+      "outs": ["mbox.json"],
+      "capture": {"match": "mbox_bench", "max": 8, "env": {}},
+      "minutes": 4
+    },
+    "icache1": {
+      "files": ["test_icache_bench.py", "test_llk_cost.py", "kernels/icache_bench_dm.cpp", "kernels/icache_bench_cmp.cpp",
+                "kernels/icache_code.hpp", "kernels/llk_cost.cpp"],
+      "node": "test_icache_bench.py",
+      "watcher": {},
+      "timed": [{}],
+      "outs": ["icache-*.json"],
+      "minutes": 6, "_note": "the first instruction cache bench; brbench replaced it"
+    },
+    "drammix": {
+      "files": ["test_dram_mix_bench.py", "kernels/dram_wq_bench.cpp"],
+      "node": "test_dram_mix_bench.py::test_dram_mix_bench",
+      "watcher": {},
+      "timed": [{"DRAM_MIX_JSON": "{out}/drammix.json.gz"}],
+      "outs": ["drammix.json.gz"],
+      "minutes": 5
+    },
+    "l1xread": {
+      "files": ["test_l1_xread_bench.py", "test_l1_xread_bench_c.py", "test_l1_xread_bench_f.py", "kernels/l1_xread_bench.cpp",
+                "kernels/l1_xread_bench_vc.cpp"],
+      "node": "test_l1_xread_bench_f.py",
+      "watcher": {},
+      "timed": [{}],
+      "outs": [],
+      "minutes": 3, "_note": "ORRERY_CALIB_L1XB_SET=a..h picks the arm set; the times are the device profile's: run with the profiler"
+    },
+    "fabric": {
+      "files": ["test_fabric_bw.py", "kernels/fab_bw_send.cpp"],
+      "node": "test_fabric_bw.py",
+      "watcher": {},
+      "timed": [{}],
+      "outs": [],
+      "minutes": 8, "_note": "run with the device profiler; orrery_fabric_cmp.py needs a many-chip capture"
+    },
+    "dmform": {
+      "files": ["test_dm_form_bench.py", "kernels/dm_form_reader.cpp", "kernels/dm_form_ctrl.cpp"],
+      "node": "test_dm_form_bench.py::test_dm_form_bench",
+      "watcher": {"DM_FORM_REPS": "1"},
+      "timed": [{"DM_FORM_REPS": "3", "DM_FORM_JSON": "{out}/dm_form.json.gz"}],
+      "outs": ["dm_form.json.gz"],
+      "capture": {"match": "dm_form_reader", "max": 200, "env": {"DM_FORM_REPS": "3"}},
+      "minutes": 6, "_note": "20 arms; DM_FORM_ARMS picks some, e.g. f_real,b3_real,f_gate,b3_gate,f_gate0,f_gateh"
+    },
+    "l1sr": {
+      "files": ["test_l1_small_read_bench.py", "kernels/l1_small_read_bench.cpp"],
+      "node": "test_l1_small_read_bench.py::test_l1_small_read_bench",
+      "watcher": {"L1SR_RUNS": "1"},
+      "timed": [{"L1SR_RUNS": "3", "L1SR_JSON": "{out}/l1sr.json.gz"}],
+      "outs": ["l1sr.json.gz"],
+      "capture": {"match": "l1_small_read_bench", "max": 200, "env": {"L1SR_RUNS": "1"}},
+      "minutes": 4, "_note": "16 arms x 3 runs, no profiler (each reader times itself); L1SR_ARMS picks some, e.g. pm2_t4,tm2_t4,pm2_t16,tm2_t16,pm2m_t8,pm4m_t8,pm2_t8_mix,tm2_t8_mix,tm2_t8_r24,tm2_t8_n1,pm2_t8,tm2_t8,pm2,tm2"
+    }
+  }
+}
